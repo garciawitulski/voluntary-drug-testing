@@ -1,0 +1,25 @@
+{
+ "st": {
+  "seq": 1,
+  "dyn": 2,
+  "spells": 3,
+  "event": 4,
+  "samples": 5,
+  "first": 6,
+  "contrasts": 7,
+  "checks": 8,
+  "position": 9,
+  "nomeet": 10,
+  "decomp": 11,
+  "pred": 12,
+  "power": 13,
+  "pass": 14,
+  "d1": 15
+ },
+ "sn": {
+  "framework": 1,
+  "experiment": 2,
+  "measures": 3,
+  "rules": 4
+ }
+}

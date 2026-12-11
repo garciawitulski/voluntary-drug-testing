@@ -1,0 +1,8 @@
+concepto,valor
+T->U con 1 competencia previa,2846.0
+T->U con 2,506.0
+T->U con 3 o mas,205.0
+pct intentos USPA,82.4622030237581
+pct intentos resto,83.97745571658615
+pct T->U en USPA,65.08293505763284
+pct T->U en EE. UU.,83.91903289288727

@@ -1,0 +1,21 @@
+ambito,prueba,historia,n,pct,ee,log_odds,ee_log_odds,razon_de_odds
+misma federacion,tres competencias,TT,4319,11.460986339430423,0.4847153075756002,,,
+misma federacion,tres competencias,UT,2147,34.79273404750815,1.027960086110054,,,
+misma federacion,tres competencias,TU,1193,42.078792958927075,1.4293224553912647,,,
+misma federacion,tres competencias,UU,7241,81.41140726419003,0.4571583046004473,,,
+misma federacion,tres competencias,TU menos UT,3340,7.286058911418925,1.7612129117074211,,,
+misma federacion,cuatro competencias,empieza sin controles y termina con controles (UUTT frente a UTUT),586,66.04095563139933,1.9563006385649475,0.6651198683052897,0.08723018374568564,
+misma federacion,cuatro competencias,empieza con controles y termina sin controles (TTUU frente a TUTU),165,52.72727272727272,3.8866999193996254,0.10919929196499181,0.15593192647458712,
+misma federacion,cuatro competencias,"dependencia de estado (gamma), promedio de los dos log-odds",751,,,0.38715958013514074,0.08933626174513645,1.4727915007879415
+misma federacion,cuatro competencias,deriva comun hacia sin controles (delta),751,,,-0.27796028817014895,0.08933626174513645,
+misma federacion,cuatro competencias,levantadores con cuatro competencias,7187,,,,,
+cualquier federacion,tres competencias,TT,6124,12.965382103200524,0.42926065378659833,,,
+cualquier federacion,tres competencias,UT,2931,31.422722620266118,0.8574407432392295,,,
+cualquier federacion,tres competencias,TU,1641,38.878732480195005,1.2033665473917048,,,
+cualquier federacion,tres competencias,UU,9496,74.08382476832351,0.4496522788972734,,,
+cualquier federacion,tres competencias,TU menos UT,4572,7.456009859928886,1.4779815902017603,,,
+cualquier federacion,cuatro competencias,empieza sin controles y termina con controles (UUTT frente a UTUT),1383,76.50036153289949,1.1401217852473815,1.1803104300885074,0.06342004936172835,
+cualquier federacion,cuatro competencias,empieza con controles y termina sin controles (TTUU frente a TUTU),315,62.22222222222222,2.7317168762349295,0.4989911661189879,0.11621274525999438,
+cualquier federacion,cuatro competencias,"dependencia de estado (gamma), promedio de los dos log-odds",1698,,,0.8396507981037477,0.06619574159624697,2.315558238255115
+cualquier federacion,cuatro competencias,deriva comun hacia sin controles (delta),1698,,,-0.3406596319847598,0.06619574159624697,
+cualquier federacion,cuatro competencias,levantadores con cuatro competencias,12670,,,,,

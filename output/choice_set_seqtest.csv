@@ -1,0 +1,9 @@
+ambito,grupo,n,pct_persistente,log_odds,ee,razon_de_odds,ic_bajo,ic_alto
+"misma federacion, todas las secuencias (como en el manuscrito)",empieza sin controles,586,66.04095563139933,0.6651198683052897,0.08723018374568564,,,
+"misma federacion, todas las secuencias (como en el manuscrito)",empieza con controles,165,52.72727272727272,0.10919929196499181,0.15593192647458712,,,
+"misma federacion, todas las secuencias (como en el manuscrito)",dependencia del ultimo regimen (gamma),751,,0.38715958013514074,0.08933626174513645,1.4727915007879415,1.236222683083222,1.7546311311674687
+"misma federacion, todas las secuencias (como en el manuscrito)",deriva comun (delta),751,,-0.27796028817014895,0.08933626174513645,,,
+"misma federacion, las cuatro competencias en federacion-anio con los dos regimenes",empieza sin controles,553,64.91862567811934,0.6154642294249507,0.0891075445492243,,,
+"misma federacion, las cuatro competencias en federacion-anio con los dos regimenes",empieza con controles,162,53.70370370370371,0.1484200051182734,0.15756771943166706,,,
+"misma federacion, las cuatro competencias en federacion-anio con los dos regimenes",dependencia del ultimo regimen (gamma),715,,0.3819421172716121,0.09050930988369173,1.465127277114289,1.2269652815087706,1.7495180756090416
+"misma federacion, las cuatro competencias en federacion-anio con los dos regimenes",deriva comun (delta),715,,-0.23352211215333865,0.09050930988369173,,,

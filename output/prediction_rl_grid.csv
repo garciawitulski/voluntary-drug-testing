@@ -1,0 +1,217 @@
+esquema,objetivo,alfa_pos,alfa_neg,loglik_entrenamiento
+temporal estricto (indices hasta 2018),y_u,0.0,0.0,-5100.732401595191
+temporal estricto (indices hasta 2018),y_u,0.0,0.1,-5100.723423560354
+temporal estricto (indices hasta 2018),y_u,0.0,0.25,-5100.721747312257
+temporal estricto (indices hasta 2018),y_u,0.0,0.5,-5100.720874882229
+temporal estricto (indices hasta 2018),y_u,0.0,0.75,-5100.72381246998
+temporal estricto (indices hasta 2018),y_u,0.0,1.0,-5100.725377212295
+temporal estricto (indices hasta 2018),y_u,0.1,0.0,-5089.93437009704
+temporal estricto (indices hasta 2018),y_u,0.1,0.1,-5095.679021276856
+temporal estricto (indices hasta 2018),y_u,0.1,0.25,-5099.207834050403
+temporal estricto (indices hasta 2018),y_u,0.1,0.5,-5100.2850850458835
+temporal estricto (indices hasta 2018),y_u,0.1,0.75,-5100.518475600478
+temporal estricto (indices hasta 2018),y_u,0.1,1.0,-5100.586869253381
+temporal estricto (indices hasta 2018),y_u,0.25,0.0,-5090.572325009616
+temporal estricto (indices hasta 2018),y_u,0.25,0.1,-5092.926640141441
+temporal estricto (indices hasta 2018),y_u,0.25,0.25,-5096.328012346001
+temporal estricto (indices hasta 2018),y_u,0.25,0.5,-5098.818482998875
+temporal estricto (indices hasta 2018),y_u,0.25,0.75,-5099.69877403825
+temporal estricto (indices hasta 2018),y_u,0.25,1.0,-5100.066277036441
+temporal estricto (indices hasta 2018),y_u,0.5,0.0,-5091.453732618985
+temporal estricto (indices hasta 2018),y_u,0.5,0.1,-5092.712712911513
+temporal estricto (indices hasta 2018),y_u,0.5,0.25,-5094.778355852505
+temporal estricto (indices hasta 2018),y_u,0.5,0.5,-5097.201522935633
+temporal estricto (indices hasta 2018),y_u,0.5,0.75,-5098.458445031237
+temporal estricto (indices hasta 2018),y_u,0.5,1.0,-5099.13027205385
+temporal estricto (indices hasta 2018),y_u,0.75,0.0,-5091.984546833592
+temporal estricto (indices hasta 2018),y_u,0.75,0.1,-5092.985348706384
+temporal estricto (indices hasta 2018),y_u,0.75,0.25,-5094.574351451281
+temporal estricto (indices hasta 2018),y_u,0.75,0.5,-5096.613538074713
+temporal estricto (indices hasta 2018),y_u,0.75,0.75,-5097.832526720304
+temporal estricto (indices hasta 2018),y_u,0.75,1.0,-5098.565730838658
+temporal estricto (indices hasta 2018),y_u,1.0,0.0,-5092.302417030451
+temporal estricto (indices hasta 2018),y_u,1.0,0.1,-5093.2282484708685
+temporal estricto (indices hasta 2018),y_u,1.0,0.25,-5094.589043423005
+temporal estricto (indices hasta 2018),y_u,1.0,0.5,-5096.422639463792
+temporal estricto (indices hasta 2018),y_u,1.0,0.75,-5097.559864499795
+temporal estricto (indices hasta 2018),y_u,1.0,1.0,-5098.278374897327
+temporal estricto (indices hasta 2018),y_none,0.0,0.0,-11712.579631497683
+temporal estricto (indices hasta 2018),y_none,0.0,0.1,-11702.561984098498
+temporal estricto (indices hasta 2018),y_none,0.0,0.25,-11703.153164230753
+temporal estricto (indices hasta 2018),y_none,0.0,0.5,-11703.926520808953
+temporal estricto (indices hasta 2018),y_none,0.0,0.75,-11704.520153974987
+temporal estricto (indices hasta 2018),y_none,0.0,1.0,-11704.983833091817
+temporal estricto (indices hasta 2018),y_none,0.1,0.0,-11712.573418531201
+temporal estricto (indices hasta 2018),y_none,0.1,0.1,-11708.759584430692
+temporal estricto (indices hasta 2018),y_none,0.1,0.25,-11705.664706029886
+temporal estricto (indices hasta 2018),y_none,0.1,0.5,-11704.974716884954
+temporal estricto (indices hasta 2018),y_none,0.1,0.75,-11705.253919230123
+temporal estricto (indices hasta 2018),y_none,0.1,1.0,-11705.628131946722
+temporal estricto (indices hasta 2018),y_none,0.25,0.0,-11712.578380194167
+temporal estricto (indices hasta 2018),y_none,0.25,0.1,-11711.498303721879
+temporal estricto (indices hasta 2018),y_none,0.25,0.25,-11709.075506289671
+temporal estricto (indices hasta 2018),y_none,0.25,0.5,-11707.248369625408
+temporal estricto (indices hasta 2018),y_none,0.25,0.75,-11706.842915021734
+temporal estricto (indices hasta 2018),y_none,0.25,1.0,-11706.908587366324
+temporal estricto (indices hasta 2018),y_none,0.5,0.0,-11712.580476689547
+temporal estricto (indices hasta 2018),y_none,0.5,0.1,-11712.23223135359
+temporal estricto (indices hasta 2018),y_none,0.5,0.25,-11711.152852129175
+temporal estricto (indices hasta 2018),y_none,0.5,0.5,-11709.840270229248
+temporal estricto (indices hasta 2018),y_none,0.5,0.75,-11709.237579395649
+temporal estricto (indices hasta 2018),y_none,0.5,1.0,-11709.041247465786
+temporal estricto (indices hasta 2018),y_none,0.75,0.0,-11712.57919420687
+temporal estricto (indices hasta 2018),y_none,0.75,0.1,-11712.410148558825
+temporal estricto (indices hasta 2018),y_none,0.75,0.25,-11711.823138760219
+temporal estricto (indices hasta 2018),y_none,0.75,0.5,-11711.052509384237
+temporal estricto (indices hasta 2018),y_none,0.75,0.75,-11710.647548455006
+temporal estricto (indices hasta 2018),y_none,0.75,1.0,-11710.482608852324
+temporal estricto (indices hasta 2018),y_none,1.0,0.0,-11712.579972598376
+temporal estricto (indices hasta 2018),y_none,1.0,0.1,-11712.479605997522
+temporal estricto (indices hasta 2018),y_none,1.0,0.25,-11712.124282012557
+temporal estricto (indices hasta 2018),y_none,1.0,0.5,-11711.655715656761
+temporal estricto (indices hasta 2018),y_none,1.0,0.75,-11711.41517464236
+temporal estricto (indices hasta 2018),y_none,1.0,1.0,-11711.303442577573
+temporal estricto (indices hasta 2018),y_ret,0.0,0.0,-256.2026739196684
+temporal estricto (indices hasta 2018),y_ret,0.0,0.1,-255.68822790866506
+temporal estricto (indices hasta 2018),y_ret,0.0,0.25,-255.6574022970401
+temporal estricto (indices hasta 2018),y_ret,0.0,0.5,-255.6135293834431
+temporal estricto (indices hasta 2018),y_ret,0.0,0.75,-255.58721301635978
+temporal estricto (indices hasta 2018),y_ret,0.0,1.0,-255.54279563009894
+temporal estricto (indices hasta 2018),y_ret,0.1,0.0,-254.5164806647821
+temporal estricto (indices hasta 2018),y_ret,0.1,0.1,-254.54022197595273
+temporal estricto (indices hasta 2018),y_ret,0.1,0.25,-254.90163972659627
+temporal estricto (indices hasta 2018),y_ret,0.1,0.5,-255.14553738437652
+temporal estricto (indices hasta 2018),y_ret,0.1,0.75,-255.24480440668918
+temporal estricto (indices hasta 2018),y_ret,0.1,1.0,-255.27148900560442
+temporal estricto (indices hasta 2018),y_ret,0.25,0.0,-254.46497890767785
+temporal estricto (indices hasta 2018),y_ret,0.25,0.1,-254.35596757729695
+temporal estricto (indices hasta 2018),y_ret,0.25,0.25,-254.43847517380132
+temporal estricto (indices hasta 2018),y_ret,0.25,0.5,-254.64775609630823
+temporal estricto (indices hasta 2018),y_ret,0.25,0.75,-254.80643382268224
+temporal estricto (indices hasta 2018),y_ret,0.25,1.0,-254.90166214815426
+temporal estricto (indices hasta 2018),y_ret,0.5,0.0,-254.39371367635846
+temporal estricto (indices hasta 2018),y_ret,0.5,0.1,-254.29873321485806
+temporal estricto (indices hasta 2018),y_ret,0.5,0.25,-254.2512474809261
+temporal estricto (indices hasta 2018),y_ret,0.5,0.5,-254.28843957621086
+temporal estricto (indices hasta 2018),y_ret,0.5,0.75,-254.36703343923423
+temporal estricto (indices hasta 2018),y_ret,0.5,1.0,-254.455854521157
+temporal estricto (indices hasta 2018),y_ret,0.75,0.0,-254.3271736434812
+temporal estricto (indices hasta 2018),y_ret,0.75,0.1,-254.27336348343331
+temporal estricto (indices hasta 2018),y_ret,0.75,0.25,-254.19310920294356
+temporal estricto (indices hasta 2018),y_ret,0.75,0.5,-254.1475246487841
+temporal estricto (indices hasta 2018),y_ret,0.75,0.75,-254.15977081068235
+temporal estricto (indices hasta 2018),y_ret,0.75,1.0,-254.20048837821042
+temporal estricto (indices hasta 2018),y_ret,1.0,0.0,-254.26185104945137
+temporal estricto (indices hasta 2018),y_ret,1.0,0.1,-254.23894202211335
+temporal estricto (indices hasta 2018),y_ret,1.0,0.25,-254.17342608404647
+temporal estricto (indices hasta 2018),y_ret,1.0,0.5,-254.07685856922916
+temporal estricto (indices hasta 2018),y_ret,1.0,0.75,-254.0430064115754
+temporal estricto (indices hasta 2018),y_ret,1.0,1.0,-254.06032481491013
+temporal fijado de antemano (indices hasta 2020),y_u,0.0,0.0,-7908.333929228769
+temporal fijado de antemano (indices hasta 2020),y_u,0.0,0.1,-7907.063199238261
+temporal fijado de antemano (indices hasta 2020),y_u,0.0,0.25,-7907.031763778575
+temporal fijado de antemano (indices hasta 2020),y_u,0.0,0.5,-7906.985832462008
+temporal fijado de antemano (indices hasta 2020),y_u,0.0,0.75,-7907.017671574573
+temporal fijado de antemano (indices hasta 2020),y_u,0.0,1.0,-7907.029506508395
+temporal fijado de antemano (indices hasta 2020),y_u,0.1,0.0,-7884.1545847044135
+temporal fijado de antemano (indices hasta 2020),y_u,0.1,0.1,-7891.937056400684
+temporal fijado de antemano (indices hasta 2020),y_u,0.1,0.25,-7900.342395937607
+temporal fijado de antemano (indices hasta 2020),y_u,0.1,0.5,-7904.003469847921
+temporal fijado de antemano (indices hasta 2020),y_u,0.1,0.75,-7905.162966487712
+temporal fijado de antemano (indices hasta 2020),y_u,0.1,1.0,-7905.690655462678
+temporal fijado de antemano (indices hasta 2020),y_u,0.25,0.0,-7885.289785930262
+temporal fijado de antemano (indices hasta 2020),y_u,0.25,0.1,-7887.487574107232
+temporal fijado de antemano (indices hasta 2020),y_u,0.25,0.25,-7893.689919222826
+temporal fijado de antemano (indices hasta 2020),y_u,0.25,0.5,-7899.723583908056
+temporal fijado de antemano (indices hasta 2020),y_u,0.25,0.75,-7902.431597599417
+temporal fijado de antemano (indices hasta 2020),y_u,0.25,1.0,-7903.810443003975
+temporal fijado de antemano (indices hasta 2020),y_u,0.5,0.0,-7887.399106729193
+temporal fijado de antemano (indices hasta 2020),y_u,0.5,0.1,-7888.423511084339
+temporal fijado de antemano (indices hasta 2020),y_u,0.5,0.25,-7891.562260947352
+temporal fijado de antemano (indices hasta 2020),y_u,0.5,0.5,-7896.506528253337
+temporal fijado de antemano (indices hasta 2020),y_u,0.5,0.75,-7899.679129998953
+temporal fijado de antemano (indices hasta 2020),y_u,0.5,1.0,-7901.656014642154
+temporal fijado de antemano (indices hasta 2020),y_u,0.75,0.0,-7888.568290747368
+temporal fijado de antemano (indices hasta 2020),y_u,0.75,0.1,-7889.64593112443
+temporal fijado de antemano (indices hasta 2020),y_u,0.75,0.25,-7892.084612564204
+temporal fijado de antemano (indices hasta 2020),y_u,0.75,0.5,-7896.02424682361
+temporal fijado de antemano (indices hasta 2020),y_u,0.75,0.75,-7898.913159820296
+temporal fijado de antemano (indices hasta 2020),y_u,0.75,1.0,-7900.887204851061
+temporal fijado de antemano (indices hasta 2020),y_u,1.0,0.0,-7889.056238719448
+temporal fijado de antemano (indices hasta 2020),y_u,1.0,0.1,-7890.399524578597
+temporal fijado de antemano (indices hasta 2020),y_u,1.0,0.25,-7892.744929075872
+temporal fijado de antemano (indices hasta 2020),y_u,1.0,0.5,-7896.294748369319
+temporal fijado de antemano (indices hasta 2020),y_u,1.0,0.75,-7898.990527550834
+temporal fijado de antemano (indices hasta 2020),y_u,1.0,1.0,-7900.898350868113
+temporal fijado de antemano (indices hasta 2020),y_none,0.0,0.0,-17523.389484956708
+temporal fijado de antemano (indices hasta 2020),y_none,0.0,0.1,-17514.07841921797
+temporal fijado de antemano (indices hasta 2020),y_none,0.0,0.25,-17514.65551346086
+temporal fijado de antemano (indices hasta 2020),y_none,0.0,0.5,-17515.385925987866
+temporal fijado de antemano (indices hasta 2020),y_none,0.0,0.75,-17515.972857820663
+temporal fijado de antemano (indices hasta 2020),y_none,0.0,1.0,-17516.41838055821
+temporal fijado de antemano (indices hasta 2020),y_none,0.1,0.0,-17523.20321810419
+temporal fijado de antemano (indices hasta 2020),y_none,0.1,0.1,-17520.652177615702
+temporal fijado de antemano (indices hasta 2020),y_none,0.1,0.25,-17517.607361908937
+temporal fijado de antemano (indices hasta 2020),y_none,0.1,0.5,-17516.711294203946
+temporal fijado de antemano (indices hasta 2020),y_none,0.1,0.75,-17516.826676618628
+temporal fijado de antemano (indices hasta 2020),y_none,0.1,1.0,-17517.07479711585
+temporal fijado de antemano (indices hasta 2020),y_none,0.25,0.0,-17523.19640427823
+temporal fijado de antemano (indices hasta 2020),y_none,0.25,0.1,-17522.948150390122
+temporal fijado de antemano (indices hasta 2020),y_none,0.25,0.25,-17520.97167539029
+temporal fijado de antemano (indices hasta 2020),y_none,0.25,0.5,-17519.18469980045
+temporal fijado de antemano (indices hasta 2020),y_none,0.25,0.75,-17518.637424280223
+temporal fijado de antemano (indices hasta 2020),y_none,0.25,1.0,-17518.51396428527
+temporal fijado de antemano (indices hasta 2020),y_none,0.5,0.0,-17523.21072664403
+temporal fijado de antemano (indices hasta 2020),y_none,0.5,0.1,-17523.35702690639
+temporal fijado de antemano (indices hasta 2020),y_none,0.5,0.25,-17522.76538473499
+temporal fijado de antemano (indices hasta 2020),y_none,0.5,0.5,-17521.718607931034
+temporal fijado de antemano (indices hasta 2020),y_none,0.5,0.75,-17521.164514425556
+temporal fijado de antemano (indices hasta 2020),y_none,0.5,1.0,-17520.935317105294
+temporal fijado de antemano (indices hasta 2020),y_none,0.75,0.0,-17523.203165319843
+temporal fijado de antemano (indices hasta 2020),y_none,0.75,0.1,-17523.388038084417
+temporal fijado de antemano (indices hasta 2020),y_none,0.75,0.25,-17523.21690824863
+temporal fijado de antemano (indices hasta 2020),y_none,0.75,0.5,-17522.75300238848
+temporal fijado de antemano (indices hasta 2020),y_none,0.75,0.75,-17522.454706867677
+temporal fijado de antemano (indices hasta 2020),y_none,0.75,1.0,-17522.30630547247
+temporal fijado de antemano (indices hasta 2020),y_none,1.0,0.0,-17523.205259963706
+temporal fijado de antemano (indices hasta 2020),y_none,1.0,0.1,-17523.37907354148
+temporal fijado de antemano (indices hasta 2020),y_none,1.0,0.25,-17523.34933508662
+temporal fijado de antemano (indices hasta 2020),y_none,1.0,0.5,-17523.16850350116
+temporal fijado de antemano (indices hasta 2020),y_none,1.0,0.75,-17523.04171183592
+temporal fijado de antemano (indices hasta 2020),y_none,1.0,1.0,-17522.970363341563
+temporal fijado de antemano (indices hasta 2020),y_ret,0.0,0.0,-452.21007022961356
+temporal fijado de antemano (indices hasta 2020),y_ret,0.0,0.1,-451.00418297665533
+temporal fijado de antemano (indices hasta 2020),y_ret,0.0,0.25,-451.02642830693117
+temporal fijado de antemano (indices hasta 2020),y_ret,0.0,0.5,-451.0463477021035
+temporal fijado de antemano (indices hasta 2020),y_ret,0.0,0.75,-451.0710750555382
+temporal fijado de antemano (indices hasta 2020),y_ret,0.0,1.0,-451.0466227800312
+temporal fijado de antemano (indices hasta 2020),y_ret,0.1,0.0,-447.3755806633846
+temporal fijado de antemano (indices hasta 2020),y_ret,0.1,0.1,-447.8631219711135
+temporal fijado de antemano (indices hasta 2020),y_ret,0.1,0.25,-449.1241408289796
+temporal fijado de antemano (indices hasta 2020),y_ret,0.1,0.5,-449.9662551020838
+temporal fijado de antemano (indices hasta 2020),y_ret,0.1,0.75,-450.31903502547704
+temporal fijado de antemano (indices hasta 2020),y_ret,0.1,1.0,-450.466314069867
+temporal fijado de antemano (indices hasta 2020),y_ret,0.25,0.0,-447.2853798704843
+temporal fijado de antemano (indices hasta 2020),y_ret,0.25,0.1,-447.23202931934725
+temporal fijado de antemano (indices hasta 2020),y_ret,0.25,0.25,-447.7959444503862
+temporal fijado de antemano (indices hasta 2020),y_ret,0.25,0.5,-448.69710083252244
+temporal fijado de antemano (indices hasta 2020),y_ret,0.25,0.75,-449.2794660073731
+temporal fijado de antemano (indices hasta 2020),y_ret,0.25,1.0,-449.62419318002526
+temporal fijado de antemano (indices hasta 2020),y_ret,0.5,0.0,-447.16998892857606
+temporal fijado de antemano (indices hasta 2020),y_ret,0.5,0.1,-447.0558332914796
+temporal fijado de antemano (indices hasta 2020),y_ret,0.5,0.25,-447.17798318990856
+temporal fijado de antemano (indices hasta 2020),y_ret,0.5,0.5,-447.6470067997798
+temporal fijado de antemano (indices hasta 2020),y_ret,0.5,0.75,-448.1221869887058
+temporal fijado de antemano (indices hasta 2020),y_ret,0.5,1.0,-448.52500902019324
+temporal fijado de antemano (indices hasta 2020),y_ret,0.75,0.0,-447.05678812681504
+temporal fijado de antemano (indices hasta 2020),y_ret,0.75,0.1,-446.9936646882083
+temporal fijado de antemano (indices hasta 2020),y_ret,0.75,0.25,-446.9870960209479
+temporal fijado de antemano (indices hasta 2020),y_ret,0.75,0.5,-447.19582071513304
+temporal fijado de antemano (indices hasta 2020),y_ret,0.75,0.75,-447.50812634082484
+temporal fijado de antemano (indices hasta 2020),y_ret,0.75,1.0,-447.8306164720898
+temporal fijado de antemano (indices hasta 2020),y_ret,1.0,0.0,-446.9397147957993
+temporal fijado de antemano (indices hasta 2020),y_ret,1.0,0.1,-446.9228277700055
+temporal fijado de antemano (indices hasta 2020),y_ret,1.0,0.25,-446.9112624600002
+temporal fijado de antemano (indices hasta 2020),y_ret,1.0,0.5,-446.97098151512046
+temporal fijado de antemano (indices hasta 2020),y_ret,1.0,0.75,-447.15636558823047
+temporal fijado de antemano (indices hasta 2020),y_ret,1.0,1.0,-447.4129035958927

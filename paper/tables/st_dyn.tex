@@ -1,0 +1,33 @@
+\begin{table}[!ht]
+\caption{\textbf{Dynamic logit model with individual propensities, and simulations.}}\label{st:dyn}
+\footnotesize
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}p{6.0cm}cccccc@{}}
+\toprule
+\multicolumn{7}{@{}>{\raggedright\arraybackslash}p{14cm}@{}}{\textbf{A. Parameters} (7,187 lifters; deviance against the saturated model 37.6 on 9 degrees of freedom; P < 0.001, so the model is rejected against the saturated one)} \\*
+Mean of the individual propensity $\mu$ & \multicolumn{6}{l}{0.479 (0.085)} \\
+Standard deviation of the propensity $\sigma$ & \multicolumn{6}{l}{2.779 (0.113)} \\
+Dependence on the last regime $\gamma$ & \multicolumn{6}{l}{0.435 (0.085)} \\
+Odds ratio $e^{\gamma}$ & \multicolumn{6}{l}{1.545 (0.133)} \\
+Drift per meet $\delta$ & \multicolumn{6}{l}{$-$0.390 (0.029)} \\
+First meet, intercept $\kappa$ & \multicolumn{6}{l}{0.799 (0.069)} \\
+First meet, loading on the propensity $\lambda$ & \multicolumn{6}{l}{0.927 (0.054)} \\
+\addlinespace
+\multicolumn{7}{@{}>{\raggedright\arraybackslash}p{14cm}@{}}{\textbf{B. Simulated cohorts of 200,000 lifters over eight meets}} \\*
+Scenario & \makecell{Untested at\\first meet} & \makecell{Untested at\\eighth meet} & \makecell{Never\\switch} & \makecell{Always\\untested} & \makecell{Always\\tested} & \makecell{Switches\\per lifter} \\
+Fitted model & 65.6 & 49.0 & 41.3 & 23.4 & 17.9 & 1.49 \\
+No dependence ($\gamma = 0$) & 65.6 & 46.3 & 37.2 & 19.4 & 17.9 & 1.71 \\
+Dependence doubled & 65.6 & 51.7 & 45.5 & 27.7 & 17.9 & 1.28 \\
+Any-federation dependence ($\gamma = 0.84$) & 65.6 & 51.5 & 45.3 & 27.4 & 17.9 & 1.30 \\
+Half the spread of propensities & 72.1 & 48.5 & 17.9 & 11.5 & 6.4 & 2.23 \\
+No spread of propensities & 77.7 & 47.7 & 1.8 & 1.5 & 0.3 & 3.01 \\
+No drift ($\delta = 0$) & 65.6 & 58.7 & 44.2 & 29.8 & 14.4 & 1.46 \\
+Shifted propensities, 36\% start untested & 35.9 & 20.8 & 52.4 & 5.8 & 46.6 & 1.16 \\
+Shifted propensities, 78\% start untested & 78.0 & 64.3 & 46.8 & 37.8 & 9.0 & 1.35 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+
+\vspace{0.4em}\noindent Notes: Maximum likelihood on the 16 sequences of the first four meets in the lifter's original federation; standard errors from a parametric bootstrap with 200 replications. Observed and fitted sequence shares differ by at most 0.4 percentage points. Panel B reports percentages except in the last column; each scenario changes one parameter of the fitted model and is an accounting exercise.
+\end{table}
+\clearpage
