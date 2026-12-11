@@ -1,0 +1,9 @@
+ambito,grupo,n,pct_persistent,log_odds,se,odds_ratio,ci_low,ci_high,p
+"within federation, all sequences (original)",starts untested,586,66.04095563139933,0.6651198683052897,0.08723018374568564,,,,
+"within federation, all sequences (original)",starts tested,165,52.72727272727272,0.10919929196499181,0.15593192647458712,,,,
+"within federation, all sequences (original)",state dependence (gamma),751,,0.38715958013514074,0.08933626174513645,1.4727915007879415,1.236222683083222,1.7546311311674687,1.466014074556244e-05
+"within federation, all sequences (original)",common drift (delta),751,,-0.27796028817014895,0.08933626174513645,,,,
+meets 2 to 4 at same-event options,starts untested,13,100.0,inf,inf,,,,
+meets 2 to 4 at same-event options,starts tested,14,85.71428571428571,1.7917594692280545,0.7637626158259733,,,,
+meets 2 to 4 at same-event options,state dependence (gamma),27,,inf,inf,inf,,inf,
+meets 2 to 4 at same-event options,common drift (delta),27,,-inf,inf,,,,

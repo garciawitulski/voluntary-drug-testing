@@ -1,0 +1,73 @@
+venue,date,treated_lifters,control_lifters,control_venues
+FL|crestview,2023-03-04,37,6356,713
+CA|hawaiian gardens,2023-04-01,162,6253,711
+AK|anchorage,2023-05-06,4,6177,708
+NH|manchester,2023-06-03,24,5795,706
+RI|pawtucket,2023-08-19,40,4631,689
+LA|lafayette,2023-08-19,18,4631,689
+NV|las vegas,2023-09-09,449,4485,684
+AK|fairbanks,2023-12-09,8,3503,667
+LA|westwego,2024-04-13,122,2033,640
+WY|laramie,2024-04-27,12,1829,633
+HI|honolulu,2024-05-05,11,1845,628
+NY|niagara falls,2024-05-11,33,1785,627
+OK|oklahoma city,2024-06-01,8,1668,619
+TX|el paso,2024-06-08,15,1582,616
+OR|newport,2024-06-15,64,1514,612
+OR|salem,2024-07-06,13,1346,611
+CA|anaheim,2024-07-06,34,1346,611
+WA|bremerton,2024-07-13,16,1332,611
+TN|elizabethton,2024-07-27,14,1231,607
+CO|colorado springs,2024-08-03,63,1154,604
+IN|indianapolis,2024-08-10,24,1189,602
+OH|mentor,2024-08-17,5,1192,598
+MO|waynesville,2024-08-17,15,1192,598
+OR|ontario,2024-08-17,6,1192,598
+CA|san diego,2024-08-24,11,1157,597
+TX|aransas pass,2024-09-28,24,1023,589
+AZ|mesa,2024-09-28,31,1023,589
+IN|fort wayne,2024-10-12,10,964,585
+MI|clio,2024-11-03,20,952,580
+UT|sandy,2024-11-09,27,898,578
+WA|kirkland,2024-11-17,58,880,576
+OH|orrville,2024-12-07,41,761,566
+FL|clearwater,2024-12-14,56,755,563
+KS|derby,2025-01-18,8,761,561
+MS|hattiesburg,2025-01-18,19,761,561
+CA|bakersfield,2025-01-19,17,756,561
+TN|kingsport,2025-01-25,7,754,560
+WA|kennewick,2025-02-08,14,691,558
+CO|englewood,2025-02-08,11,691,558
+NY|sanborn,2025-02-16,9,680,556
+NJ|bellmawr,2025-02-22,17,657,555
+VA|ashland,2025-03-08,16,640,550
+NC|monroe,2025-03-15,47,625,550
+GA|savannah,2025-03-15,1,625,550
+FL|margate,2025-03-22,7,588,549
+MS|tupelo,2025-03-29,16,562,548
+GA|columbus,2025-04-05,6,551,548
+CA|santa clara,2025-04-12,13,559,546
+OK|moore,2025-04-19,3,499,543
+IL|chicago,2025-04-19,9,499,543
+OR|sisters,2025-04-19,20,499,543
+VA|richmond,2025-04-26,2,515,539
+ME|south portland,2025-04-26,21,515,539
+WA|vancouver,2025-05-03,14,492,539
+MA|amherst,2025-05-10,4,449,538
+VA|williamsburg,2025-05-31,24,420,536
+TX|houston,2025-05-31,9,420,536
+FL|tampa,2025-06-07,37,438,536
+GA|gainesville,2025-06-07,12,438,536
+KS|manhattan,2025-06-14,9,435,534
+IL|lindenhurst,2025-06-14,3,435,534
+CT|north haven,2025-07-19,45,352,526
+AZ|tucson,2025-07-26,28,356,525
+CA|sacramento,2025-08-02,11,357,525
+CA|victorville,2025-08-23,4,349,521
+OR|springfield,2025-09-06,9,333,521
+CA|vacaville,2025-09-13,16,320,518
+LA|slidell,2025-10-11,5,304,514
+TX|fort worth,2025-10-18,15,319,512
+CA|oakland,2025-11-08,14,240,505
+ID|idaho falls,2025-11-15,1,228,505
+LA|kenner,2025-11-22,13,224,505

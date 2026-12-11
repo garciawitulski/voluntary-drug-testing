@@ -5,3 +5,4 @@ data/base_panel.parquet
 data/pairs.parquet
 output/samples/
 output/boot_reps.parquet
+persistence/data/

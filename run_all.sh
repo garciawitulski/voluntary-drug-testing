@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Runs every step in order, or only the steps whose numbers are given (bash run_all.sh 09 15).
+# Runs every step of the first stage in order and then the paper's analysis (persistence/run_all.sh), or only the steps of the
+# first stage whose numbers are given (bash run_all.sh 09 15).
 set -euo pipefail
 cd "$(dirname "$0")"
 export PIC_ROOT="${PIC_ROOT:-$(pwd)}"
@@ -21,3 +22,6 @@ for s in $STEPS; do
   esac
   echo "   $(( $(date +%s) - start )) s"
 done
+if [ "$#" -eq 0 ]; then
+  PYTHON="$PYTHON" bash persistence/run_all.sh
+fi

@@ -1,0 +1,10 @@
+group,pct_tested,n
+debut (first meet),65.77171289226071,20299
+"1 previous meets, last tested",90.9194745859509,3502
+"1 previous meets, last untested",32.7063339731286,2605
+"2-3 previous meets, last tested",93.00699300699301,2431
+"2-3 previous meets, last untested",28.502415458937197,1449
+"4-9 previous meets, last tested",94.4603629417383,1047
+"4-9 previous meets, last untested",23.151750972762645,514
+">=10 previous meets, last tested",84.7457627118644,59
+">=10 previous meets, last untested",26.31578947368421,19
