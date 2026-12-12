@@ -1,7 +1,7 @@
 # Sorting and persistence under voluntary regulation
 
 Christian García-Witulski  
-Pontificia Universidad Católica Argentina and Universidad Espíritu Santo
+Pontificia Universidad Católica Argentina
 
 When a powerlifting meet offers both drug-tested and untested divisions, how often do lifters choose the same regime as at their previous meet? The paper follows lifters across competitions and compares those facing the same choice at the same event. It also examines how lifters sort into divisions at their first meet and how participation changes when a venue begins to offer both regimes.
 
