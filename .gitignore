@@ -1,8 +1,10 @@
-__pycache__/
-*.pyc
+work/
+.Rhistory
+.RData
+.Rproj.user/
 .cache/
+output/samples/
+persistence/data/
 data/base_panel.parquet
 data/pairs.parquet
-output/samples/
 output/boot_reps.parquet
-persistence/data/

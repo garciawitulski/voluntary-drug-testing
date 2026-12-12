@@ -1,48 +1,57 @@
-# Voluntary drug testing: replication package
+# Sorting and persistence under voluntary regulation
 
-Code and data for *Sorting and persistence under voluntary regulation*, by Christian García-Witulski (Facultad de Ciencias Económicas, Pontificia Universidad Católica Argentina; Facultad de Emprendimiento, Negocios y Economía, Universidad Espíritu Santo).
+Christian García-Witulski  
+Pontificia Universidad Católica Argentina and Universidad Espíritu Santo
 
-The study follows powerlifters whose federations offer both drug-tested and untested competition. It describes who chooses each regime at a first meet, measures how persistent the choice is where both regimes are offered at the same event, separates a pull of the last regime from stable differences between lifters, relates choices to the competitive prospects of each regime and follows the arrival of combined tested and untested events at the venues of the largest federation. Every number, table and figure is rebuilt from the public competition records of OpenPowerlifting.
+When a powerlifting meet offers both drug-tested and untested divisions, how often do lifters choose the same regime as at their previous meet? The paper follows lifters across competitions and compares those facing the same choice at the same event. It also examines how lifters sort into divisions at their first meet and how participation changes when a venue begins to offer both regimes.
 
-The repository holds two pipelines. The one at the root (`code/`) builds the panel of lifters and meets that both use and runs the analyses of the first stage of the project, which the paper reports without re-estimating them: the four-meet sequence tests, the dynamic logit model, the decomposition of performance into anticipated and unexpected parts, the decomposition of the growth of tested competition and the out-of-sample prediction of the next choice. The one in `persistence/` runs the analyses of the paper itself.
+## Replication
 
-## Contents
+Download the repository and run the following command from its root directory.
 
-| Folder | What it holds |
-|---|---|
-| `code/` | Scripts of the first stage, numbered in the order in which they run (`run_all.sh` runs them all). Comments and output labels are in Spanish. |
-| `data/source/` | The extract of OpenPowerlifting used in the analysis (see below). The scripts write the analysis panels (`data/base_panel.parquet`, `data/pairs.parquet`) next to it. |
-| `output/` | Estimates and intermediate results of the first stage as CSV files. The analysis samples (`output/samples/`) and the bootstrap replications (`output/boot_reps.parquet`) are rebuilt by the scripts and are not tracked. |
-| `figures/` | Figures of the first stage (PDF and PNG). |
-| `paper/` | Every number of the first stage that the paper cites (`values.json`), the supplementary tables of the first stage in LaTeX (`tables/`) and the numbering that `22_tables_si.py` reads (`si_numbers.json`). |
-| `persistence/code/` | Scripts of the paper's analysis, numbered in the order in which they run (`persistence/run_all.sh` runs them all): decisions and events (`p01`), persistence and its checks (`p02`, `p03`), heterogeneity and debuts (`p04`), competitive prospects (`p05`), rule changes of the largest federation (`p06`), tables (`p07`), cited numbers (`p08`) and figures (`p09`). Comments name the section of the pre-specification (Supplementary Note 1 of the paper) behind each analysis and mark as exploratory the checks added after the results were seen. |
-| `persistence/output/` | Estimates of the paper's analysis as CSV files. The decision, debut and event files (`persistence/data/`) are rebuilt by `p01_decisions.py` and are not tracked. |
-| `persistence/figures/` | Figures 1 to 6 of the paper, as vector PDF files and as PNG files at 600 dpi (`png/`). |
-| `persistence/paper/` | Every number of the paper's analysis that the text cites (`values.json`) and Table 1 and the supplementary tables in LaTeX (`tables/`). |
-
-## Data source
-
-OpenPowerlifting (https://www.openpowerlifting.org) publishes the results of powerlifting competitions as a bulk file (https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html). The analysis used the release of 28 November 2026, which the bulk file replaces at each update, so the repository carries the extract used, with results up to 22 November 2026:
-
-* `panel_raw.parquet`: one Raw (unequipped) entry per lifter and meet from 1 January 2010, the entry with the highest total, with sex, federation, date, body weight, age, best lifts, total, Dots score, numbers of attempts and failed attempts, the position of the meet in the lifter's sequence of Raw meets (`k`) and whether the division was untested (`untested`).
-* `entries.parquet`: every Raw entry, with the nine attempts, division, place, testing status and flags for valid totals, disqualifications and guest lifters.
-* `meets.parquet`: country, state, host city and name of each meet, with its numbers of tested and untested entries.
-
-Each lifter's name is replaced by an anonymous key (`L0000001`, `L0000002`, ... in the alphabetical order of the names), which plays the role of the name in the analysis. Because the keys keep the order of the names, rerunning the analysis with the keys reproduces the results obtained with the names.
-
-## Running the code
-
-From the root of this repository:
-
-```
-bash run_all.sh                       # both pipelines, in order
-bash run_all.sh 09 15                 # selected steps of the first stage, by the number that opens each script name
-bash persistence/run_all.sh           # the paper's analysis, once step 01 has written data/base_panel.parquet
-bash persistence/run_all.sh p05 p08   # selected steps of the paper's analysis
+```sh
+Rscript run.R main
 ```
 
-`run_all.sh` sets `PIC_ROOT`, the variable that every script uses to find its inputs, to the root of the repository, and calls `python3` and `Rscript` (set `PYTHON` or `RSCRIPT` to use others); `persistence/run_all.sh` also sets `PERSISTENCE_ROOT` to its own folder. The first stage was produced with Python 3.13 (pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, scikit-learn 1.9.1, pyarrow 26.0.1, polars 2.2.0 and py-did-multiplegt-dyn 0.2.0) and R 4.4.3 (fixest 0.14.2, dplyr 1.2.1, readr 2.2.0, ggplot2 4.0.5 and patchwork 1.3.2), and the paper's analysis with Python 3.13.18 (pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, pyfixest 0.70.1, pyarrow 26.0.1 and matplotlib 3.11.2). A full run of the first stage takes about seven minutes on a machine with two cores, about four of them in the bootstrap of `09_bootstrap.py` (999 replications), and the paper's analysis adds about a minute and a half. The figures use an Arial-compatible font (Arial, Helvetica or Liberation Sans, whichever is installed; `FIG_FONT_DIR` can point to a folder of `.ttf` files) and fall back to DejaVu Sans, which changes their lettering but not their content.
+This builds the panel, estimates the models in Table 1 and runs the analyses of sorting, persistence, competitive prospects and the USPA rule changes. The estimates go to `work/results/` and the LaTeX table to `work/persistence/tables/t1_ladder.tex`.
 
-## Privacy
+The last column of Table 1 uses 11,626 decisions by 8,043 lifters at 1,403 events. The coefficient on a tested entry at the previous meet is 57.36 percentage points, with a standard error of 0.98 clustered by lifter.
 
-The analysis links competition records by name within the public source in order to follow each lifter over time. No file in this repository contains lifters' names, and all results are reported in aggregate.
+| Command | Coverage |
+| --- | --- |
+| `Rscript run.R main` | Main analysis, Table 1 and comparison with the 38 archived results files |
+| `Rscript run.R all` | Main analysis plus the sequence tests, simulations, performance models, bootstrap, predictions and event studies |
+| `Rscript run.R figures` | Draw both sets of figures after the full run |
+| `Rscript run.R check` | Compare an existing run with the archived estimates |
+
+The full run includes 999 bootstrap samples drawn by lifter. It requires several gigabytes of working space. Set `PIC_WORK` to use a different working directory. The scripts leave the archived results unchanged.
+
+## Software
+
+The analysis was tested with R 4.6.1. To install missing packages, run the following in R.
+
+```r
+packages <- c("data.table", "DBI", "duckdb", "fixest", "Matrix", "MASS",
+              "dplyr", "readr", "lmtest", "sandwich", "ggplot2", "patchwork")
+install.packages(setdiff(packages, rownames(installed.packages())))
+```
+
+The event study uses routines from DIDmultiplegtDYN 2.2.0. The source, attribution and changes to panel handling are in `code/did/`.
+
+## Data
+
+The three files in `data/source/` come from the [OpenPowerlifting bulk release](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) of 28 November 2026. The panel covers Raw competitions from January 2010 through 22 November 2026. Anonymous identifiers link each lifter's results across meets.
+
+- `panel_raw.parquet` contains one observation per lifter and meet, retaining the highest valid Raw total.
+- `entries.parquet` contains the individual attempts, division, placing and entry status.
+- `meets.parquet` records meet dates, locations and participation by regime.
+
+Testing status describes the division entered. It does not establish whether a particular lifter was tested or used a prohibited substance.
+
+## Files and checks
+
+The main analyses are in `persistence/code/`. The shared panel and additional analyses are in `code/`. In each part of the repository, `output/` holds the estimates used in the paper, `figures/` holds the published-format plots, and `paper/` contains the LaTeX tables and the values cited in the text. Supplementary table layouts and the JSON files are archived separately from the R calculations.
+
+The main analysis reproduces all 4,353 entries in the 38 reference files at the stated numerical tolerance. The comparison checks labels and designated counts exactly. For continuous values it allows an absolute difference of 10⁻⁸ plus 10⁻⁸ times the absolute reference value.
+
+The 43 additional results files include simulations, bootstrap intervals and out-of-sample predictions. R draws its own random samples with seed 20261211. Resampling results therefore vary from the archived estimates. The histogram gradient boosting model can also choose different splits and stopping points. The comparison writes differences by column to `work/audit.csv` and `work/audit_stage1.csv`. The figure scripts use the new estimates and may differ in layout from the archived plots.

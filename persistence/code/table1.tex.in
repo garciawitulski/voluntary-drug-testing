@@ -1,0 +1,25 @@
+\begin{table}[!t]
+\caption{\textbf{Persistence of regime choice at events that offered both regimes}}\label{tab:1}
+\small
+\begin{threeparttable}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & (1) & (2) & (3) & (4) & (5) \\
+\midrule
+@estimates@
+@errors@
+\addlinespace
+City fixed effects & No & No & Yes & Yes & No \\
+Year fixed effects & No & No & No & Yes & No \\
+Event fixed effects & No & No & No & No & Yes \\
+@observations@
+@lifters@
+@events@
+@fit@
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Linear probability models of competing in the tested regime, in percentage points. The sample is every decision from the second meet of a lifter in the main sample at an event that offered both regimes to the lifter's sex, outside federations that assign the regime by status, in events with at least two such decisions. Columns 2 to 5 control for sex, age group, experience, the strength quintile of the previous meet and the months since it. Column 5, fixed in advance as the main specification, compares lifters at the same event. Standard errors clustered by lifter in parentheses. * $P<0.10$, ** $P<0.05$, *** $P<0.01$, two-sided.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
