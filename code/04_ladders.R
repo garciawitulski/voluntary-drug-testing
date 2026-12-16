@@ -1,11 +1,8 @@
-# 04_ladders.R - escaleras de cuatro columnas de los modelos centrales (ninguna columna esta elegida como principal)
-# Entradas: output/samples/*.csv   Salida: output/ladders.csv
-# Resultado en puntos porcentuales (0/100). Exposiciones en multiplos de 10 kg.
-# Columnas: (1) sin ajustar; (2) + controles (sexo, grupo de edad, total previo en 100 kg, numero de competencia,
-#   anios desde la competencia previa, cambio del log del peso corporal); (3) + efectos fijos de federacion;
-#   (4) + efectos fijos de anio de la competencia indice. Sin interacciones de efectos fijos.
-# Inferencia (provisional): errores robustos cuando hay una fila por levantador (d1, d2) y agrupados por levantador
-#   cuando hay varias (d3, d4). La misma muestra en las cuatro columnas (fixef.rm = "none").
+# Four specifications on the same sample. Start with the unadjusted model,
+# then add controls, federation fixed effects and year fixed effects in turn.
+# Report changes in percentage points per 10 kg of performance.
+# Use robust standard errors for d1 and d2 and cluster by lifter for d3 and d4.
+# The calling script, 10_performance.R, prepares the samples and collects the estimates.
 suppressPackageStartupMessages({
   library(fixest)
   library(dplyr)
@@ -56,13 +53,13 @@ res <- bind_rows(
   ladder(d3, "none", "antic10 + unexp10", "L5a T->T: sin competencia en 24 meses", clus = TRUE),
   ladder(d4, "none", "antic10 + unexp10", "L5b U->U: sin competencia en 24 meses", clus = TRUE)
 )
-# permanencia en competencia con partes positiva y negativa, las cuatro muestras juntas (el tipo de indice entra como control)
+# Pool the four samples, controlling for the index event type and separating gains from losses.
 pool <- rd("pool.csv")
 ctrl0 <- ctrl
 ctrl <- paste(ctrl0, "+ tipo")
 res <- bind_rows(res, ladder(pool, "none", "antic10_pos + antic10_neg + unexp10_pos + unexp10_neg", "L6 todas: sin competencia en 24 meses; partes positiva y negativa", clus = TRUE))
 ctrl <- ctrl0
-# entrada: siguiente competencia sin controles segun el nivel de fuerza (Dots en multiplos de 50 puntos); sin total previo entre los controles
+# Untested entry by strength in 50-point DOTS units. Omit the previous total from the controls.
 d5 <- rd("d5_entry.csv") %>%
   filter(k >= 1) %>%
   mutate(lvl = 0, gap_y = 0, dlbw = 0) # desde la segunda competencia: la muestra exige dos competencias en la primera federacion; ctrl <- "female + age_g + kbin_f"
@@ -72,7 +69,7 @@ res <- bind_rows(
 )
 ctrl <- ctrl0
 write_csv(res, file.path(ROOT, "output", "ladders.csv"))
-# prueba de simetria en L2: pendiente de la parte positiva igual a la de la negativa (Wald), por columna
+# Test equality of the positive and negative slopes in each L2 specification (Wald test).
 sym <- list()
 dd <- a1[complete.cases(a1[, c("leave", "antic10", "unexp10", "lvl", "gap_y", "dlbw")]), ]
 x <- "antic10_pos + antic10_neg + unexp10_pos + unexp10_neg"

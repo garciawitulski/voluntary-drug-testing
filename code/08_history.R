@@ -105,8 +105,7 @@ dc <- many(list(decomp(us, lab), decomp(us[Federation == "USPA"], "USPA"), decom
 dc[, residuo := cambio - cambios_de_quienes_siguen - repeso_de_quienes_siguen - debutantes - otros_ingresos - salidas]
 stopifnot(max(abs(dc$residuo)) < 1e-10)
 emit("decomp_tested_share", dc)
-# pandas stores these three group summaries as float32 and writes the
-# shortest decimal that round-trips to the same float32 value.
+# Keep the shortest decimal that preserves each single-precision group summary.
 single <- function(x) readBin(writeBin(as.double(x), raw(), size = 4), "double", length(x), size = 4)
 shortest <- function(x) {
   y <- single(x)

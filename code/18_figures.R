@@ -1,7 +1,5 @@
-# 18_figures.R - figuras finales del manuscrito (PDF vectorial y PNG de 600 dpi), ancho de doble columna (180 mm)
-# Entradas: salidas de output/ (08, 09, 12, 15, 16, 17). Salidas: figures/fig1 a fig6 (.pdf y .png)
-# Texto de 6 a 8 puntos al tamanio final; un color por entidad en todas las figuras: azul = con controles o componente
-# anticipado segun el panel indicado en cada leyenda; rojo = sin controles o componente inesperado; verde = agregados.
+# Draw Figures 1–6 from the estimates in work/results/.
+# Save PDF and 600 dpi PNG files to work/figures/.
 suppressPackageStartupMessages({
   library(ggplot2)
   library(dplyr)
@@ -29,7 +27,7 @@ sv <- function(p, name, w, h) {
 }
 lab <- function(x, y, s, col = ink, h = 0, sz = 6, ...) annotate("text", x = x, y = y, label = s, colour = col, hjust = h, size = sz / .pt, lineheight = 0.95, ...)
 
-# ============================================================ Figure 1: the choice, the setting and persistence
+# Figure 1. the choice, the setting and persistence
 bx <- data.frame(
   x0 = c(0.6, 20.7, 40.8, 60.9, 81), x1 = c(19, 39.1, 59.2, 79.3, 99.4), t1 = c("Regime choice", "Preparation", "Openers", "Result", "Next choice"),
   t2 = c("tested or untested\ndivision", "training before\nthe meet", "first attempts, chosen\nbefore lifting", "total lifted\nat the meet", "same regime, the other,\nor no meet in 24 months")
@@ -84,7 +82,7 @@ p1c <- ggplot(sq, aes(h, pct_U_en_tercera)) +
 f1 <- p1a / (p1b | p1c) + plot_layout(heights = c(1, 1.25))
 sv(f1, "fig1_choice_setting", 7.08, 5.0)
 
-# ============================================================ Figure 2: persistence, state dependence and heterogeneity
+# Figure 2. persistence, state dependence and heterogeneity
 hz <- rd("spell_hazards.csv") %>% mutate(x = sl, g = paste(regimen, tipo_racha), aft = grepl("posterior", tipo_racha))
 p2a <- ggplot(hz, aes(x, pct_cambia, colour = regimen, linetype = aft, group = g)) +
   geom_line(linewidth = 0.5) +
@@ -126,7 +124,7 @@ p2c <- ggplot(sm, aes(pct_mismo_regimen_siempre, l)) +
 f2 <- (p2a | p2b | p2c) + plot_layout(widths = c(1.2, 1.1, 1)) & theme(plot.margin = margin(8, 12, 4, 6))
 sv(f2, "fig2_persistence", 7.08, 2.8)
 
-# ============================================================ Figure 3: anticipated gains and what happens after the first untested meet
+# Figure 3. anticipated gains and what happens after the first untested meet
 dm <- rd("fig_dest_means.csv") %>% mutate(
   d = factor(recode(destino, "sigue sin controles" = "Stays\nuntested", "vuelve a controles" = "Returns\nto tested", "sin torneo" = "No meet in\n24 months"), levels = c("Stays\nuntested", "Returns\nto tested", "No meet in\n24 months")),
   cmp = recode(componente, anticipado = "Anticipated", inesperado = "Unexpected")
@@ -170,7 +168,7 @@ p3c <- ggplot(c5, aes(o, estimacion, colour = cmp)) +
 f3 <- (p3a | p3b | p3c)
 sv(f3, "fig3_anticipated", 7.08, 2.8)
 
-# ============================================================ Figure 4: surprises and the state the lifter is in
+# Figure 4. surprises and the state the lifter is in
 tn <- rd("fig_tent.csv") %>%
   filter(componente == "inesperado") %>%
   mutate(v = recode(version, "tres intentos" = "three openers", "solo sentadilla" = "squat opener only"))
@@ -210,7 +208,7 @@ p4b <- ggplot(st, aes(s, estimacion, colour = cmp, shape = sq, group = grp)) +
 f4 <- (p4a | p4b) + plot_layout(widths = c(1, 1.45))
 sv(f4, "fig4_surprises_states", 7.08, 2.9)
 
-# ============================================================ Figure 5: aggregate consequences
+# Figure 5. aggregate consequences
 dc <- rd("decomp_tested_share.csv") %>% filter(ambito == "federaciones mixtas de EE. UU.", anio >= 2017)
 cu <- bind_rows(lapply(
   list(c("cambios_de_quienes_siguen", "Continuing lifters\nchange regime"), c("debutantes", "First-time lifters"), c("otros_ingresos", "Other arrivals"), c("salidas", "Exits"), c("repeso_de_quienes_siguen", "Reweighting"), c("cambio", "Total change")),
@@ -250,7 +248,7 @@ p5b <- ggplot(cvl, aes(dec, v, colour = per)) +
 f5 <- (p5a | p5b) + plot_layout(widths = c(1.35, 1))
 sv(f5, "fig5_aggregate", 7.08, 2.9)
 
-# ============================================================ Figure 6: out-of-sample prediction
+# Figure 6. out-of-sample prediction
 pm <- rd("prediction_metrics.csv")
 pb <- rd("prediction_boot.csv")
 a6 <- pm %>%

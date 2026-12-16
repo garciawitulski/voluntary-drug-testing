@@ -1,11 +1,8 @@
-# 13_dynamic.R - escalera del modelo dinamico de eleccion de regimen
-# Entrada: output/samples/dyn_panel.csv   Salida: output/ladders_dynamic.csv
-# Unidad: competencias de la muestra principal desde la tercera del levantador. Resultado: la competencia es sin controles
-# (0/100). Exposiciones: regimen de la competencia previa (lag_u, 0/1) y proporcion de competencias sin controles antes de
-# la previa (hist_u, 0 a 1). Columnas: (1) sin ajustar; (2) + controles (sexo, grupo de edad, total previo, numero de
-# competencia, anios desde la previa); (3) + efectos fijos de federacion; (4) + efectos fijos de anio. Errores agrupados
-# por levantador. La columna 4 es la principal. El coeficiente de lag_u no identifica
-# dependencia de estado: la historia anterior no agota la heterogeneidad individual.
+# From the third meet onward, relate untested entry (0 or 100) to the previous
+# choice (lag_u) and the share of earlier meets entered untested (hist_u).
+# Column 4 includes controls and federation and year fixed effects. Cluster by lifter.
+# The lag coefficient measures an association. Earlier choices may leave individual
+# differences unobserved, so the coefficient alone cannot establish state dependence.
 suppressPackageStartupMessages({
   library(fixest)
   library(dplyr)

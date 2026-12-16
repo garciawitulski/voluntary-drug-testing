@@ -1,11 +1,6 @@
-# 11_checks.R - chequeos de la etapa B sobre la especificacion elegida (columna 4) y escaleras de las versiones con solo
-# el intento de sentadilla
-# Entradas: output/samples/stageB_analysis.csv, output/samples/ref_openers.csv
-# Salidas: output/checks_col4.csv (estimacion y error estandar analitico de cada chequeo), output/ladders_B.csv
-#   (escaleras de cuatro columnas nuevas), output/passthrough_ladders.csv (chequeo 1)
-# Columna 4: controles (sexo, grupo de edad, total previo, numero de competencia, anios desde la competencia previa,
-#   cambio del log del peso corporal), efectos fijos de federacion y de anio. Errores analiticos: robustos con una fila
-#   por levantador y agrupados por levantador con varias. Los errores finales del texto salen de 11_bootstrap.R.
+# Sensitivity checks for specification 4 with controls and federation and year fixed effects.
+# 10_performance.R supplies the samples. These standard errors are analytical.
+# The paper uses the bootstrap estimates from 11_bootstrap.R.
 suppressPackageStartupMessages({
   library(fixest)
   library(dplyr)
@@ -36,7 +31,7 @@ chk <- bind_rows(
   col4(a1 %>% filter(n_t_before >= 2), "leave", au, "C2_dos_o_mas_previos"), col4(a1 %>% filter(n_t_before == 1), "leave", au, "C2_un_previo"),
   col4(a1 %>% filter(Federation == "USPA"), "leave", au, "C3_USPA", fe = "year"), col4(a1 %>% filter(Federation != "USPA"), "leave", au, "C3_resto"),
   col4(a1 %>% filter(Federation != "RPS"), "leave", au, "C3_sin_RPS"),
-  # RPS no registra los tres intentos iniciales, asi que no entra en la tabla central; el chequeo sin RPS se hace con el realizado neto
+  # RPS lacks all three opening attempts, so use the net realized measure for this check.
   col4(a1, "leave", "res10", "L1r"), col4(a1 %>% filter(Federation != "RPS"), "leave", "res10", "C3_sin_RPS_realizado_neto"),
   col4(a1, "leave", au, "C4_fed_x_anio", fe = "Federation^year"),
   col4(d1 %>% filter(elig), "stay_all", au, "C5_sigue_sin_controles_todos"), col4(d1 %>% filter(elig), "leave_all", au, "C5_vuelve_a_controles_todos"),
@@ -46,7 +41,7 @@ chk <- bind_rows(
   col4(a1, "leave", au, "C6_agrupado_por_torneo", vc = ~meet_id)
 )
 write_csv(chk, file.path(ROOT, "output", "checks_col4.csv"))
-# ---- escaleras de cuatro columnas para las versiones con solo el intento de sentadilla
+# Repeat the four specifications using only the opening squat.
 ladder <- function(d, y, x, id, clus = FALSE) {
   vars <- all.vars(as.formula(paste("~", x)))
   d <- d[complete.cases(d[, c(y, vars, "lvl", "gap_y", "dlbw")]), ]
@@ -79,7 +74,7 @@ lad <- bind_rows(
   ladder(e %>% filter(tipo == "d1_tu"), "none", sq, "L5s sin torneo en 24 meses, solo sentadilla")
 )
 write_csv(lad, file.path(ROOT, "output", "ladders_B.csv"))
-# ---- chequeo 1: traspaso de la sorpresa en sentadilla a los intentos iniciales posteriores (escalera de cuatro columnas)
+# Does an unexpected squat result predict the subsequent opening attempts?
 r <- read_csv(file.path(S, "ref_openers.csv"), show_col_types = FALSE, guess_max = 100000)
 ctl1 <- "g_s + I(g_s^2) + female + age_g + lvl + kbin_f + gap_y + dlbw"
 pt <- function(d, y, id, clus) {
