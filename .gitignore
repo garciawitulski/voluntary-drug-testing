@@ -8,3 +8,9 @@ persistence/data/
 data/base_panel.parquet
 data/pairs.parquet
 output/boot_reps.parquet
+data/raw/
+data/derived/
+logs_stata/
+output_stata/_*.dta
+output_stata/figures/
+output_stata/figures_v3/

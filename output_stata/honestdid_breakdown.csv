@@ -1,0 +1,13 @@
+sample,pre_periods,target,breakdown_Mbar
+main,three placebos,meet0,.246
+main,three placebos,meet1,.223
+main,three placebos,avg01,.234
+main,placebo at meet -2 only,meet0,1.395
+main,placebo at meet -2 only,meet1,1.348
+main,placebo at meet -2 only,avg01,1.371
+f2,three placebos,meet0,.5630000000000001
+f2,three placebos,meet1,.352
+f2,three placebos,avg01,.422
+f2,placebo at meet -2 only,meet0,2.988
+f2,placebo at meet -2 only,meet1,1.945
+f2,placebo at meet -2 only,avg01,2.332

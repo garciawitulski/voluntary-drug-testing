@@ -1,0 +1,1399 @@
+n_raw_t,n_raw_u,Federation,Date,MeetName,MeetCountry,MeetState,MeetTown,event_id
+8,5,365Strong,2026-05-16,Midwest Regional,USA,KY,Morehead,28
+10,10,365Strong,2026-05-16,Kentucky State,USA,KY,Morehead,28
+1,3,365Strong,2024-04-27,Midwest Regional,USA,KY,Prestonsburg,31
+1,4,365Strong,2024-04-27,Kentucky State,USA,KY,Prestonsburg,31
+15,0,365Strong,2019-11-09,Tested Nationals,USA,NC,Charlotte,48
+0,1,365Strong,2019-11-10,Untested Nationals,USA,NC,Charlotte,48
+0,1,AusPL,2024-03-17,ACT State Championships Open,Australia,ACT,Canberra,2652
+25,0,AusPL,2024-03-17,ACT State Championships Drug Tested,Australia,ACT,Canberra,2652
+17,0,AusPL,2024-03-31,Last Chance Qualifier Drug Tested,Australia,ACT,Canberra,2653
+0,3,AusPL,2024-03-31,Last Chance Qualifier Open,Australia,ACT,Canberra,2653
+0,4,AusPL,2024-03-09,Summer Send Off Open,Australia,NSW,Brookvale,2662
+21,0,AusPL,2024-03-09,Summer Send Off Drug Tested,Australia,NSW,Brookvale,2662
+0,5,AusPL,2024-03-30,Hellraiser Cup Open,Australia,NSW,Minchinbury,2670
+18,0,AusPL,2024-03-30,Hellraiser Cup Drug Tested,Australia,NSW,Minchinbury,2670
+16,0,AusPL,2024-03-02,Queensland State Titles Drug Tested,Australia,QLD,Brisbane,2720
+0,9,AusPL,2024-03-02,Queensland State Titles Open,Australia,QLD,Brisbane,2720
+0,5,AusPL,2024-03-09,Cairns Cup Open,Australia,QLD,Cairns,2733
+27,0,AusPL,2024-03-09,Cairns Cup Drug Tested,Australia,QLD,Cairns,2733
+19,0,AusPL,2019-08-10,Drug Tested National Championships,Australia,QLD,Gold Coast,2750
+0,4,AusPL,2019-08-11,Open National Championships,Australia,QLD,Gold Coast,2750
+0,8,AusPL,2022-06-17,Open Nationals,Australia,QLD,Gold Coast,2758
+136,0,AusPL,2022-06-17,Drug Tested Nationals,Australia,QLD,Gold Coast,2758
+0,5,AusPL,2023-12-02,QLD Christmas Cup Open,Australia,QLD,Gold Coast,2762
+73,0,AusPL,2023-12-02,QLD Christmas Cup Tested,Australia,QLD,Gold Coast,2762
+0,1,AusPL,2023-09-02,Townsville Cup Open,Australia,QLD,Townsville,2785
+23,0,AusPL,2023-09-02,Townsville Cup Drug Tested,Australia,QLD,Townsville,2785
+36,0,AusPL,2023-12-10,StrengthHQ Christmas Cup Tested,Australia,VIC,Lilydale,2827
+0,6,AusPL,2023-12-10,Strength HQ Christmas Cup Open,Australia,VIC,Lilydale,2827
+36,0,AusPL,2024-03-03,Victorian State Championships Drug Tested,Australia,VIC,Mount Waverley,2847
+0,5,AusPL,2024-03-03,Victorian State Championships Open,Australia,VIC,Mount Waverley,2847
+0,1,AusPL,2023-11-19,Champions of Geelong Open,Australia,VIC,South Geelong,2851
+38,0,AusPL,2023-11-19,Champions of Geelong Drug Tested,Australia,VIC,South Geelong,2851
+12,2,BPU,2026-11-21,Powerlifting Games,England,,Coventry,3432
+10,5,BPU,2026-11-21,Supermasters,England,,Coventry,3432
+16,0,CPL,2024-03-30,Drug Tested United Strongest Open,Canada,AB,Edmonton,4779
+0,6,CPL,2024-03-30,United Strongest Open,Canada,AB,Edmonton,4779
+49,0,CPL,2022-04-23,Drug Tested Alberta Provincials,Canada,AB,Nisku,4780
+0,18,CPL,2022-04-24,Alberta Provincials,Canada,AB,Nisku,4780
+25,0,CPL,2020-03-14,Tested AB World Qualifier,Canada,AB,Red Deer,4784
+0,7,CPL,2020-03-15,Untested AB World Qualifier,Canada,AB,Red Deer,4784
+36,0,CPL,2023-03-18,Drug Tested Alberta Provincials,Canada,AB,Whitecourt,4785
+0,9,CPL,2023-03-18,Alberta Provincials,Canada,AB,Whitecourt,4785
+29,0,CPL,2022-12-10,Drug Tested BC Winter Showdown,Canada,BC,Duncan,4786
+0,11,CPL,2022-12-11,BC Winter Showdown,Canada,BC,Duncan,4786
+34,0,CPL,2021-08-07,Drug Tested Nationals,Canada,BC,Sidney,4790
+0,13,CPL,2021-08-08,Nationals,Canada,BC,Sidney,4790
+26,0,CPL,2020-11-28,Drug Tested Nationals,Canada,BC,Victoria,4795
+0,17,CPL,2020-11-29,Nationals,Canada,BC,Victoria,4795
+36,0,CPL,2021-11-20,Drug Tested Kabuki Strength Van Isle,Canada,BC,Victoria,4796
+0,14,CPL,2021-11-21,Kabuki Strength Van Isle,Canada,BC,Victoria,4796
+51,0,CPL,2022-06-04,Drug Tested BC Provincial Championships,Canada,BC,Victoria,4797
+0,9,CPL,2022-06-05,BC Provincial Championships,Canada,BC,Victoria,4797
+29,0,CPL,2022-11-26,Drug Tested Tri-City Open,Canada,ON,Cambridge,4799
+0,17,CPL,2022-11-27,Tri-City Open,Canada,ON,Cambridge,4799
+52,0,CPL,2023-07-29,Drug Tested Nationals,Canada,ON,Cambridge,4800
+0,3,CPL,2023-07-30,Nationals,Canada,ON,Cambridge,4800
+0,15,CPL,2022-03-12,Ontario Provincials,Canada,ON,Kingston,4807
+40,0,CPL,2022-03-12,Drug Tested Ontario Provincials,Canada,ON,Kingston,4807
+4,7,FPO,2026-10-17,Paimio Power Weekend - SM-kilpailut,Finland,,Paimio,8909
+0,1,FPO,2026-10-18,Paimio Power Weekend - King of the North,Finland,,Paimio,8909
+45,0,GPL,2026-04-25,Tested Hellenic Titans Full Power Cup,Greece,,Attiki,10835
+0,5,GPL,2026-04-26,Hellenic Titans Full Power Cup,Greece,,Attiki,10835
+51,0,GPL,2025-11-29,Tested Tournament,Greece,,Elefsis,10837
+0,8,GPL,2025-11-30,Tournament,Greece,,Elefsis,10837
+4,2,IPA,2025-03-22,Cincinnati Women's Pro Am - Amateur Day,USA,OH,Cincinnati,11255
+0,3,IPA,2025-03-23,Cincinnati Women's Pro Am - Pro Day,USA,OH,Cincinnati,11255
+6,2,IPA,2026-04-11,Cincinnati Women's Pro/Am - Amateur Day,USA,OH,Cincinnati,11256
+0,3,IPA,2026-04-12,Cincinnati Women's Pro/Am - Pro Day,USA,OH,Cincinnati,11256
+0,5,IPL,2022-06-17,Commonwealth Championships,England,,Coventry,11803
+6,0,IPL,2022-06-17,Drug Tested European Championships,England,,Coventry,11803
+0,26,IPL,2025-06-21,Meet of the Americas,Mexico,,Mexico City,11815
+19,0,IPL,2025-06-21,Tested Meet of the Americas,Mexico,,Mexico City,11815
+5,0,IPL,2019-11-16,Drug Tested Eurasian Championships,Russia,KYA,Krasnoyarsk,11820
+0,12,IPL,2019-11-16,Eurasian Championships,Russia,KYA,Krasnoyarsk,11820
+0,30,IPL,2019-11-15,World Cup,Russia,MOW,Dolgoprudny,11829
+45,0,IPL,2019-11-15,Drug Tested World Cup,Russia,MOW,Dolgoprudny,11829
+42,0,IPL,2021-04-16,Drug Tested European Championships,Russia,MOW,Dolgoprudny,11830
+0,25,IPL,2021-04-17,European Championships,Russia,MOW,Dolgoprudny,11830
+14,0,IPL,2024-10-11,Tested Olympia Pro Powerlifting,USA,NV,Las Vegas,11873
+0,26,IPL,2024-10-11,Olympia Pro Powerlifting,USA,NV,Las Vegas,11873
+0,26,IPL,2025-10-10,Open Olympia Pro Powerlifting,USA,NV,Las Vegas,11875
+29,0,IPL,2025-10-10,Tested Olympia Pro Powerlifting,USA,NV,Las Vegas,11875
+0,25,IPL,2025-03-22,Master's Cup,USA,TX,Aransas Pass,11886
+35,0,IPL,2025-03-22,Tested Master's Cup,USA,TX,Aransas Pass,11886
+25,0,IPL,2024-04-06,Tested Master's Cup,USA,TX,Belton,11887
+0,48,IPL,2024-04-06,Master's Cup,USA,TX,Belton,11887
+0,14,NPL,2023-08-12,Summer Smash,USA,AR,Fayetteville,13898
+20,0,NPL,2023-08-13,Drug Tested Summer Smash,USA,AR,Fayetteville,13898
+14,0,NPL,2025-01-25,Tested Beast Athletes Winter Warfare 6,USA,MT,Kalispell,13939
+0,1,NPL,2025-01-25,Beast Athletes Winter Warfare 6,USA,MT,Kalispell,13939
+0,19,NPL,2025-03-22,Battle of the Four Corners,USA,NM,Farmington,13947
+37,0,NPL,2025-03-22,DT Battle of the Four Corners,USA,NM,Farmington,13947
+0,17,PLU,2024-10-12,Maveriq Mayhem 3,USA,AL,Millbrook,18406
+18,0,PLU,2024-10-12,Drug Tested Maveriq Mayhem 3,USA,AL,Millbrook,18406
+38,0,PLU,2024-10-19,Drug Tested South Bay Strength Co Boo Bash 4,USA,CA,Los Angeles,18430
+0,18,PLU,2024-10-20,South Bay Strength Co Boo Bash 4,USA,CA,Los Angeles,18430
+13,0,PLU,2024-09-15,Tested The Underground Iron Showcase,USA,CA,Upland,18440
+0,17,PLU,2024-09-15,The Underground Iron Showcase,USA,CA,Upland,18440
+0,11,PLU,2024-11-23,DSI Giveback Gauntlet,USA,DE,Newark,18446
+13,0,PLU,2024-11-23,Tested DSI Giveback Gauntlet,USA,DE,Newark,18446
+0,10,PLU,2024-10-05,Atlanta Smash,USA,GA,Atlanta,18451
+9,0,PLU,2024-10-05,Drug Tested Atlanta Smash,USA,GA,Atlanta,18451
+0,13,PLU,2024-12-15,Hoosier Hoedown,USA,IN,Indianapolis,18485
+18,0,PLU,2024-12-15,Drug Tested Hoosier Hoedown,USA,IN,Indianapolis,18485
+0,5,PLU,2024-12-08,Power of Potter III,USA,KY,Winchester,18498
+6,0,PLU,2024-12-08,Tested Power of Potter III,USA,KY,Winchester,18498
+0,8,PLU,2024-10-19,From the Cave to the Grave,USA,MD,Salisbury,18503
+30,0,PLU,2024-10-19,Drug Tested From the Cave to the Grave,USA,MD,Salisbury,18503
+0,10,PLU,2024-12-14,No Luck Needed 5,USA,MD,Salisbury,18504
+33,0,PLU,2024-12-14,Tested No Luck Needed 5,USA,MD,Salisbury,18504
+0,75,PLU,2024-10-25,National Championships,USA,MO,St. Louis,18514
+249,0,PLU,2024-10-25,Tested National Championships,USA,MO,St. Louis,18514
+0,11,PLU,2024-12-15,New Jersey Ice Breaker,USA,NJ,Kenilworth,18527
+33,0,PLU,2024-12-15,Drug Tested New Jersey Ice Breaker,USA,NJ,Kenilworth,18527
+18,0,PLU,2024-11-23,Tested Mid-Ohio Thanksgiving Classic,USA,OH,Columbus,18537
+0,7,PLU,2024-11-24,Mid-Ohio Thanksgiving Classic,USA,OH,Columbus,18537
+27,0,PLU,2024-12-14,Drug Tested Okie Open 2,USA,OK,Edmond,18542
+0,23,PLU,2024-12-14,Okie Open 2,USA,OK,Edmond,18542
+19,0,PLU,2024-11-23,Drug Tested Strength Union Powerlifting Classic,USA,OR,Portland,18545
+0,5,PLU,2024-11-23,Strength Union Powerlifting Classic,USA,OR,Portland,18545
+0,11,PLU,2024-12-14,Primal Open,USA,TX,San Antonio,18572
+23,0,PLU,2024-12-14,Tested Primal Open,USA,TX,San Antonio,18572
+0,16,PLU,2024-11-02,Monster Mash III,USA,UT,Logan,18577
+35,0,PLU,2024-11-02,Drug Tested Monster Mash III,USA,UT,Logan,18577
+22,0,PLU,2024-11-08,Tested American Pro 3,USA,VA,Winchester,18585
+0,33,PLU,2024-11-09,American Pro 3,USA,VA,Winchester,18585
+0,15,PLU,2024-10-19,Liftoberfest,USA,WA,Puyallup,18591
+37,0,PLU,2024-10-19,Drug Tested Liftoberfest,USA,WA,Puyallup,18591
+20,3,RPS,2017-09-16,Women's World Championships,USA,NJ,Newark,19541
+5,3,RPS,2017-09-17,Supreme Iron Warrior World Championships,USA,NJ,Newark,19541
+23,4,RPS,2019-01-26,NJ State & North American Championships,USA,NJ,Newark,19547
+0,0,RPS,2019-01-27,Gear Resurgence,USA,NJ,Newark,19547
+14,1,RPS,2013-07-27,PA State Championships,USA,PA,Lancaster,19742
+23,9,RPS,2013-07-27,Raw Dawg National Championships,USA,PA,Lancaster,19742
+12,3,RPS,2019-07-27,PA State Championships,USA,PA,York,19789
+0,4,RPS,2019-07-27,Team USA Qualifier,USA,PA,York,19789
+0,1,RPU,2022-11-26,All-Russian Palkin Memorial Tournament,Russia,PER,Nytva,20068
+4,0,RPU,2022-11-26,Drug Tested All-Russian Palkin Memorial Tournament,Russia,PER,Nytva,20068
+10,7,UKPU,2025-11-16,Nationals,UK,,Cardiff,33307
+0,3,UKPU,2025-11-16,ZeroW Pro 3,UK,,Cardiff,33307
+0,3,USPA,2023-05-06,Awakening of the Frost Giants,USA,AK,Anchorage,34838
+24,0,USPA,2023-05-06,Drug Tested Awakening of the Frost Giants,USA,AK,Anchorage,34838
+31,0,USPA,2024-05-18,Tested Alaska State Championship,USA,AK,Anchorage,34839
+0,8,USPA,2024-05-18,Alaska State Championship,USA,AK,Anchorage,34839
+13,0,USPA,2025-05-24,Tested Alaska State Championship,USA,AK,Anchorage,34840
+0,9,USPA,2025-05-24,Open Alaska State Championship,USA,AK,Anchorage,34840
+14,0,USPA,2025-09-20,Tested Mac's Power Fest,USA,AK,Eagle River,34842
+0,7,USPA,2025-09-20,Open Mac's Power Fest,USA,AK,Eagle River,34842
+0,5,USPA,2026-02-28,Open 2nd Annual Mac's Power Fest,USA,AK,Eagle River,34843
+20,0,USPA,2026-02-28,Tested 2nd Annual Mac's Power Fest,USA,AK,Eagle River,34843
+0,8,USPA,2022-12-10,Top of the World Classic,USA,AK,Fairbanks,34846
+26,0,USPA,2022-12-11,Drug Tested Top of the World Classic,USA,AK,Fairbanks,34846
+0,10,USPA,2023-12-09,Top of the World Classic,USA,AK,Fairbanks,34847
+27,0,USPA,2023-12-09,Drug Tested Top of the World Classic,USA,AK,Fairbanks,34847
+0,2,USPA,2025-05-31,Open Back to Bama Barbell Bash,USA,AL,Birmingham,34865
+21,0,USPA,2025-05-31,Tested Back to Bama Barbell Bash,USA,AL,Birmingham,34865
+23,0,USPA,2026-01-31,Tested Empire Winter Warfare,USA,AL,Birmingham,34866
+0,5,USPA,2026-01-31,Open Empire Winter Warfare,USA,AL,Birmingham,34866
+0,6,USPA,2026-05-09,Open Back to Bama II,USA,AL,Birmingham,34867
+18,0,USPA,2026-05-09,Tested Back to Bama II,USA,AL,Birmingham,34867
+0,6,USPA,2026-06-20,Open Wildcat Barbell Bash,USA,AL,Florala,34875
+26,0,USPA,2026-06-20,Tested Wildcat Barbell Bash,USA,AL,Florala,34875
+62,0,USPA,2023-02-18,Drug Tested Alabama State Championships,USA,AL,Northport,34905
+0,24,USPA,2023-02-19,Alabama State Championships,USA,AL,Northport,34905
+0,5,USPA,2026-06-20,Open Ozark Open,USA,AR,Bentonville,34917
+20,0,USPA,2026-06-20,Tested Ozark Open,USA,AR,Bentonville,34917
+9,0,USPA,2026-01-31,Tested Arkansas Iron Clash,USA,AR,Fort Smith,34927
+0,8,USPA,2026-01-31,Open Arkansas Iron Clash,USA,AR,Fort Smith,34927
+0,19,USPA,2025-12-13,Open Arizona State Championships,USA,AZ,Chandler,34947
+30,0,USPA,2025-12-13,Tested Arizona State Championships,USA,AZ,Chandler,34947
+0,8,USPA,2025-09-06,Open Sahuarita Gym Classic,USA,AZ,Green Valley,34961
+27,0,USPA,2025-09-06,Tested Sahuarita Gym Classic,USA,AZ,Green Valley,34961
+51,0,USPA,2024-03-30,Tested Driven Strength East Valley Showdown,USA,AZ,Mesa,34965
+0,19,USPA,2024-03-31,Driven Strength East Valley Showdown,USA,AZ,Mesa,34965
+0,8,USPA,2024-09-28,Driven Strength Southwest Masters Regional,USA,AZ,Mesa,34967
+16,0,USPA,2024-09-28,Tested Driven Strength Southwest Masters Regionals,USA,AZ,Mesa,34967
+39,0,USPA,2024-11-09,Tested Driven Strength Arizona State Championships,USA,AZ,Mesa,34968
+0,12,USPA,2024-11-10,Driven Strength Arizona State Championships,USA,AZ,Mesa,34968
+37,0,USPA,2021-08-14,Drug Tested Phoenix Rising,USA,AZ,Phoenix,34989
+0,20,USPA,2021-08-15,Phoenix Rising,USA,AZ,Phoenix,34989
+0,18,USPA,2025-04-12,ATP Powerlifting Open,USA,AZ,Phoenix,34997
+34,0,USPA,2025-04-12,Tested ATP Powerlifting Open,USA,AZ,Phoenix,34997
+0,12,USPA,2026-04-25,Open ATP Powerlifting Invitational,USA,AZ,Phoenix,34998
+40,0,USPA,2026-04-25,Tested ATP Powerlifting Invitational,USA,AZ,Phoenix,34998
+0,28,USPA,2025-07-26,Open Summer Slam,USA,AZ,Tucson,35036
+28,0,USPA,2025-07-26,Tested Summer Slam,USA,AZ,Tucson,35036
+32,0,USPA,2025-10-25,Tested Southwest Regionals,USA,AZ,Tucson,35037
+0,6,USPA,2025-10-25,Open Southwest Regionals,USA,AZ,Tucson,35037
+0,9,USPA,2026-02-21,Open Arizona Powerlifting Classic,USA,AZ,Tucson,35038
+42,0,USPA,2026-02-21,Tested Arizona Powerlifting Classic,USA,AZ,Tucson,35038
+0,36,USPA,2022-10-08,Jacked O'Lantern Powerlifting Championships,USA,CA,Alhambra,35056
+51,0,USPA,2022-10-09,Drug Tested Jacked O'Lantern Powerlifting Championships,USA,CA,Alhambra,35056
+0,4,USPA,2024-07-06,Cursed Barbell,USA,CA,Anaheim,35071
+22,0,USPA,2024-07-06,Tested Cursed Barbell,USA,CA,Anaheim,35071
+0,5,USPA,2024-10-05,The Meet 2: Slaughter Your Total,USA,CA,Anaheim,35073
+50,0,USPA,2024-10-05,Tested The Meet 2,USA,CA,Anaheim,35073
+43,0,USPA,2025-08-02,Tested Anaheim Fit Expo,USA,CA,Anaheim,35074
+0,19,USPA,2025-08-02,Open Anaheim Fit Expo,USA,CA,Anaheim,35074
+48,0,USPA,2025-08-31,Tested OC Summer Jam at Brewery X,USA,CA,Anaheim,35075
+0,5,USPA,2025-08-31,Open OC Summer Jam at Brewery X,USA,CA,Anaheim,35075
+0,6,USPA,2025-10-11,Open The Meet III: Full Power,USA,CA,Anaheim,35077
+32,0,USPA,2025-10-11,Tested The Meet III: Full Power,USA,CA,Anaheim,35077
+0,8,USPA,2025-01-19,NASPOWER Cup Championship,USA,CA,Bakersfield,35116
+7,0,USPA,2025-01-19,Tested NASPOWER Cup Championship,USA,CA,Bakersfield,35116
+0,5,USPA,2025-06-08,Open We are Strong,USA,CA,Bakersfield,35117
+23,0,USPA,2025-06-08,Tested We Are Strong NASPOWER Powerlifting Championships,USA,CA,Bakersfield,35117
+24,0,USPA,2026-06-27,Tested WE ARE THE STRONG 2,USA,CA,Bakersfield,35119
+0,12,USPA,2026-06-27,Open WE ARE THE STRONG 2,USA,CA,Bakersfield,35119
+0,1,USPA,2025-02-22,Open California MEGA State Championships Chino Hills,USA,CA,Chino Hills,35144
+43,0,USPA,2025-02-22,Tested California MEGA State Championships Chino Hills,USA,CA,Chino Hills,35144
+0,11,USPA,2026-02-21,Open The Meet IV: Not Like Us,USA,CA,Chino Hills,35145
+44,0,USPA,2026-02-21,Tested The Meet IV: Not Like Us,USA,CA,Chino Hills,35145
+0,3,USPA,2026-04-18,Open Liz Freel Classic,USA,CA,Chino Hills,35146
+14,0,USPA,2026-04-18,Tested Liz Freel Classic,USA,CA,Chino Hills,35146
+0,8,USPA,2024-03-24,To Infinite and Beyond,USA,CA,Costa Mesa,35166
+29,0,USPA,2024-03-24,Tested To Infinite and Beyond,USA,CA,Costa Mesa,35166
+0,2,USPA,2025-02-22,Open California MEGA State Championships Delano,USA,CA,Delano,35176
+17,0,USPA,2025-02-22,Tested California MEGA State Championships Delano,USA,CA,Delano,35176
+23,0,USPA,2026-03-07,Tested Clash of the Gods,USA,CA,Delano,35177
+0,3,USPA,2026-03-07,Open Clash of the Gods,USA,CA,Delano,35177
+23,0,USPA,2026-03-07,Tested The Break Off Powerlifting Meet,USA,CA,Garden Grove,35206
+0,10,USPA,2026-03-07,Open The Break Off Powerlifting Meet,USA,CA,Garden Grove,35206
+0,37,USPA,2022-05-07,South Bay Beat Down,USA,CA,Harbor City,35224
+49,0,USPA,2022-05-08,Drug Tested South Bay Beat Down,USA,CA,Harbor City,35224
+0,24,USPA,2023-04-01,Liz Freel Classic,USA,CA,Hawaiian Gardens,35230
+22,0,USPA,2023-04-01,Drug Tested Liz Freel Classic,USA,CA,Hawaiian Gardens,35230
+32,0,USPA,2024-04-20,Tested Liz Freel Classic,USA,CA,Hawaiian Gardens,35234
+0,14,USPA,2024-04-20,Liz Freel Classic,USA,CA,Hawaiian Gardens,35234
+0,14,USPA,2025-04-19,Open Liz Freel Classic,USA,CA,Hawaiian Gardens,35238
+47,0,USPA,2025-04-19,Tested Liz Freel Classic,USA,CA,Hawaiian Gardens,35238
+27,0,USPA,2025-05-17,Tested Metroflex Classic,USA,CA,Hawaiian Gardens,35239
+0,15,USPA,2025-05-17,Open Metroflex Classic,USA,CA,Hawaiian Gardens,35239
+27,0,USPA,2026-06-27,Tested Metroflex Classic,USA,CA,Hawaiian Gardens,35242
+0,3,USPA,2026-06-27,Open Metroflex Classic,USA,CA,Hawaiian Gardens,35242
+0,1,USPA,2026-04-11,Open Coachella Valley of Strength,USA,CA,Indio,35273
+11,0,USPA,2026-04-11,Tested Coachella Valley of Strength,USA,CA,Indio,35273
+77,0,USPA,2017-06-10,Drug-Tested Metroflex Classic,USA,CA,Long Beach,35299
+0,22,USPA,2017-06-11,Metroflex Classic,USA,CA,Long Beach,35299
+0,11,USPA,2019-11-09,Old Dogs World Cup,USA,CA,Long Beach,35308
+35,0,USPA,2019-11-10,Drug Tested Legion Sports World Cup,USA,CA,Long Beach,35308
+39,0,USPA,2022-07-30,Drug Tested Barbell Brigade Open,USA,CA,Los Angeles,35332
+0,27,USPA,2022-07-31,Barbell Brigade Open,USA,CA,Los Angeles,35332
+24,0,USPA,2025-01-25,Tested American Cup at the LA Fit Expo,USA,CA,Los Angeles,35335
+0,6,USPA,2025-01-25,Open American Cup at the LA Fit Expo,USA,CA,Los Angeles,35335
+0,16,USPA,2026-01-10,Open American Cup at LA Fit Expo,USA,CA,Los Angeles,35336
+60,0,USPA,2026-01-10,Tested American Cup at LA Fit Expo,USA,CA,Los Angeles,35336
+0,2,USPA,2025-05-31,Open Marysville Classic,USA,CA,Marysville,35342
+9,0,USPA,2025-05-31,Tested Marysville Classic,USA,CA,Marysville,35342
+0,19,USPA,2021-05-15,Battle for the Yard,USA,CA,Murrieta,35380
+31,0,USPA,2021-05-16,Drug Tested Battle for the Yard,USA,CA,Murrieta,35380
+54,0,USPA,2025-11-08,Tested Gas Brake Lift 3,USA,CA,Oakland,35400
+0,2,USPA,2025-11-08,Open Gas Brake Lift 3,USA,CA,Oakland,35400
+58,0,USPA,2026-04-18,Tested Get Bent Oakland's Spring Break,USA,CA,Oakland,35401
+0,1,USPA,2026-04-18,Open Get Bent Oakland's Spring Break,USA,CA,Oakland,35401
+0,32,USPA,2021-11-13,AV Desert Wars,USA,CA,Palmdale,35421
+52,0,USPA,2021-11-14,Drug Tested AV Desert Wars,USA,CA,Palmdale,35421
+9,0,USPA,2026-07-18,Tested BXB Desert Showdown,USA,CA,Palmdale,35425
+0,5,USPA,2026-07-18,Open BXB Desert Showdown,USA,CA,Palmdale,35425
+0,11,USPA,2026-05-16,Open Hangtown Power Fest,USA,CA,Placerville,35427
+15,0,USPA,2026-05-16,Tested Hangtown Power Fest,USA,CA,Placerville,35427
+24,0,USPA,2025-08-02,Tested EVO's Sacramento Strength Fest,USA,CA,Sacramento,35442
+0,5,USPA,2025-08-02,Open EVO's Sacramento Strength Fest,USA,CA,Sacramento,35442
+0,10,USPA,2026-01-31,Open Doug Carroll Untamed Classic,USA,CA,Sacramento,35443
+32,0,USPA,2026-01-31,Tested Doug Carroll Untamed Classic,USA,CA,Sacramento,35443
+11,0,USPA,2024-08-24,Tested SOCAL SHOWCASE,USA,CA,San Diego,35464
+0,3,USPA,2024-08-24,SOCAL SHOWCASE,USA,CA,San Diego,35464
+1,30,USPA,2026-07-12,Tested Heavy Breathing Standard V,USA,CA,San Diego,35465
+0,3,USPA,2026-07-12,Open Heavy Breathing Standard V,USA,CA,San Diego,35465
+0,9,USPA,2026-08-15,Open STS Classic,USA,CA,San Diego,35466
+22,0,USPA,2026-08-15,Tested STS Classic,USA,CA,San Diego,35466
+0,6,USPA,2025-04-12,Open Santa Clara Strength Fest,USA,CA,Santa Clara,35510
+23,0,USPA,2025-04-12,Tested Santa Clara Strength Fest,USA,CA,Santa Clara,35510
+41,0,USPA,2025-06-28,Tested Hella Strength's Powerlifting Tournament,USA,CA,Santa Clara,35511
+0,17,USPA,2025-06-28,Open Hella Strength's Powerlifting Tournament,USA,CA,Santa Clara,35511
+12,0,USPA,2025-09-06,Tested Iron Addicts Powerlifting Meet,USA,CA,Signal Hill,35543
+0,6,USPA,2025-09-06,Open Iron Addicts Powerlifting Meet,USA,CA,Signal Hill,35543
+0,5,USPA,2025-09-13,Open Surf City Open,USA,CA,Vacaville,35573
+7,0,USPA,2025-09-13,Tested Surf City Open,USA,CA,Vacaville,35573
+32,0,USPA,2025-12-13,Tested Old Skool Iron Classic,USA,CA,Vacaville,35574
+0,16,USPA,2025-12-13,Open Old Skool Classic,USA,CA,Vacaville,35574
+0,7,USPA,2026-03-21,Open Southwest Regionals presented by Nightmare Muscle & Old Skool Iron,USA,CA,Vacaville,35575
+36,0,USPA,2026-03-21,Tested Southwest Regionals presented by Nightmare Muscle & Old Skool Iron,USA,CA,Vacaville,35575
+0,3,USPA,2025-08-23,Open Battle at THE GYM,USA,CA,Victorville,35598
+12,0,USPA,2025-08-23,Tested Battle at THE GYM,USA,CA,Victorville,35598
+22,0,USPA,2026-08-22,Tested Battle at THE GYM,USA,CA,Victorville,35599
+0,3,USPA,2026-08-22,Open Battle at THE GYM,USA,CA,Victorville,35599
+43,0,USPA,2022-09-10,Drug Tested Heavy Breathing Standard,USA,CA,Vista,35627
+0,34,USPA,2022-09-11,Heavy Breathing Standard,USA,CA,Vista,35627
+0,7,USPA,2025-12-06,Open Camp Pendleton,USA,CA,Vista,35636
+36,0,USPA,2025-12-06,Tested Camp Pendleton,USA,CA,Vista,35636
+10,0,USPA,2025-05-04,Tested LA Open,USA,CA,Westlake Village,35655
+0,4,USPA,2025-05-04,LA Open,USA,CA,Westlake Village,35655
+30,0,USPA,2022-05-14,Drug Tested Colorado State Championships,USA,CO,Colorado Springs,35688
+0,16,USPA,2022-05-15,Colorado State Championships,USA,CO,Colorado Springs,35688
+48,0,USPA,2022-08-06,Drug Tested Spartan Classic Battle at the Platform,USA,CO,Colorado Springs,35689
+0,17,USPA,2022-08-07,Spartan Classic Battle at the Platform,USA,CO,Colorado Springs,35689
+38,0,USPA,2023-04-01,Drug Tested Colorado State Championships,USA,CO,Colorado Springs,35691
+0,12,USPA,2023-04-02,Colorado State Championships,USA,CO,Colorado Springs,35691
+35,0,USPA,2023-08-05,Drug Tested Spartan Classic: Battle at the Platform II,USA,CO,Colorado Springs,35692
+0,35,USPA,2023-08-06,Spartan Classic: Battle at the Platform II,USA,CO,Colorado Springs,35692
+33,0,USPA,2023-12-09,Drug Tested Snowball Open,USA,CO,Colorado Springs,35694
+0,19,USPA,2023-12-10,Snowball Open,USA,CO,Colorado Springs,35694
+26,0,USPA,2024-08-03,Tested Spartan Classic III,USA,CO,Colorado Springs,35696
+0,25,USPA,2024-08-03,Spartan Classic III,USA,CO,Colorado Springs,35696
+23,0,USPA,2024-12-07,Tested Snowball Open,USA,CO,Colorado Springs,35698
+0,9,USPA,2024-12-07,Snowball Open,USA,CO,Colorado Springs,35698
+0,13,USPA,2025-04-05,Open Colorado State Championship,USA,CO,Colorado Springs,35699
+51,0,USPA,2025-04-05,Tested Colorado State Championship,USA,CO,Colorado Springs,35699
+32,0,USPA,2025-08-02,Tested Spartan Classic IV,USA,CO,Colorado Springs,35700
+0,20,USPA,2025-08-02,Open Spartan Classic IV,USA,CO,Colorado Springs,35700
+0,11,USPA,2025-10-25,Boobies and Barbells III,USA,CO,Colorado Springs,35701
+32,0,USPA,2025-10-25,Tested Boobies and Barbells III,USA,CO,Colorado Springs,35701
+0,7,USPA,2025-12-06,Open Snowball Open,USA,CO,Colorado Springs,35702
+19,0,USPA,2025-12-06,Tested Snowball Open,USA,CO,Colorado Springs,35702
+44,0,USPA,2026-03-21,Tested Spartan Classic,USA,CO,Colorado Springs,35703
+0,16,USPA,2026-03-21,Open Spartan Classic,USA,CO,Colorado Springs,35703
+0,10,USPA,2022-01-08,Iron Warrior Kickoff Classic,USA,CO,Englewood,35723
+38,0,USPA,2022-01-09,Drug Tested Iron Warrior Kickoff Classic,USA,CO,Englewood,35723
+14,0,USPA,2025-02-08,Tested Love at The Bar,USA,CO,Englewood,35725
+0,2,USPA,2025-02-08,Open Love at The Bar,USA,CO,Englewood,35725
+0,3,USPA,2025-06-07,Open Fray for the Fallen,USA,CO,Englewood,35726
+19,0,USPA,2025-06-07,Tested Fray for the Fallen,USA,CO,Englewood,35726
+30,0,USPA,2026-06-06,Tested Fray for the Fallen 3,USA,CO,Englewood,35727
+0,13,USPA,2026-06-06,Open Fray for the Fallen 3,USA,CO,Englewood,35727
+34,0,USPA,2025-07-19,Tested Resilient Classic V,USA,CT,North Haven,35744
+0,7,USPA,2025-07-19,Open Resilient Classic V,USA,CT,North Haven,35744
+37,0,USPA,2026-07-18,Tested Resilient Classic VI,USA,CT,North Haven,35746
+0,6,USPA,2026-07-18,Open Resilient Classic VI,USA,CT,North Haven,35746
+0,5,USPA,2024-09-28,Battle at the Beach,USA,DE,Ocean View,35768
+4,0,USPA,2024-09-28,Tested Battle at the Beach,USA,DE,Ocean View,35768
+49,0,USPA,2020-10-03,Drug Tested Florida State Championships,USA,FL,Clearwater,35773
+0,31,USPA,2020-10-04,The Speakeasy,USA,FL,Clearwater,35773
+0,74,USPA,2023-02-25,Open Battle of the Bay IX,USA,FL,Clearwater,35776
+131,0,USPA,2023-02-26,Drug Tested Battle of the Bay IX,USA,FL,Clearwater,35776
+113,0,USPA,2024-02-24,Tested Battle of the Bay X,USA,FL,Clearwater,35778
+0,83,USPA,2024-02-25,Battle of the Bay X,USA,FL,Clearwater,35778
+0,4,USPA,2024-12-14,Masters of Iron 3,USA,FL,Clearwater,35779
+23,0,USPA,2024-12-14,Tested Masters of Iron 3,USA,FL,Clearwater,35779
+7,0,USPA,2024-12-15,Tested Battle of the Badges 2,USA,FL,Clearwater,35779
+0,6,USPA,2024-12-15,Battle of the Badges 2,USA,FL,Clearwater,35779
+118,0,USPA,2025-02-22,Tested Battle of the Bay XI,USA,FL,Clearwater,35780
+0,38,USPA,2025-02-23,Open Battle of the Bay XI,USA,FL,Clearwater,35780
+0,11,USPA,2025-12-13,Open Masters of Iron 4,USA,FL,Clearwater,35781
+32,0,USPA,2025-12-13,Tested Masters of Iron 4,USA,FL,Clearwater,35781
+98,0,USPA,2026-02-21,Tested Southeast Regionals at Battle of the Bay,USA,FL,Clearwater,35782
+0,43,USPA,2026-02-21,Open Southeast Regionals at Battle of the Bay,USA,FL,Clearwater,35782
+0,36,USPA,2021-02-20,Bending the Bar,USA,FL,Crestview,35789
+53,0,USPA,2021-02-21,Drug Tested Bending the Bar,USA,FL,Crestview,35789
+58,0,USPA,2022-03-19,Drug Tested Bending the Bar,USA,FL,Crestview,35791
+0,25,USPA,2022-03-20,Bending the Bar,USA,FL,Crestview,35791
+0,28,USPA,2023-03-04,Bending The Bar 7,USA,FL,Crestview,35793
+60,0,USPA,2023-03-04,Drug Tested Bending The Bar 2,USA,FL,Crestview,35793
+0,15,USPA,2025-03-08,Bending the Bar 9,USA,FL,Crestview,35798
+39,0,USPA,2025-03-08,Tested Bending the Bar 9,USA,FL,Crestview,35798
+0,58,USPA,2024-07-27,Iron Knightmare 6,USA,FL,Fort Pierce,35809
+35,0,USPA,2024-07-27,Tested Iron Knightmare 6,USA,FL,Fort Pierce,35809
+0,27,USPA,2026-07-11,Open The Iron Knightmare VIII,USA,FL,Fort Pierce,35810
+58,0,USPA,2026-07-11,Tested The Iron Knightmare VIII,USA,FL,Fort Pierce,35810
+0,37,USPA,2025-07-26,Open Iron Knightmare 7,USA,FL,Ft. Pierce,35816
+64,0,USPA,2025-07-26,Tested Iron Knightmare 7,USA,FL,Ft. Pierce,35816
+63,0,USPA,2022-11-19,Drug Tested Miami Throwdown,USA,FL,Hialeah,35820
+0,45,USPA,2022-11-20,Miami Throwdown,USA,FL,Hialeah,35820
+0,41,USPA,2024-11-23,Miami Throwdown November,USA,FL,Homestead,35823
+32,0,USPA,2024-11-23,Tested Miami Throwdown,USA,FL,Homestead,35823
+0,29,USPA,2022-05-14,Jenn Weekend,USA,FL,Lakeland,35827
+31,0,USPA,2022-05-15,Drug Tested Sovereign Open,USA,FL,Lakeland,35827
+27,0,USPA,2025-03-22,Tested Margate Madness,USA,FL,Margate,35830
+0,3,USPA,2025-03-22,Margate Madness,USA,FL,Margate,35830
+0,14,USPA,2026-03-21,Open Margate Madness 3,USA,FL,Margate,35831
+24,0,USPA,2026-03-21,Tested Margate Madness 3,USA,FL,Margate,35831
+0,40,USPA,2025-11-22,Open Miami Throwdown,USA,FL,Miami,35840
+43,0,USPA,2025-11-22,Tested Miami Throwdown,USA,FL,Miami,35840
+0,8,USPA,2025-12-06,Open Navarre Beach Classic,USA,FL,Navarre,35845
+36,0,USPA,2025-12-06,Tested Navarre Beach Classic,USA,FL,Navarre,35845
+0,56,USPA,2021-07-24,The Jenn,USA,FL,Seminole,35880
+50,0,USPA,2021-07-25,Drug Tested Florida State Championship,USA,FL,Seminole,35880
+99,0,USPA,2022-02-19,Drug Tested Battle of the Bay VIII,USA,FL,Seminole,35881
+0,59,USPA,2022-02-20,Battle of the Bay VIII,USA,FL,Seminole,35881
+0,13,USPA,2026-04-25,Open Seminole Strength Showdown 8,USA,FL,Tallahassee,35889
+15,0,USPA,2026-04-25,Tested Seminole Strength Showdown 8,USA,FL,Tallahassee,35889
+0,12,USPA,2016-06-25,Jenn Rotsinger Women's Empowerment Weekend,USA,FL,Tampa,35890
+26,0,USPA,2016-06-26,Jenn Rotsinger Women's Empowerment Weekend Drug Tested,USA,FL,Tampa,35890
+72,0,USPA,2022-08-27,Drug Tested Florida State Championships,USA,FL,Tampa,35901
+0,20,USPA,2022-08-28,Florida State Championships,USA,FL,Tampa,35901
+0,23,USPA,2023-08-19,Florida State Championship,USA,FL,Tampa,35902
+62,0,USPA,2023-08-20,Drug Tested Florida State Championship,USA,FL,Tampa,35902
+82,0,USPA,2024-09-07,Drug Tested Florida State Championship,USA,FL,Tampa,35903
+0,33,USPA,2024-09-08,Florida State Championship,USA,FL,Tampa,35903
+34,0,USPA,2025-06-07,Tested Tampa Strong,USA,FL,Tampa,35904
+0,21,USPA,2025-06-07,Tampa Strong Open,USA,FL,Tampa,35904
+0,20,USPA,2025-08-16,Open Florida State Championships,USA,FL,Tampa,35905
+74,0,USPA,2025-08-16,Tested Florida State Championships,USA,FL,Tampa,35905
+12,0,USPA,2026-06-06,Tested Tampa Strong 2,USA,FL,Tampa,35906
+0,14,USPA,2026-06-06,Open Tampa Strong 2,USA,FL,Tampa,35906
+62,0,USPA,2026-08-15,Tested Florida State Championship,USA,FL,Tampa,35907
+0,24,USPA,2026-08-15,Open Florida State Championship,USA,FL,Tampa,35907
+7,0,USPA,2025-08-16,Tested Masters of Mayhem,USA,GA,Atlanta,35931
+0,1,USPA,2025-08-16,Open Masters of Mayhem,USA,GA,Atlanta,35931
+8,0,USPA,2026-02-14,Tested Iron Affliction,USA,GA,Augusta,35935
+0,4,USPA,2026-02-14,Open Iron Affliction,USA,GA,Augusta,35935
+30,0,USPA,2026-06-13,Tested Dark Iron Society Forge of Strength,USA,GA,Cartersville,35936
+0,11,USPA,2026-06-13,Open Dark Iron Society Forge of Strength,USA,GA,Cartersville,35936
+42,0,USPA,2022-04-01,Drug Tested Tri City Classic,USA,GA,Columbus,35937
+0,38,USPA,2022-04-02,Tri City Classic,USA,GA,Columbus,35937
+41,0,USPA,2023-04-01,Drug Tested Tri-City Classic,USA,GA,Columbus,35938
+0,32,USPA,2023-04-02,Tri-City Classic,USA,GA,Columbus,35938
+0,10,USPA,2025-04-05,Tri-Cities Classic,USA,GA,Columbus,35940
+23,0,USPA,2025-04-05,Tested Tri-Cities Classic,USA,GA,Columbus,35940
+0,6,USPA,2026-04-11,Open Tri-City Classic,USA,GA,Columbus,35941
+23,0,USPA,2026-04-11,Tested Tri-City Classic,USA,GA,Columbus,35941
+9,0,USPA,2025-09-13,Tested The Iron Clash,USA,GA,Commerce,35942
+0,3,USPA,2025-09-13,Open The Iron Clash,USA,GA,Commerce,35942
+0,41,USPA,2023-12-09,Dirty South Powerlifting Championships,USA,GA,Gainesville,35949
+49,0,USPA,2023-12-10,Drug Tested Dirty South Powerlifting Championships,USA,GA,Gainesville,35949
+25,0,USPA,2024-12-14,Tested Winter Classic,USA,GA,Gainesville,35951
+0,15,USPA,2024-12-15,Winter Classic,USA,GA,Gainesville,35951
+18,0,USPA,2025-06-07,Tested The Iron Beast,USA,GA,Gainesville,35952
+0,10,USPA,2025-06-07,The Iron Beast,USA,GA,Gainesville,35952
+0,21,USPA,2025-10-18,Open Southeast Regionals,USA,GA,Gainesville,35953
+67,0,USPA,2025-10-18,Tested Southeast Regionals,USA,GA,Gainesville,35953
+0,17,USPA,2025-12-13,Open Winter Classic 2,USA,GA,Gainesville,35954
+36,0,USPA,2025-12-13,Tested Winter Classic 2,USA,GA,Gainesville,35954
+34,0,USPA,2026-04-18,Tested Iron Beast 2,USA,GA,Gainesville,35955
+0,9,USPA,2026-04-18,Open Iron Beast 2,USA,GA,Gainesville,35955
+0,10,USPA,2023-05-06,Relentless Power,USA,GA,Mableton,35973
+21,0,USPA,2023-05-07,Drug Tested Relentless Power,USA,GA,Mableton,35973
+18,0,USPA,2025-11-15,Tested Syndicate Showdown,USA,GA,Norcross,35990
+0,6,USPA,2025-11-15,Open Syndicate Showdown,USA,GA,Norcross,35990
+8,0,USPA,2024-08-31,Tested Queens of the South,USA,GA,Peachtree City,35991
+0,5,USPA,2024-08-31,Queens of the South,USA,GA,Peachtree City,35991
+0,9,USPA,2025-03-15,Georgia State Open Meet,USA,GA,Savannah,35997
+19,0,USPA,2025-03-15,Tested Georgia State Open Meet,USA,GA,Savannah,35997
+0,3,USPA,2026-03-14,Open Leprechaun Iron Showdown,USA,GA,Savannah,35998
+20,0,USPA,2026-03-14,Tested Leprechaun Iron Showdown,USA,GA,Savannah,35998
+0,6,USPA,2023-06-10,Georgia State Meet,USA,GA,Smyrna,35999
+25,0,USPA,2023-06-11,Drug Tested Georgia State Meet,USA,GA,Smyrna,35999
+13,0,USPA,2025-02-22,Tested Georgia State Powerlifting Championship,USA,GA,Smyrna,36000
+0,5,USPA,2025-02-22,Open Georgia State Powerlifting Championship,USA,GA,Smyrna,36000
+0,7,USPA,2025-05-17,Relentless Power Classic,USA,GA,Smyrna,36001
+14,0,USPA,2025-05-17,Tested Relentless Power Classic,USA,GA,Smyrna,36001
+0,4,USPA,2025-10-04,Open Queens of the South,USA,GA,Smyrna,36002
+11,0,USPA,2025-10-04,Tested Queens of the South,USA,GA,Smyrna,36002
+0,3,USPA,2026-03-28,Open Iron Wars 6,USA,GA,Toccoa,36009
+23,0,USPA,2026-03-28,Tested Iron Wars 6,USA,GA,Toccoa,36009
+0,6,USPA,2024-05-05,Year of the Mana,USA,HI,Honolulu,36031
+25,0,USPA,2024-05-05,Tested Year of the Mana,USA,HI,Honolulu,36031
+0,1,USPA,2025-06-28,Open 808 Championships at HI Fit Expo,USA,HI,Honolulu,36032
+26,0,USPA,2025-06-28,Tested 808 Championships at HI Fit Expo,USA,HI,Honolulu,36032
+24,0,USPA,2026-06-28,Tested 808 Championship at HI FIT Expo,USA,HI,Honolulu,36033
+0,2,USPA,2026-06-28,Open 808 Championship at HI FIT Expo,USA,HI,Honolulu,36033
+0,5,USPA,2026-01-17,Open Moku Nui Powerlifting Championships,USA,HI,Kona,36045
+21,0,USPA,2026-01-17,Tested Moku Nui Powerlifting Championship,USA,HI,Kona,36045
+0,2,USPA,2025-11-23,Open Fall Throwdown in Hawk Town,USA,HI,Nanakuli,36047
+26,0,USPA,2025-11-23,Tested Fall Throwdown in Hawk Town,USA,HI,Nanakuli,36047
+44,0,USPA,2023-06-24,Drug Tested Valley of the Giants Summer Classic,USA,HI,Waianae,36049
+0,11,USPA,2023-06-25,Valley of the Giants Summer Classic,USA,HI,Waianae,36049
+20,0,USPA,2026-02-28,Tested Iron Chapel Rumble,USA,IA,Ankeny,36062
+0,5,USPA,2026-02-28,Open Iron Chapel Rumble,USA,IA,Ankeny,36062
+50,0,USPA,2022-11-05,Drug Tested Midwest Fall Brawl,USA,IA,Des Moines,36082
+0,26,USPA,2022-11-06,Midwest Fall Brawl,USA,IA,Des Moines,36082
+29,0,USPA,2022-12-09,Drug Tested Idaho Open,USA,ID,Idaho Falls,36093
+0,4,USPA,2022-12-10,Idaho Open,USA,ID,Idaho Falls,36093
+12,0,USPA,2025-11-15,Tested Idaho State Championships,USA,ID,Idaho Falls,36099
+0,2,USPA,2025-11-15,Open Idaho State Championships,USA,ID,Idaho Falls,36099
+35,0,USPA,2021-03-06,Drug Tested High Desert Open,USA,ID,New Plymouth,36104
+0,7,USPA,2021-03-06,High Desert Open,USA,ID,New Plymouth,36104
+53,0,USPA,2022-12-03,Drug Tested Rhino's Revenge II,USA,IL,Carol Stream,36124
+0,45,USPA,2022-12-04,Rhino's Revenge II,USA,IL,Carol Stream,36124
+58,0,USPA,2022-07-23,Drug Tested Rockwell Barbell Midwest Challenge,USA,IL,Chicago,36136
+0,26,USPA,2022-07-24,Rockwell Barbell Midwest Challenge,USA,IL,Chicago,36136
+0,10,USPA,2025-04-19,Open Chaos in the Windy City 4,USA,IL,Chicago,36140
+16,0,USPA,2025-04-19,Tested Chaos in the Windy City 4,USA,IL,Chicago,36140
+13,0,USPA,2025-11-15,Tested Illinois State Championships,USA,IL,Chicago,36141
+0,4,USPA,2025-11-15,Open Illinois State Championships,USA,IL,Chicago,36141
+31,0,USPA,2026-04-18,Tested Chaos in the Windy City 5,USA,IL,Chicago,36142
+0,11,USPA,2026-04-18,Open Chaos in the Windy City 5,USA,IL,Chicago,36142
+36,0,USPA,2022-09-10,Drug Tested Illinois State Championships,USA,IL,Lebanon,36148
+0,25,USPA,2022-09-11,Illinois State Championships,USA,IL,Lebanon,36148
+17,0,USPA,2025-06-14,Tested Mad Max Lifts,USA,IL,Lindenhurst,36150
+0,6,USPA,2025-06-14,Open Mad Max Lifts,USA,IL,Lindenhurst,36150
+20,0,USPA,2026-01-31,Tested Taken to the Platform,USA,IL,Lindenhurst,36151
+0,10,USPA,2026-01-31,Open Taken to the Platform,USA,IL,Lindenhurst,36151
+0,3,USPA,2026-07-25,Open Mad Max Lifts,USA,IL,Lindenhurst,36152
+26,0,USPA,2026-07-25,Tested Mad Max Lifts,USA,IL,Lindenhurst,36152
+0,18,USPA,2024-10-12,Strength for Survivors II,USA,IN,Fort Wayne,36165
+23,0,USPA,2024-10-12,Tested Strength For Survivors II,USA,IN,Fort Wayne,36165
+0,4,USPA,2025-06-21,Open Patriot Power,USA,IN,Fort Wayne,36167
+15,0,USPA,2025-06-21,Tested Patriot Power,USA,IN,Fort Wayne,36167
+0,3,USPA,2025-11-15,Open Hoosier State Championships,USA,IN,Fort Wayne,36168
+26,0,USPA,2025-11-15,Tested Hoosier State Championships,USA,IN,Fort Wayne,36168
+0,12,USPA,2026-03-21,Open Northeast Regionals at Shamrock Showdown,USA,IN,Fort Wayne,36169
+32,0,USPA,2026-03-21,Tested Northeast Regionals at Shamrock Showdown,USA,IN,Fort Wayne,36169
+0,6,USPA,2024-08-10,End of Summer Bash,USA,IN,Indianapolis,36202
+15,0,USPA,2024-08-10,Tested End of Summer Bash,USA,IN,Indianapolis,36202
+14,0,USPA,2024-11-03,Tested Indiana State Championship Pt. 1,USA,IN,Indianapolis,36203
+0,1,USPA,2024-11-03,Indiana State Championship Pt. 1,USA,IN,Indianapolis,36203
+19,0,USPA,2024-12-15,Tested Hoosier State Championships Pt. 2,USA,IN,Indianapolis,36204
+0,7,USPA,2024-12-15,Hoosier State Championships Pt. 2,USA,IN,Indianapolis,36204
+0,7,USPA,2025-02-15,Open Kupids Iron Throwdown,USA,IN,Indianapolis,36205
+11,0,USPA,2025-02-15,Tested Kupids Iron Throwdown,USA,IN,Indianapolis,36205
+0,8,USPA,2025-08-23,Open End of Summer Bash,USA,IN,Indianapolis,36206
+19,0,USPA,2025-08-23,Tested End of Summer Bash,USA,IN,Indianapolis,36206
+17,0,USPA,2025-12-06,Tested Hoosier State Championships,USA,IN,Indianapolis,36207
+0,4,USPA,2025-12-06,Open Hoosier State Championships,USA,IN,Indianapolis,36207
+0,3,USPA,2026-07-25,Open Patriot Power,USA,IN,Indianapolis,36208
+30,0,USPA,2026-07-25,Tested Patriot Power,USA,IN,Indianapolis,36208
+42,0,USPA,2019-12-07,Drug Tested Indiana State Championship,USA,IN,Plainfield,36220
+0,35,USPA,2019-12-08,Indiana State Championship,USA,IN,Plainfield,36220
+13,0,USPA,2020-07-18,Drug Tested Unbreakable Warrior,USA,IN,Plainfield,36222
+0,8,USPA,2020-07-19,Unbreakable Warrior,USA,IN,Plainfield,36222
+55,0,USPA,2020-12-12,Drug Tested Indiana State Championships,USA,IN,Plainfield,36223
+0,16,USPA,2020-12-13,Indiana State Championships,USA,IN,Plainfield,36223
+60,0,USPA,2022-12-10,Drug Tested East Race Muscle Open II,USA,IN,South Bend,36227
+0,37,USPA,2022-12-11,East Race Muscle Open II,USA,IN,South Bend,36227
+16,0,USPA,2025-01-18,Tested Grit and Grace Championships,USA,KS,Derby,36233
+0,5,USPA,2025-01-18,Grit and Grace Championships,USA,KS,Derby,36233
+0,14,USPA,2026-07-25,Open Midwest Junior Championship,USA,KS,Derby,36234
+19,0,USPA,2026-07-25,Tested Midwest Junior Championship,USA,KS,Derby,36234
+8,0,USPA,2024-09-15,Tested Lawrence Classic Powerlifting Championships,USA,KS,Lawrence,36242
+0,15,USPA,2024-09-15,Lawrence Classic Powerlifting Championships,USA,KS,Lawrence,36242
+45,0,USPA,2022-09-03,Drug Tested Foundation's Best of the Midwest,USA,KS,Manhattan,36250
+0,21,USPA,2022-09-04,Foundation's Best of the Midwest,USA,KS,Manhattan,36250
+0,5,USPA,2025-06-14,Open Flag Day Powerlifting presented by The Foundation,USA,KS,Manhattan,36253
+17,0,USPA,2025-06-14,Tested Flag Day Powerlifting Presented by The Foundation,USA,KS,Manhattan,36253
+47,0,USPA,2025-04-26,Tested Kansas State Powerlifting Championships,USA,KS,Olathe,36256
+0,13,USPA,2025-04-26,Open Kansas State Powerlifting Championships,USA,KS,Olathe,36256
+0,7,USPA,2025-10-18,Open Battle in the Heartland,USA,KS,Olathe,36257
+28,0,USPA,2025-10-18,Tested Battle in the Heartland,USA,KS,Olathe,36257
+26,0,USPA,2026-04-11,Tested Battle in the Heartland,USA,KS,Olathe,36258
+0,24,USPA,2026-04-11,Open Battle in the Heartland,USA,KS,Olathe,36258
+0,21,USPA,2025-12-06,Open Iron Maidens Of The Midwest 3,USA,KS,Wichita,36283
+31,0,USPA,2025-12-06,Tested Iron Maidens of the Midwest 3,USA,KS,Wichita,36283
+0,20,USPA,2026-02-28,Open Trial by Iron VII,USA,KS,Wichita,36284
+10,0,USPA,2026-02-28,Tested Trial by Iron VII,USA,KS,Wichita,36284
+30,0,USPA,2025-12-07,Tested Kentucky State Championships,USA,KY,Louisville,36333
+0,14,USPA,2025-12-07,Open Kentucky State Championships,USA,KY,Louisville,36333
+0,5,USPA,2025-10-11,Open Kaged Master Barbell Classic,USA,KY,Winchester,36343
+29,0,USPA,2025-10-11,Tested Kaged Master Barbell Classic,USA,KY,Winchester,36343
+45,0,USPA,2026-08-15,Tested Louisiana State Championship,USA,LA,Baton Rouge,36347
+0,25,USPA,2026-08-15,Open Louisiana State Championship,USA,LA,Baton Rouge,36347
+50,0,USPA,2025-11-22,Tested Battle Born Championships Volume 4,USA,LA,Kenner,36350
+0,5,USPA,2025-11-22,Open Battle Born Championships Volume 4,USA,LA,Kenner,36350
+0,11,USPA,2023-08-19,Kabuki Strength Louisiana State Championships,USA,LA,Lafayette,36356
+45,0,USPA,2023-08-19,Drug Tested Iron Rebel Louisiana State Championships,USA,LA,Lafayette,36356
+53,0,USPA,2025-06-28,Tested Unleashed Louisianimal State Championship,USA,LA,Lafayette,36360
+0,23,USPA,2025-06-28,Open Unleashed Louisianimal State Championship,USA,LA,Lafayette,36360
+0,5,USPA,2024-03-30,Battle of the Belles II,USA,LA,Lake Charles,36365
+38,0,USPA,2024-03-30,Tested Battle of the Belles II,USA,LA,Lake Charles,36365
+0,4,USPA,2025-04-05,Battle of the Belles III,USA,LA,Lake Charles,36366
+33,0,USPA,2025-04-05,Tested Battle of the Belles III,USA,LA,Lake Charles,36366
+18,0,USPA,2026-04-11,Tested Battle of the Belles IV,USA,LA,Lake Charles,36367
+0,4,USPA,2026-04-11,Open Battle of the Belles IV,USA,LA,Lake Charles,36367
+0,17,USPA,2020-11-21,North Louisiana Shootout,USA,LA,Shreveport,36373
+30,0,USPA,2020-11-22,Drug Tested North Louisiana Shootout,USA,LA,Shreveport,36373
+0,3,USPA,2024-02-03,Ratchet City Rumble,USA,LA,Shreveport,36375
+34,0,USPA,2024-02-03,Drug Tested Ratchet City Rumble,USA,LA,Shreveport,36375
+59,0,USPA,2026-03-07,Tested Masters Cup,USA,LA,Shreveport,36377
+0,25,USPA,2026-03-07,Open Masters Cup,USA,LA,Shreveport,36377
+14,0,USPA,2026-03-08,Tested Ratchet City Rumble III,USA,LA,Shreveport,36377
+0,2,USPA,2026-03-08,Open Ratchet City Rumble III,USA,LA,Shreveport,36377
+0,18,USPA,2025-10-11,Open Northshore Power Royale 6,USA,LA,Slidell,36384
+39,0,USPA,2025-10-11,Tested Northshore Power Royale 6,USA,LA,Slidell,36384
+69,0,USPA,2024-04-13,Tested High School Nationals,USA,LA,Westwego,36393
+0,3,USPA,2024-04-13,High School Nationals,USA,LA,Westwego,36393
+0,6,USPA,2025-05-10,Open Be Awesome 2nd Birthday Showdown,USA,MA,Amherst,36396
+10,0,USPA,2025-05-10,Tested Be Awesome 2nd Birthday Showdown,USA,MA,Amherst,36396
+0,6,USPA,2026-05-02,Open Awesome Power Open,USA,MA,Amherst,36397
+15,0,USPA,2026-05-02,Tested Awesome Power Open,USA,MA,Amherst,36397
+4,0,USPA,2025-09-13,Tested LFG Open,USA,MA,Carver,36398
+0,3,USPA,2025-09-13,Open LFG Open,USA,MA,Carver,36398
+0,1,USPA,2026-06-13,Open LFG Summer Smash,USA,MA,Carver,36399
+10,0,USPA,2026-06-13,Tested LFG Summer Smash,USA,MA,Carver,36399
+25,0,USPA,2025-10-18,Tested Texas Power Bar Fall-Out,USA,MA,Hanson,36412
+0,8,USPA,2025-10-18,Open Texas Power Bar Fall-Out,USA,MA,Hanson,36412
+0,1,USPA,2026-01-17,Open Millennium Winter Barbell Brawl,USA,MA,Lakeville,36414
+14,0,USPA,2026-01-17,Tested Millennium Winter Barbell Brawl,USA,MA,Lakeville,36414
+0,4,USPA,2025-03-15,Open Maryland State Championships,USA,MD,Columbia,36443
+19,0,USPA,2025-03-15,Tested Maryland State Championships,USA,MD,Columbia,36443
+45,0,USPA,2022-10-08,Drug Tested The Good Guys UN Invitational,USA,MD,Salisbury,36467
+0,18,USPA,2022-10-09,The Good Guys UN Invitational,USA,MD,Salisbury,36467
+39,0,USPA,2022-06-18,Drug Tested King of the Cave,USA,MD,Salsbury,36469
+0,31,USPA,2022-06-19,King of the Cave,USA,MD,Salsbury,36469
+0,13,USPA,2024-08-24,Battle at the Capital,USA,ME,Augusta,36474
+28,0,USPA,2024-08-24,Tested Battle at the Capital,USA,ME,Augusta,36474
+35,0,USPA,2025-04-26,Tested Shogun Showdown II,USA,ME,South Portland,36487
+0,10,USPA,2025-04-26,Open Shogun Showdown II,USA,ME,South Portland,36487
+0,11,USPA,2025-10-04,Open ME State Championship,USA,ME,South Portland,36488
+24,0,USPA,2025-10-04,Tested ME State Championship,USA,ME,South Portland,36488
+0,11,USPA,2026-06-13,Open Shogun Showdown III,USA,ME,South Portland,36489
+35,0,USPA,2026-06-13,Tested Shogun Showdown III,USA,ME,South Portland,36489
+8,0,USPA,2024-11-03,Tested Wolverine Open,USA,MI,Clio,36497
+0,6,USPA,2024-11-03,Wolverine Open,USA,MI,Clio,36497
+22,0,USPA,2025-02-08,Tested Michigan State Championships,USA,MI,Clio,36498
+0,10,USPA,2025-02-09,Michigan State Championships,USA,MI,Clio,36498
+0,8,USPA,2025-10-19,Open Fall Brawl 2.0,USA,MI,Clio,36499
+22,0,USPA,2025-10-19,Tested Fall Brawl 2.0,USA,MI,Clio,36499
+0,15,USPA,2026-02-07,Open Iron Avalanche,USA,MI,Clio,36500
+22,0,USPA,2026-02-07,Tested Iron Avalanche,USA,MI,Clio,36500
+16,0,USPA,2024-07-20,Tested King of the Jungle,USA,MI,Highland,36503
+0,4,USPA,2024-07-20,King of the Jungle,USA,MI,Highland,36503
+0,6,USPA,2026-06-28,Open Summer Strength Showdown,USA,MI,Montrose,36506
+9,0,USPA,2026-06-28,Tested Summer Strength Showdown,USA,MI,Montrose,36506
+0,17,USPA,2026-04-25,Open The Gym 365 II,USA,MN,Elk River,36531
+38,0,USPA,2026-04-25,Tested The Gym 365 II,USA,MN,Elk River,36531
+36,0,USPA,2022-06-11,Drug Tested Bar Benders,USA,MN,Mankato,36534
+0,16,USPA,2022-06-11,Bar Benders,USA,MN,Mankato,36534
+33,0,USPA,2023-03-11,Drug Tested Minnesota State Championship,USA,MN,Woodbury,36540
+0,25,USPA,2023-03-12,Minnesota State Championship,USA,MN,Woodbury,36540
+20,0,USPA,2024-02-18,Drug Tested Missouri State Championship,USA,MO,Columbia,36557
+0,13,USPA,2024-02-18,Missouri State Championship,USA,MO,Columbia,36557
+63,0,USPA,2022-11-12,Drug Tested Built Strong Powerlifting Championships,USA,MO,North Kansas City,36584
+0,19,USPA,2022-11-13,Built Strong Special Olympian Powerlifting Championships,USA,MO,North Kansas City,36584
+0,9,USPA,2025-08-02,Open The Comeback Powerbody 2.0,USA,MO,O'Fallon,36594
+35,0,USPA,2025-08-02,Tested The Comeback Powerbody 2.0,USA,MO,O'Fallon,36594
+26,0,USPA,2026-03-21,Tested Missouri State Championships,USA,MO,O'Fallon,36595
+0,7,USPA,2026-03-21,Open Missouri State Championships,USA,MO,O'Fallon,36595
+0,7,USPA,2026-08-01,Open PowerBody Championship,USA,MO,O'Fallon,36596
+11,0,USPA,2026-08-01,Tested PowerBody Championship,USA,MO,O'Fallon,36596
+22,0,USPA,2026-04-18,Tested Barbell Games,USA,MO,Springfield,36608
+0,6,USPA,2026-04-18,Open Barbell Games,USA,MO,Springfield,36608
+0,3,USPA,2024-08-17,Xcel Summer Mayhem,USA,MO,Waynesville,36629
+12,0,USPA,2024-08-17,Tested Xcel Summer Mayhem,USA,MO,Waynesville,36629
+0,1,USPA,2025-10-04,Open Red White Blue Championships,USA,MO,Waynesville,36632
+18,0,USPA,2025-10-04,Tested Red White and Blue Championships,USA,MO,Waynesville,36632
+41,0,USPA,2024-05-18,Tested Battle on the Backwater,USA,MS,Biloxi,36637
+0,10,USPA,2024-05-19,Battle on the Backwater,USA,MS,Biloxi,36637
+0,7,USPA,2025-06-07,Open Battle on the Backwater,USA,MS,Biloxi,36638
+39,0,USPA,2025-06-07,Tested Battle on the Backwater,USA,MS,Biloxi,36638
+46,0,USPA,2023-01-14,Drug Tested Revolution Fitness Powerlifting Championships,USA,MS,Hattiesburg,36662
+0,28,USPA,2023-01-15,Revolution Fitness Powerlifting Championships,USA,MS,Hattiesburg,36662
+49,0,USPA,2024-01-20,Drug Tested Revolution Fitness Powerlifting Championships,USA,MS,Hattiesburg,36663
+0,34,USPA,2024-01-21,Revolution Fitness Powerlifting Championships,USA,MS,Hattiesburg,36663
+0,19,USPA,2025-01-18,Revolution Fitness Powerlifting Championships,USA,MS,Hattiesburg,36664
+43,0,USPA,2025-01-18,Tested Revolution Fitness Powerlifting Championships,USA,MS,Hattiesburg,36664
+32,0,USPA,2026-01-17,Tested Revolution Fitness Powerlifting Championships II,USA,MS,Hattiesburg,36665
+0,12,USPA,2026-01-17,Open Revolution Fitness Powerlifting Championships II,USA,MS,Hattiesburg,36665
+46,0,USPA,2022-05-21,Drug Tested Battle on the Backwater,USA,MS,Pass Christian,36673
+0,18,USPA,2022-05-22,Battle on the Backwater,USA,MS,Pass Christian,36673
+48,0,USPA,2023-05-20,Drug Tested Battle on the Backwater,USA,MS,Pass Christian,36674
+0,31,USPA,2023-05-21,Battle on the Backwater,USA,MS,Pass Christian,36674
+29,0,USPA,2026-06-27,Tested Battle on the Backwater,USA,MS,Pass Christian,36675
+0,6,USPA,2026-06-27,Open Battle on the Backwater,USA,MS,Pass Christian,36675
+23,0,USPA,2024-08-03,Tested Mississippi State Powerlifting Championships,USA,MS,Richland,36678
+0,15,USPA,2024-08-04,Mississippi State Powerlifting Championships,USA,MS,Richland,36678
+0,14,USPA,2026-07-25,Open Texas Power Bar Mississippi State Championship,USA,MS,Richland,36680
+34,0,USPA,2026-07-25,Tested Texas Power Bar Mississippi State Championship,USA,MS,Richland,36680
+0,11,USPA,2025-03-29,Meet at the Mecca 5,USA,MS,Tupelo,36691
+25,0,USPA,2025-03-29,Tested Meet at the Mecca 5,USA,MS,Tupelo,36691
+0,6,USPA,2026-03-21,Open Meet at the Mecca 6,USA,MS,Tupelo,36692
+23,0,USPA,2026-03-21,Tested Meet at the Mecca 6,USA,MS,Tupelo,36692
+24,0,USPA,2020-07-25,Drug Tested 406 Fit State Championships,USA,MT,Billings,36698
+0,6,USPA,2020-07-25,406 Fit State Championships,USA,MT,Billings,36698
+27,0,USPA,2022-07-16,Drug Tested Wycked Warfare,USA,MT,Bozeman,36699
+0,6,USPA,2022-07-17,Wycked Warfare,USA,MT,Bozeman,36699
+54,0,USPA,2024-05-11,Tested Montana State Championship,USA,MT,Bozeman,36701
+0,6,USPA,2024-05-12,Montana State Championship,USA,MT,Bozeman,36701
+43,0,USPA,2026-08-15,Tested Montana State Championship,USA,MT,Bozeman,36702
+0,14,USPA,2026-08-15,Open Montana State Championship,USA,MT,Bozeman,36702
+0,5,USPA,2025-05-03,Open Montana State Championship,USA,MT,Butte,36703
+46,0,USPA,2025-05-03,Tested Montana State Championships,USA,MT,Butte,36703
+0,4,USPA,2025-09-06,Open Clash of the Titans,USA,MT,Corvallis,36705
+25,0,USPA,2025-09-06,Tested Clash of the Titans,USA,MT,Corvallis,36705
+30,0,USPA,2025-12-06,Tested Rumble in the Big Sky,USA,MT,Great Falls,36709
+0,14,USPA,2025-12-06,Open Rumble in the Big Sky,USA,MT,Great Falls,36709
+0,6,USPA,2025-01-11,Berserkers Banquet,USA,MT,Helena,36715
+3,0,USPA,2025-01-11,Tested Berserkers Banquet,USA,MT,Helena,36715
+49,0,USPA,2022-05-14,Drug Tested Battle of the Big Sky,USA,MT,Kalispell,36733
+0,11,USPA,2022-05-15,Battle of the Big Sky State Championships,USA,MT,Kalispell,36733
+0,15,USPA,2022-12-04,Beast Athletes Winter Warfare,USA,MT,Kalispell,36735
+27,0,USPA,2022-12-04,Drug Tested Beast Athletes Winter Warfare,USA,MT,Kalispell,36735
+0,4,USPA,2026-02-07,Open Big Sky Winter Classic,USA,MT,Kalispell,36739
+42,0,USPA,2026-02-07,Tested Big Sky Winter Classic,USA,MT,Kalispell,36739
+0,5,USPA,2025-08-09,Open Power in the Pride,USA,MT,Lewistown,36740
+18,0,USPA,2025-08-09,Tested Power in the Pride,USA,MT,Lewistown,36740
+0,5,USPA,2024-12-07,Rumble in the Big Sky,USA,MT,Missoula,36742
+30,0,USPA,2024-12-07,Tested Rumble in the Big Sky,USA,MT,Missoula,36742
+25,0,USPA,2024-12-07,Tested The Blue Ridge Classic,USA,NC,East Flat Rock,36760
+0,10,USPA,2024-12-08,The Blue Ridge Classic,USA,NC,East Flat Rock,36760
+0,2,USPA,2026-05-09,Open Mountain Madness,USA,NC,East Flat Rock,36761
+21,0,USPA,2026-05-09,Tested Mountain Madness,USA,NC,East Flat Rock,36761
+0,6,USPA,2025-06-28,Open Fit4Freedom,USA,NC,Fayetteville,36766
+39,0,USPA,2025-06-28,Tested Fit4Freedom,USA,NC,Fayetteville,36766
+0,4,USPA,2025-11-22,Open Turkey Bowl Showdown,USA,NC,Fayetteville,36767
+36,0,USPA,2025-11-22,Tested Turkey Bowl Showdown,USA,NC,Fayetteville,36767
+0,7,USPA,2026-07-18,Open North Carolina State Championship,USA,NC,Fayetteville,36768
+26,0,USPA,2026-07-18,Tested North Carolina State Championship,USA,NC,Fayetteville,36768
+0,7,USPA,2026-02-21,Open Gold's Gym Winter Classic,USA,NC,Goldsboro,36772
+27,0,USPA,2026-02-21,Tested Gold's Gym Winter Classic,USA,NC,Goldsboro,36772
+30,0,USPA,2025-12-06,Tested Blue Ridge Classic,USA,NC,Hendersonville,36784
+0,3,USPA,2025-12-06,Open Blue Ridge Classic,USA,NC,Hendersonville,36784
+27,0,USPA,2025-05-17,Tested Iron of the Galaxy,USA,NC,Hillsborough,36798
+0,13,USPA,2025-05-17,Iron of the Galaxy,USA,NC,Hillsborough,36798
+15,0,USPA,2025-09-13,Tested Honor and Respect,USA,NC,Hillsborough,36799
+0,5,USPA,2025-09-13,Open Honor and Respect,USA,NC,Hillsborough,36799
+0,36,USPA,2024-03-23,Shamrock Showdown 5,USA,NC,Monroe,36806
+69,0,USPA,2024-03-24,Tested Shamrock Showdown 5,USA,NC,Monroe,36806
+0,14,USPA,2025-03-15,Shamrock Showdown,USA,NC,Monroe,36808
+28,0,USPA,2025-03-15,Tested Shamrock Showdown,USA,NC,Monroe,36808
+24,0,USPA,2025-08-23,Tested North Carolina State Championship,USA,NC,Monroe,36809
+0,4,USPA,2025-08-23,Open North Carolina State Championship,USA,NC,Monroe,36809
+43,0,USPA,2026-04-25,Tested Barbell Showdown,USA,NC,Monroe,36810
+0,6,USPA,2026-04-25,Open Barbell Showdown,USA,NC,Monroe,36810
+0,4,USPA,2026-03-07,Open Desmond Jordan Classic 2,USA,NC,Rocky Point,36831
+24,0,USPA,2026-03-07,Tested Desmond Jordan Classic 2,USA,NC,Rocky Point,36831
+0,3,USPA,2026-03-21,Open Pups and PRs,USA,NC,Wake Forest,36832
+14,0,USPA,2026-03-21,Tested Pups and PRs,USA,NC,Wake Forest,36832
+0,7,USPA,2025-11-08,Open Jack King's Powerlifting Championship II,USA,NC,Winston Salem,36833
+28,0,USPA,2025-11-08,Tested Jack King's Gym Powerlifting Championship II,USA,NC,Winston Salem,36833
+31,0,USPA,2024-11-16,Tested Jack Kings Gym Powerlifting Championship,USA,NC,Winston-Salem,36834
+0,15,USPA,2024-11-16,Jack Kings Gym Powerlifting Championship,USA,NC,Winston-Salem,36834
+0,30,USPA,2022-03-26,King of the North,USA,ND,Dickinson,36838
+58,0,USPA,2022-03-27,Drug Tested King of the North,USA,ND,Dickinson,36838
+0,48,USPA,2022-10-01,North Dakota Open,USA,ND,Fargo,36846
+54,0,USPA,2022-10-02,Drug Tested North Dakota Open,USA,ND,Fargo,36846
+21,0,USPA,2026-07-18,Tested Corn and Kilos,USA,NE,Scottsbluff,36858
+0,7,USPA,2026-07-18,Open Corn and Kilos,USA,NE,Scottsbluff,36858
+46,0,USPA,2023-02-18,Drug Tested New Hampshire State Championships,USA,NH,Manchester,36864
+0,6,USPA,2023-02-19,New Hampshire State Championships,USA,NH,Manchester,36864
+18,0,USPA,2023-06-03,Drug Tested Summer Bash,USA,NH,Manchester,36865
+0,7,USPA,2023-06-03,Summer Bash,USA,NH,Manchester,36865
+26,0,USPA,2024-03-09,Tested New Hampshire State Championship,USA,NH,Manchester,36867
+0,4,USPA,2024-03-09,New Hampshire State Championship,USA,NH,Manchester,36867
+12,0,USPA,2024-11-09,Tested Fall Brawl,USA,NH,Manchester,36868
+0,2,USPA,2024-11-09,Fall Brawl,USA,NH,Manchester,36868
+0,1,USPA,2025-03-29,Open NH State Championship,USA,NH,Manchester,36869
+14,0,USPA,2025-03-29,Tested NH State Championship,USA,NH,Manchester,36869
+0,4,USPA,2025-11-29,Open Turkey Power,USA,NH,Manchester,36870
+12,0,USPA,2025-11-29,Tested Turkey Power,USA,NH,Manchester,36870
+22,0,USPA,2026-06-06,Tested Summer Slam,USA,NH,Manchester,36871
+0,5,USPA,2026-06-06,Open Summer Slam,USA,NH,Manchester,36871
+0,7,USPA,2025-02-22,Battle at Atilis IV,USA,NJ,Bellmawr,36882
+19,0,USPA,2025-02-22,Tested Battle at Atilis IV,USA,NJ,Bellmawr,36882
+22,0,USPA,2025-09-20,Tested Atilis Classic,USA,NJ,Bellmawr,36883
+0,7,USPA,2025-09-20,Open Atilis Classic,USA,NJ,Bellmawr,36883
+0,15,USPA,2026-02-21,Open Battle at Atilis V,USA,NJ,Bellmawr,36884
+15,0,USPA,2026-02-21,Tested Battle at Atilis V,USA,NJ,Bellmawr,36884
+0,3,USPA,2025-05-17,Open NJ State Championship,USA,NJ,Eatontown,36895
+23,0,USPA,2025-05-17,Tested NJ State Championship,USA,NJ,Eatontown,36895
+76,0,USPA,2025-11-09,Tested Northeast Regionals,USA,NJ,Eatontown,36896
+0,18,USPA,2025-11-09,Open Northeast Regionals,USA,NJ,Eatontown,36896
+12,0,USPA,2026-03-28,Tested Battle at the Shore,USA,NJ,Eatontown,36897
+0,10,USPA,2026-03-28,Open Battle at the Shore,USA,NJ,Eatontown,36897
+45,0,USPA,2021-10-16,Drug Tested New Mexico State Championships,USA,NM,Albuquerque,36926
+0,29,USPA,2021-10-17,New Mexico State Championships,USA,NM,Albuquerque,36926
+50,0,USPA,2023-12-02,Drug Tested New Mexico State Championships,USA,NM,Albuquerque,36927
+0,24,USPA,2023-12-03,New Mexico State Championships,USA,NM,Albuquerque,36927
+0,7,USPA,2025-06-14,Open Transcend the Bar Albuquerque Classic,USA,NM,Albuquerque,36928
+12,0,USPA,2025-06-14,Tested Transcend the Bar Albuquerque Classic,USA,NM,Albuquerque,36928
+27,0,USPA,2021-01-09,Drug Tested New Mexico State Championship,USA,NM,Farmington,36930
+0,14,USPA,2021-01-10,New Mexico State Championship,USA,NM,Farmington,36930
+0,5,USPA,2022-01-29,La Plata Power Showdown,USA,NM,Farmington,36932
+36,0,USPA,2022-01-30,Drug Tested La Plata Power Showdown,USA,NM,Farmington,36932
+32,0,USPA,2023-02-25,1st Annual Drug Tested Battle of the Four Corners,USA,NM,Farmington,36934
+0,14,USPA,2023-02-26,3rd Annual Battle of the Four Corners,USA,NM,Farmington,36934
+39,0,USPA,2024-03-23,2nd Annual Tested Battle of the Four Corners,USA,NM,Farmington,36935
+0,24,USPA,2024-03-24,4th Annual Battle of the Four Corners,USA,NM,Farmington,36935
+24,0,USPA,2022-05-07,Drug Tested Triple Cross Clash,USA,NM,Las Cruces,36936
+0,11,USPA,2022-05-08,Triple Cross Clash,USA,NM,Las Cruces,36936
+58,0,USPA,2022-11-12,Drug Tested New Mexico State Championships Days of Valor,USA,NM,Las Cruces,36937
+0,19,USPA,2022-11-13,New Mexico State Championships Days of Valor,USA,NM,Las Cruces,36937
+0,6,USPA,2023-05-20,Cowboy's Luck,USA,NM,Santa Fe,36941
+6,0,USPA,2023-05-20,Drug Tested Cowboy's Luck,USA,NM,Santa Fe,36941
+47,0,USPA,2019-09-21,Drug Tested Desert Rampage,USA,NV,Las Vegas,36977
+0,23,USPA,2019-09-22,Desert Rampage,USA,NV,Las Vegas,36977
+51,0,USPA,2023-03-11,Drug Tested Nevada State,USA,NV,Las Vegas,36991
+0,4,USPA,2023-03-12,Nevada State,USA,NV,Las Vegas,36991
+36,0,USPA,2023-09-09,Drug Tested Desert Rampage,USA,NV,Las Vegas,36993
+0,4,USPA,2023-09-09,Desert Rampage,USA,NV,Las Vegas,36993
+56,0,USPA,2024-03-16,Tested Nevada State,USA,NV,Las Vegas,36994
+0,5,USPA,2024-03-17,Nevada State,USA,NV,Las Vegas,36994
+14,0,USPA,2024-09-07,Tested Desert Rampage,USA,NV,Las Vegas,36996
+0,5,USPA,2024-09-07,Desert Rampage,USA,NV,Las Vegas,36996
+22,0,USPA,2025-03-15,Tested Nevada State Championships,USA,NV,Las Vegas,36998
+0,4,USPA,2025-03-15,Nevada State Championships,USA,NV,Las Vegas,36998
+0,4,USPA,2025-05-10,Open Vegas Coalition,USA,NV,Las Vegas,36999
+25,0,USPA,2025-05-10,Tested Vegas Coalition,USA,NV,Las Vegas,36999
+0,4,USPA,2025-09-06,Open Desert Rampage,USA,NV,Las Vegas,37001
+21,0,USPA,2025-09-06,Tested Desert Rampage,USA,NV,Las Vegas,37001
+31,0,USPA,2025-12-13,Tested Smash Iron Fitness II,USA,NV,Las Vegas,37002
+0,5,USPA,2025-12-13,Open Smash Iron Fitness II,USA,NV,Las Vegas,37002
+0,10,USPA,2026-02-28,Open Desert Spring Rampage,USA,NV,Las Vegas,37003
+23,0,USPA,2026-02-28,Tested Desert Spring Rampage,USA,NV,Las Vegas,37003
+0,3,USPA,2026-05-09,Open Vegas Coalition II,USA,NV,Las Vegas,37004
+26,0,USPA,2026-05-09,Tested Vegas Coalition II,USA,NV,Las Vegas,37004
+16,0,USPA,2026-08-15,Tested Nevada State Championship,USA,NV,Las Vegas,37005
+0,2,USPA,2026-08-15,Open Nevada State Championship,USA,NV,Las Vegas,37005
+16,0,USPA,2026-01-24,Tested Northeast Winter Classic,USA,NY,Latham,37022
+0,3,USPA,2026-01-24,Open Northeast Winter Classic,USA,NY,Latham,37022
+7,0,USPA,2026-07-12,Tested ABC Iron Summer Showdown,USA,NY,Latham,37023
+0,7,USPA,2026-07-12,Open ABC Iron Summer Showdown,USA,NY,Latham,37023
+0,2,USPA,2024-05-11,WNY Championships,USA,NY,Niagara Falls,37055
+7,0,USPA,2024-05-11,Tested WNY Championship,USA,NY,Niagara Falls,37055
+10,0,USPA,2024-09-07,Tested New York Fall Brawl,USA,NY,Norwich,37058
+0,2,USPA,2024-09-07,New York Fall Brawl,USA,NY,Norwich,37058
+23,0,USPA,2025-05-25,Tested CNY Open,USA,NY,Norwich,37059
+0,5,USPA,2025-05-25,Open CNY Open,USA,NY,Norwich,37059
+10,0,USPA,2025-11-02,Tested New York State Championship,USA,NY,Norwich,37060
+0,1,USPA,2025-11-02,Open New York State Championship,USA,NY,Norwich,37060
+14,0,USPA,2026-05-03,Tested CNY Championships,USA,NY,Norwich,37061
+0,7,USPA,2026-05-03,Open CNY Championships,USA,NY,Norwich,37061
+0,3,USPA,2025-02-16,Open Winter Classic,USA,NY,Sanborn,37074
+12,0,USPA,2025-02-16,Tested Winter Classic,USA,NY,Sanborn,37074
+0,4,USPA,2026-02-22,Open Winter Classic,USA,NY,Sanborn,37075
+20,0,USPA,2026-02-22,Tested Winter Classic,USA,NY,Sanborn,37075
+7,0,USPA,2026-06-14,Tested WNY Championship,USA,NY,Sanborn,37076
+0,1,USPA,2026-06-14,Open WNY Championship,USA,NY,Sanborn,37076
+4,0,USPA,2025-06-14,Tested Battle of the Gladiators,USA,NY,Utica,37082
+0,10,USPA,2025-06-14,Open Battle of the Gladiators,USA,NY,Utica,37082
+0,8,USPA,2025-12-14,Open Shawn Loomis Memorial Powerlifting Meet,USA,NY,Utica,37083
+6,0,USPA,2025-12-14,Tested Shawn Loomis Memorial Powerlifting Meet,USA,NY,Utica,37083
+0,4,USPA,2024-09-29,Legends Never Die,USA,NY,Webster,37084
+34,0,USPA,2024-09-29,Tested Legends Never Die,USA,NY,Webster,37084
+0,10,USPA,2025-03-30,Open Rochester Grand Prix,USA,NY,Webster,37085
+29,0,USPA,2025-03-30,Tested Rochester Grand Prix,USA,NY,Webster,37085
+7,0,USPA,2025-08-24,Tested Legends Never Die,USA,NY,Webster,37086
+0,4,USPA,2025-08-24,Open Legends Never Die,USA,NY,Webster,37086
+0,5,USPA,2026-04-12,Open Rochester Grand Prix,USA,NY,Webster,37087
+20,0,USPA,2026-04-12,Tested Rochester Grand Prix,USA,NY,Webster,37087
+0,17,USPA,2024-11-17,Ohio Valley Classic,USA,OH,Bridgeport,37100
+30,0,USPA,2024-11-17,Tested Ohio Valley Classic,USA,OH,Bridgeport,37100
+0,4,USPA,2025-11-16,Open Ohio Valley Classic II,USA,OH,Bridgeport,37101
+36,0,USPA,2025-11-16,Tested Ohio Valley Classic II,USA,OH,Bridgeport,37101
+0,23,USPA,2019-02-16,CBUS Lifting Co Barebones Nationals Qualifier,USA,OH,Columbus,37120
+49,0,USPA,2019-02-17,Drug Tested CBUS Lifting Co Barebones Nationals Qualifier,USA,OH,Columbus,37120
+105,0,USPA,2021-09-11,Drug Tested Never Forget,USA,OH,Columbus,37130
+0,39,USPA,2021-09-12,Never Forget,USA,OH,Columbus,37130
+14,0,USPA,2020-09-05,Drug Tested ColdFeet Classic,USA,OH,Dayton,37164
+0,12,USPA,2020-09-06,ColdFeet Classic,USA,OH,Dayton,37164
+12,0,USPA,2020-08-08,Drug Tested Natty in the Nati,USA,OH,Eaton,37172
+0,29,USPA,2020-08-09,Rumble in the Jungle,USA,OH,Eaton,37172
+0,27,USPA,2022-08-06,Pioneer Classic,USA,OH,Hamilton,37178
+104,0,USPA,2022-08-07,Drug Tested Pioneer Classic,USA,OH,Hamilton,37178
+0,20,USPA,2021-04-17,Ohio State Championship,USA,OH,Marietta,37182
+49,0,USPA,2021-04-18,Drug Tested Ohio State Championship,USA,OH,Marietta,37182
+0,7,USPA,2024-08-17,Ladies Night at the Bar,USA,OH,Mentor,37186
+30,0,USPA,2024-08-17,Tested Ladies Night at the Bar,USA,OH,Mentor,37186
+0,11,USPA,2026-04-18,Open Strength for Survivors 3,USA,OH,North Canton,37201
+45,0,USPA,2026-04-18,Tested Strength for Survivors 3,USA,OH,North Canton,37201
+0,13,USPA,2025-10-04,Open Pope's Strength Showdown,USA,OH,North Ridgeville,37202
+31,0,USPA,2025-10-04,Tested Open Pope's Strength Showdown,USA,OH,North Ridgeville,37202
+35,0,USPA,2026-07-11,Tested American Muscle Mayhem,USA,OH,North Ridgeville,37203
+0,9,USPA,2026-07-11,Open American Muscle Mayhem,USA,OH,North Ridgeville,37203
+27,0,USPA,2026-06-27,Tested Clash of the Titans,USA,OH,Ontario,37204
+0,8,USPA,2026-06-27,Open Clash of the Titans,USA,OH,Ontario,37204
+29,0,USPA,2024-12-07,Tested 9 Attempts Before Christmas,USA,OH,Orrville,37212
+0,22,USPA,2024-12-07,9 Attempts Before Christmas,USA,OH,Orrville,37212
+44,0,USPA,2025-09-20,Tested Liftoberfest,USA,OH,Orrville,37213
+0,9,USPA,2025-09-20,Open Liftoberfest,USA,OH,Orrville,37213
+41,0,USPA,2026-02-21,Tested Heartbreakers & Record Takers,USA,OH,Orrville,37214
+0,11,USPA,2026-02-21,Open Heartbreakers & Record Takers,USA,OH,Orrville,37214
+37,0,USPA,2022-02-26,Drug Tested Steel Valley Open,USA,OH,Youngstown,37234
+0,7,USPA,2022-02-27,Steel Valley Open,USA,OH,Youngstown,37234
+8,0,USPA,2025-04-19,Tested Oklahoma State Championships,USA,OK,Moore,37246
+0,9,USPA,2025-04-19,Open Oklahoma State Championships,USA,OK,Moore,37246
+8,0,USPA,2025-10-25,Tested Trinity of Terror Clash,USA,OK,Moore,37247
+0,16,USPA,2025-10-25,Open Trinity of Terror Clash,USA,OK,Moore,37247
+0,11,USPA,2026-04-25,Open Trinity Rise of Str3ngth,USA,OK,Moore,37248
+10,0,USPA,2026-04-25,Tested Trinity Rise of Str3ngth,USA,OK,Moore,37248
+0,16,USPA,2024-06-01,Rise of the Phoenix Open,USA,OK,Oklahoma City,37266
+12,0,USPA,2024-06-01,Tested Rise of the Phoenix Open,USA,OK,Oklahoma City,37266
+12,0,USPA,2025-02-15,Tested Sweetheart Strength Showdown,USA,OK,Oklahoma City,37267
+0,9,USPA,2025-02-15,Open Sweetheart Strength Showdown,USA,OK,Oklahoma City,37267
+11,0,USPA,2025-08-23,Tested Oklahoma Red River Shootout,USA,OK,Oklahoma City,37268
+0,11,USPA,2025-08-23,Open Oklahoma Red River Shootout,USA,OK,Oklahoma City,37268
+0,12,USPA,2025-12-13,Open Legacy of Strength,USA,OK,Oklahoma City,37269
+14,0,USPA,2025-12-13,Tested Legacy of Strength,USA,OK,Oklahoma City,37269
+4,0,USPA,2026-02-21,Tested Rise of the Phoenix,USA,OK,Oklahoma City,37270
+0,20,USPA,2026-02-21,Open Rise of the Phoenix,USA,OK,Oklahoma City,37270
+0,11,USPA,2026-06-27,Open Goddesses of Strength,USA,OK,Oklahoma City,37271
+16,0,USPA,2026-06-27,Tested Goddesses of Strength,USA,OK,Oklahoma City,37271
+67,0,USPA,2025-12-13,Tested Westside Open,USA,OR,Hillsboro,37315
+0,5,USPA,2025-12-13,Open Westside Open,USA,OR,Hillsboro,37315
+15,0,USPA,2026-06-27,Tested Battle for Cascadia,USA,OR,Hillsboro,37316
+0,2,USPA,2026-06-27,Open Battle for Cascadia,USA,OR,Hillsboro,37316
+18,0,USPA,2024-08-03,Tested The Klamath Basin Leprechaun Rumble,USA,OR,Klamath Falls,37317
+0,2,USPA,2024-08-03,The Klamath Basin Leprechaun Rumble,USA,OR,Klamath Falls,37317
+56,0,USPA,2024-02-24,Drug Tested Kabuki Northwest Showdown,USA,OR,Lincoln City,37323
+0,9,USPA,2024-02-24,Kabuki Northwest Showdown,USA,OR,Lincoln City,37323
+0,5,USPA,2025-02-22,Sam Pecktol Big Bastard Clash,USA,OR,Lincoln City,37324
+28,0,USPA,2025-02-22,Tested Sam Pecktol Big Bastard Clash,USA,OR,Lincoln City,37324
+0,41,USPA,2021-06-19,Western Regionals,USA,OR,Newport,37340
+50,0,USPA,2021-06-20,Drug Tested Western Regionals,USA,OR,Newport,37340
+0,25,USPA,2021-12-04,Oregon State Championships,USA,OR,Newport,37341
+39,0,USPA,2021-12-05,Drug Tested Pacific Coast Championships,USA,OR,Newport,37341
+62,0,USPA,2022-06-18,Drug Tested Western Regionals,USA,OR,Newport,37342
+0,30,USPA,2022-06-19,Western Regionals,USA,OR,Newport,37342
+0,40,USPA,2022-12-03,Oregon State Championships,USA,OR,Newport,37343
+60,0,USPA,2022-12-04,Drug Tested Oregon State Championships,USA,OR,Newport,37343
+0,32,USPA,2023-06-17,Western Regionals,USA,OR,Newport,37344
+63,0,USPA,2023-06-18,Drug Tested Western Regionals,USA,OR,Newport,37344
+41,0,USPA,2024-06-15,Tested Western Regionals,USA,OR,Newport,37346
+0,22,USPA,2024-06-15,Western Regionals,USA,OR,Newport,37346
+45,0,USPA,2024-12-07,Tested Oregon State Championships,USA,OR,Newport,37347
+0,23,USPA,2024-12-07,Oregon State Championships,USA,OR,Newport,37347
+36,0,USPA,2025-06-14,Tested Western Regionals,USA,OR,Newport,37348
+0,21,USPA,2025-06-14,Open Western Regionals,USA,OR,Newport,37348
+0,7,USPA,2020-10-24,Idaho State Championships,USA,OR,Ontario,37349
+39,0,USPA,2020-10-25,Drug Tested Idaho State Championships,USA,OR,Ontario,37349
+0,2,USPA,2024-08-17,Hells Canyon Showdown,USA,OR,Ontario,37352
+24,0,USPA,2024-08-17,Tested Hells Canyon Showdown,USA,OR,Ontario,37352
+15,0,USPA,2025-03-15,Tested Border Wars,USA,OR,Ontario,37353
+0,3,USPA,2025-03-15,Border Wars,USA,OR,Ontario,37353
+110,0,USPA,2023-02-18,Drug Tested Kabuki Northwest Showdown,USA,OR,Portland,37361
+0,39,USPA,2023-02-19,Kabuki Northwest Showdown,USA,OR,Portland,37361
+19,0,USPA,2025-05-17,Tested Munsey Mash,USA,OR,Redmond,37364
+0,12,USPA,2025-05-17,Open Munsey Mash,USA,OR,Redmond,37364
+0,2,USPA,2024-07-06,Capital City Showdown,USA,OR,Salem,37366
+13,0,USPA,2024-07-06,Tested Capital City Showdown,USA,OR,Salem,37366
+0,16,USPA,2025-04-19,Outlaw Open,USA,OR,Sisters,37374
+34,0,USPA,2025-04-19,Tested Outlaw Open,USA,OR,Sisters,37374
+10,0,USPA,2025-07-26,Tested Summer Strength Wars,USA,OR,Sisters,37375
+0,3,USPA,2025-07-26,Open Summer Strength Wars,USA,OR,Sisters,37375
+31,0,USPA,2026-04-11,Tested Outlaw Open,USA,OR,Sisters,37376
+0,14,USPA,2026-04-11,Open Outlaw Open,USA,OR,Sisters,37376
+39,0,USPA,2018-02-10,Drug Tested Pacific Northwest Championship,USA,OR,Springfield,37381
+0,12,USPA,2018-02-11,Pacific Northwest Championship,USA,OR,Springfield,37381
+23,0,USPA,2025-09-06,Tested Summer Showdown,USA,OR,Springfield,37396
+0,4,USPA,2025-09-06,Open Summer Showdown,USA,OR,Springfield,37396
+0,5,USPA,2026-02-21,Open PNW Championship,USA,OR,Springfield,37397
+21,0,USPA,2026-02-21,Tested PNW Championship,USA,OR,Springfield,37397
+0,6,USPA,2026-02-14,Open Valentine's Massacre,USA,PA,Downingtown,37431
+12,0,USPA,2026-02-14,Tested Valentine's Massacre,USA,PA,Downingtown,37431
+0,2,USPA,2026-04-26,Open Erie Classic,USA,PA,Erie,37442
+5,0,USPA,2026-04-26,Tested Erie Classic,USA,PA,Erie,37442
+46,0,USPA,2026-05-16,Tested 2nd Pittsburgh Power Fitness Festival,USA,PA,Pittsburgh,37474
+0,16,USPA,2026-05-16,Open 2nd Pittsburgh Power Fitness Festival,USA,PA,Pittsburgh,37474
+18,0,USPA,2025-02-22,Tested Pennsylvania State Championships,USA,PA,Warrington,37485
+0,3,USPA,2025-02-22,Open Pennsylvania State Championships,USA,PA,Warrington,37485
+0,9,USPA,2025-10-25,Open Dawn of the Deadlift,USA,PA,West Chester,37488
+20,0,USPA,2025-10-25,Tested Dawn of the Deadlift,USA,PA,West Chester,37488
+0,3,USPA,2026-05-09,Open Mother of All Meets,USA,PA,West Chester,37489
+14,0,USPA,2026-05-09,Tested Mother of All Meets,USA,PA,West Chester,37489
+18,0,USPA,2025-08-09,Tested Purple Power-All Junior Meet,USA,RI,Bristol,37494
+0,1,USPA,2025-08-09,Open Purple Power-All Junior Meet,USA,RI,Bristol,37494
+0,3,USPA,2026-08-08,Open Purple Power II: All Junior Meet,USA,RI,Bristol,37495
+11,0,USPA,2026-08-08,Tested Purple Power II: All Junior Meet,USA,RI,Bristol,37495
+0,10,USPA,2023-08-19,Powerella,USA,RI,Pawtucket,37505
+29,0,USPA,2023-08-19,Drug Tested Powerella,USA,RI,Pawtucket,37505
+0,6,USPA,2024-12-14,Powerella,USA,RI,Pawtucket,37509
+23,0,USPA,2024-12-14,Tested Powerella,USA,RI,Pawtucket,37509
+0,2,USPA,2025-12-06,Open Powerella,USA,RI,Pawtucket,37513
+37,0,USPA,2025-12-06,Tested Powerella,USA,RI,Pawtucket,37513
+35,0,USPA,2026-04-25,Tested Spring Throwdown,USA,RI,Pawtucket,37514
+0,13,USPA,2026-04-25,Open Spring Throwdown,USA,RI,Pawtucket,37514
+0,6,USPA,2026-07-11,Open The Top Strength Project Raw Meet,USA,RI,Pawtucket,37515
+16,0,USPA,2026-07-11,Tested The Top Strength Project Raw Meet,USA,RI,Pawtucket,37515
+0,39,USPA,2018-10-27,South Carolina State Championship,USA,SC,Columbia,37524
+49,0,USPA,2018-10-28,Drug Tested South Carolina State Championship,USA,SC,Columbia,37524
+0,20,USPA,2021-08-14,South Carolina State Championship,USA,SC,Columbia,37528
+41,0,USPA,2021-08-15,Drug Tested South Carolina State Championship,USA,SC,Columbia,37528
+0,12,USPA,2024-07-20,South Carolina States,USA,SC,Columbia,37533
+26,0,USPA,2024-07-20,Tested South Carolina States,USA,SC,Columbia,37533
+0,8,USPA,2025-10-25,Open Day of the Dead,USA,SC,Mauldin,37553
+19,0,USPA,2025-10-25,Tested Day of the Dead,USA,SC,Mauldin,37553
+6,0,USPA,2026-08-01,Tested South Carolina State Championship,USA,SC,Mauldin,37554
+0,4,USPA,2026-08-01,Open South Carolina State Championship,USA,SC,Mauldin,37554
+0,32,USPA,2023-12-02,Winter Bash 6,USA,SC,Mount Pleasant,37556
+26,0,USPA,2023-12-03,Drug Tested Winter Bash 6,USA,SC,Mount Pleasant,37556
+0,6,USPA,2025-05-03,Holy Armageddon 3,USA,SC,Mount Pleasant,37557
+26,0,USPA,2025-05-03,Tested Holy Armageddon 3,USA,SC,Mount Pleasant,37557
+16,0,USPA,2025-12-13,Tested Winter Bash,USA,SC,Mount Pleasant,37558
+0,13,USPA,2025-12-13,Open Winter Bash,USA,SC,Mount Pleasant,37558
+0,10,USPA,2026-05-02,Open Holy City Armageddon 4,USA,SC,Mount Pleasant,37559
+27,0,USPA,2026-05-02,Tested Holy City Armageddon 4,USA,SC,Mount Pleasant,37559
+52,0,USPA,2022-07-30,Drug Tested Summer Border Wars,USA,SC,Rock Hill,37563
+0,16,USPA,2022-07-31,Border Wars,USA,SC,Rock Hill,37563
+0,10,USPA,2026-04-25,Open Mid-South Classic,USA,TN,Arlington,37584
+11,0,USPA,2026-04-25,Tested Mid-South Classic,USA,TN,Arlington,37584
+0,13,USPA,2026-04-11,Open Fortress Barbell Battle,USA,TN,Clarksville,37593
+24,0,USPA,2026-04-11,Tested Fortress Barbell Battle,USA,TN,Clarksville,37593
+9,0,USPA,2026-06-13,Tested Iron & Forge Invitational,USA,TN,Clarksville,37594
+0,17,USPA,2026-06-13,Open Iron & Forge Invitational,USA,TN,Clarksville,37594
+0,4,USPA,2024-07-27,Kilos for a Cure,USA,TN,Elizabethton,37602
+6,0,USPA,2024-07-27,Tested Kilos for a Cure,USA,TN,Elizabethton,37602
+21,0,USPA,2025-02-22,Tested Mountain Mayhem II,USA,TN,Elizabethton,37603
+0,5,USPA,2025-02-22,Mountain Mayhem II,USA,TN,Elizabethton,37603
+0,1,USPA,2026-06-27,Open Patriot Showdown,USA,TN,Elizabethton,37604
+29,0,USPA,2026-06-27,Tested Patriot Showdown,USA,TN,Elizabethton,37604
+14,0,USPA,2025-01-25,Tested No One Fights Alone,USA,TN,Kingsport,37611
+0,4,USPA,2025-01-25,No One Fights Alone,USA,TN,Kingsport,37611
+15,0,USPA,2025-08-16,Tested Tri-Cities Throwdown III,USA,TN,Kingsport,37612
+0,3,USPA,2025-08-16,Open Tri-Cities Throwdown III,USA,TN,Kingsport,37612
+0,6,USPA,2026-02-07,Open No One Fights Alone II,USA,TN,Kingsport,37613
+6,0,USPA,2026-02-07,Tested No One Fights Alone II,USA,TN,Kingsport,37613
+0,19,USPA,2024-09-28,Iron Compound South Texas Showdown,USA,TX,Aransas Pass,37646
+25,0,USPA,2024-09-28,Tested Iron Compound South Texas Showdown,USA,TX,Aransas Pass,37646
+0,6,USPA,2025-09-27,Open Iron Compound,USA,TX,Aransas Pass,37647
+37,0,USPA,2025-09-27,Tested Iron Compound,USA,TX,Aransas Pass,37647
+0,8,USPA,2026-06-20,Open Iron Compound,USA,TX,Aransas Pass,37648
+17,0,USPA,2026-06-20,Tested Iron Compound,USA,TX,Aransas Pass,37648
+16,0,USPA,2025-12-13,Tested Battle at The PIT,USA,TX,Arlington,37655
+0,12,USPA,2025-12-13,Open Battle at The PIT,USA,TX,Arlington,37655
+0,15,USPA,2024-11-02,Central Texas Showdown presented by Iron Rebel,USA,TX,Austin,37688
+24,0,USPA,2024-11-02,Tested Central Texas Showdown presented by Iron Rebel,USA,TX,Austin,37688
+6,0,USPA,2025-02-08,Tested Queens of Iron,USA,TX,Austin,37689
+0,4,USPA,2025-02-08,Queens of Iron,USA,TX,Austin,37689
+0,11,USPA,2025-07-19,Open Gods of Iron,USA,TX,Austin,37690
+20,0,USPA,2025-07-19,Tested Gods of Iron,USA,TX,Austin,37690
+9,0,USPA,2026-02-28,Tested Queens of Iron,USA,TX,Austin,37691
+0,7,USPA,2026-02-28,Open Queens of Iron,USA,TX,Austin,37691
+10,0,USPA,2026-07-18,Tested Gods of Iron,USA,TX,Austin,37692
+0,16,USPA,2026-07-18,Open Gods of Iron,USA,TX,Austin,37692
+20,0,USPA,2025-03-01,Tested Tomorrow Starts Now,USA,TX,Carrollton,37713
+0,7,USPA,2025-03-01,Tomorrow Starts Now,USA,TX,Carrollton,37713
+0,4,USPA,2026-02-21,Open Tomorrow Starts Now,USA,TX,Carrollton,37714
+18,0,USPA,2026-02-21,Tested Tomorrow Starts Now,USA,TX,Carrollton,37714
+24,0,USPA,2024-07-20,Tested Texas Power Bars Gods of Iron,USA,TX,Dripping Springs,37728
+0,17,USPA,2024-07-20,Texas Power Bars Gods of Iron,USA,TX,Dripping Springs,37728
+21,0,USPA,2024-06-08,Tested Goliath Strength Classic,USA,TX,El Paso,37742
+0,9,USPA,2024-06-08,Goliath Strength Classic,USA,TX,El Paso,37742
+9,0,USPA,2025-02-01,Tested 10th Annual Goliath Classic,USA,TX,El Paso,37743
+0,11,USPA,2025-02-01,10th Annual Goliath Classic,USA,TX,El Paso,37743
+14,0,USPA,2025-10-04,Tested Goliath Strength Showdown,USA,TX,El Paso,37744
+0,10,USPA,2025-10-04,Open Goliath Strength Showdown,USA,TX,El Paso,37744
+20,0,USPA,2026-03-14,Tested Goliath Strength Classic,USA,TX,El Paso,37745
+0,3,USPA,2026-03-14,Open Goliath Strength Classic,USA,TX,El Paso,37745
+14,0,USPA,2025-10-18,Tested Unleash the Beast,USA,TX,Fort Worth,37761
+0,21,USPA,2025-10-18,Open Unleash the Beast,USA,TX,Fort Worth,37761
+9,0,USPA,2026-03-14,Tested Clash of the Barbarians,USA,TX,Fort Worth,37762
+0,23,USPA,2026-03-14,Open Clash of the Barbarians,USA,TX,Fort Worth,37762
+0,14,USPA,2025-08-16,Open Clash of the Goons,USA,TX,Harlingen,37774
+22,0,USPA,2025-08-16,Tested Clash of the Goons,USA,TX,Harlingen,37774
+39,0,USPA,2026-08-15,Tested Clash of the Goons 2,USA,TX,Harlingen,37775
+0,14,USPA,2026-08-15,Open Clash of the Goons 2,USA,TX,Harlingen,37775
+0,16,USPA,2025-05-31,Open TSS Classic,USA,TX,Houston,37787
+30,0,USPA,2025-05-31,Tested TSS Classic,USA,TX,Houston,37787
+0,7,USPA,2026-02-21,Open TSS Classic,USA,TX,Houston,37788
+13,0,USPA,2026-02-21,Tested TSS Classic,USA,TX,Houston,37788
+17,0,USPA,2025-10-04,Tested Texas Strength Showdown Presented by Pioneer,USA,TX,Huffman,37790
+0,19,USPA,2025-10-04,Open Texas Strength Showdown Presented by Pioneer,USA,TX,Huffman,37790
+0,16,USPA,2025-01-04,David Mills Classic,USA,TX,Ingleside,37793
+15,0,USPA,2025-01-04,Tested David Mills Classic,USA,TX,Ingleside,37793
+13,0,USPA,2026-01-10,Tested David Mills Classic,USA,TX,Ingleside,37794
+0,11,USPA,2026-01-10,Open David Mills Classic,USA,TX,Ingleside,37794
+0,26,USPA,2020-07-25,Relentless Power Classic,USA,TX,Katy,37795
+39,0,USPA,2020-07-26,Drug Tested Texas Cup,USA,TX,Katy,37795
+0,29,USPA,2025-03-15,Outlaw Draw,USA,TX,Lubbock,37814
+25,0,USPA,2025-03-15,Tested Outlaw Draw,USA,TX,Lubbock,37814
+0,18,USPA,2025-09-06,Open The Takeover,USA,TX,Lubbock,37815
+25,0,USPA,2025-09-06,Tested The Takeover,USA,TX,Lubbock,37815
+0,15,USPA,2026-03-28,Open Midwest Regionals at Outlaw Draw,USA,TX,Lubbock,37816
+34,0,USPA,2026-03-28,Tested Midwest Regionals at Outlaw Draw,USA,TX,Lubbock,37816
+43,0,USPA,2024-12-07,Tested Bend the Bar,USA,TX,Magnolia,37818
+0,32,USPA,2024-12-07,Bend the Bar,USA,TX,Magnolia,37818
+41,0,USPA,2025-12-06,Tested Bend the Bar,USA,TX,Magnolia,37819
+0,33,USPA,2025-12-06,Open Bend the Bar,USA,TX,Magnolia,37819
+0,14,USPA,2026-04-25,Open Iron Classic,USA,TX,Magnolia,37820
+15,0,USPA,2026-04-25,Tested Iron Classic,USA,TX,Magnolia,37820
+0,19,USPA,2024-08-10,Battle at the Top,USA,TX,Mercedes,37823
+18,0,USPA,2024-08-10,Tested Battle at the Top,USA,TX,Mercedes,37823
+23,0,USPA,2024-10-05,Tested Alchemy Iron Classic,USA,TX,New Caney,37839
+0,27,USPA,2024-10-05,Alchemy Iron Classic,USA,TX,New Caney,37839
+0,11,USPA,2025-05-24,Open Strongest Meet in Texas,USA,TX,Robstown,37846
+14,0,USPA,2025-05-24,Tested Strongest in Texas,USA,TX,Robstown,37846
+0,12,USPA,2024-08-24,Battle of the Legends,USA,TX,Rockwall,37850
+31,0,USPA,2024-08-24,Tested Battle of the Legends,USA,TX,Rockwall,37850
+20,0,USPA,2025-08-23,Tested Texas Red River Shootout,USA,TX,Rockwall,37851
+0,5,USPA,2025-08-23,Open Texas Red River Shootout,USA,TX,Rockwall,37851
+23,0,USPA,2025-04-26,Tested Texas State Championships,USA,TX,San Antonio,37881
+0,20,USPA,2025-04-26,Open Texas State Championships,USA,TX,San Antonio,37881
+0,9,USPA,2026-04-18,Open Alamo City Classic,USA,TX,San Antonio,37882
+17,0,USPA,2026-04-18,Tested Alamo City Classic,USA,TX,San Antonio,37882
+10,0,USPA,2025-11-22,Tested StrengthX Grand Prix,USA,UT,Farmington,37910
+0,13,USPA,2025-11-22,Open StrengthX Grand Prix,USA,UT,Farmington,37910
+0,2,USPA,2023-09-08,Utah State Championship,USA,UT,Hurricane,37914
+20,0,USPA,2023-09-09,Drug Tested Western States Championship,USA,UT,Hurricane,37914
+23,0,USPA,2021-06-04,Drug Tested FitCon Open,USA,UT,Lehi,37920
+0,13,USPA,2021-06-05,FitCon Powerlifting Cup,USA,UT,Lehi,37920
+29,0,USPA,2026-03-07,Tested Utah Open,USA,UT,Murray,37938
+0,15,USPA,2026-03-07,Open Utah Open,USA,UT,Murray,37938
+61,0,USPA,2021-03-05,Drug Tested Utah State Championship,USA,UT,Salt Lake City,37943
+0,30,USPA,2021-03-06,Utah Open,USA,UT,Salt Lake City,37943
+34,0,USPA,2022-03-04,Drug Tested Utah Open,USA,UT,Salt Lake City,37946
+0,20,USPA,2022-03-05,Utah State Championship,USA,UT,Salt Lake City,37946
+42,0,USPA,2022-04-22,Drug Tested Fit Con Open,USA,UT,Salt Lake City,37947
+0,18,USPA,2022-04-23,FitCon Pro Cup,USA,UT,Salt Lake City,37947
+32,0,USPA,2023-05-12,Drug Tested FitCon Open,USA,UT,Sandy,37952
+0,14,USPA,2023-05-13,Multi-ply National Championships,USA,UT,Sandy,37952
+0,5,USPA,2024-03-01,Utah State Championship,USA,UT,Sandy,37954
+38,0,USPA,2024-03-02,Tested Utah State Championship,USA,UT,Sandy,37954
+12,0,USPA,2024-04-12,Drug Tested FitCon Open,USA,UT,Sandy,37955
+0,3,USPA,2024-04-13,FitCon Pro Cup,USA,UT,Sandy,37955
+0,3,USPA,2024-11-09,StrengthX Grand Prix and North American Multi-ply Championship,USA,UT,Sandy,37958
+11,0,USPA,2024-11-09,Tested StrengthX Grand Prix and Multi-ply Championships,USA,UT,Sandy,37958
+0,0,USPA,2025-08-01,Open Multi-ply National Championships,USA,UT,Sandy,37959
+0,0,USPA,2025-08-01,Tested Multi-ply National Championships,USA,UT,Sandy,37959
+0,11,USPA,2025-08-02,Open FitCon Pro Cup,USA,UT,Sandy,37959
+30,0,USPA,2025-08-02,Tested FitCon Pro Cup,USA,UT,Sandy,37959
+7,0,USPA,2026-05-29,Tested FitCon Amateur Powerlifting Cup,USA,UT,Sandy,37960
+11,0,USPA,2026-05-29,Tested FitCon Pro-Am Powerlifting Cup,USA,UT,Sandy,37960
+0,7,USPA,2026-05-29,Open FitCon Pro-Am Powerlifting Cup,USA,UT,Sandy,37960
+0,6,USPA,2026-05-29,Open FitCon Amateur Powerlifting Cup,USA,UT,Sandy,37960
+37,0,USPA,2021-09-10,Drug Tested Western States Championship,USA,UT,South Jordan,37962
+0,29,USPA,2021-09-11,Utah State Championship,USA,UT,South Jordan,37962
+28,0,USPA,2022-09-09,Drug Tested Utah State Championships,USA,UT,South Jordon,37963
+0,9,USPA,2022-09-10,Western States Championships,USA,UT,South Jordon,37963
+0,5,USPA,2025-03-08,Iron Built Invitational Pro-Am East,USA,VA,Ashland,37977
+12,0,USPA,2025-03-08,Tested Iron Built Invitational Pro-Am,USA,VA,Ashland,37977
+10,0,USPA,2025-08-02,Tested Fear the Impossible,USA,VA,Danville,37984
+0,2,USPA,2025-08-02,Open Fear the Impossible,USA,VA,Danville,37984
+0,1,USPA,2026-07-18,Open Summer Bash,USA,VA,Danville,37985
+8,0,USPA,2026-07-18,Tested Summer Bash,USA,VA,Danville,37985
+0,36,USPA,2016-08-13,NOVA Open,USA,VA,Haymarket,37989
+31,0,USPA,2016-08-14,Drug Tested NOVA Open,USA,VA,Haymarket,37989
+46,0,USPA,2022-09-24,Drug Tested Shark City Classic,USA,VA,Norfolk,38010
+0,16,USPA,2022-09-25,Shark City Classic,USA,VA,Norfolk,38010
+37,0,USPA,2023-02-18,Drug Tested Heartbreakers and Record Takers,USA,VA,Richmond,38015
+0,13,USPA,2023-02-19,Heartbreakers and Record Takers,USA,VA,Richmond,38015
+31,0,USPA,2025-04-26,Tested River City Rumble,USA,VA,Richmond,38019
+0,23,USPA,2025-04-26,River City Rumble,USA,VA,Richmond,38019
+12,0,USPA,2026-08-22,Tested River City Takeover,USA,VA,Richmond,38020
+0,8,USPA,2026-08-22,Open River City Takeover,USA,VA,Richmond,38020
+26,0,USPA,2025-05-31,Tested Colonial Clash,USA,VA,Williamsburg,38057
+0,4,USPA,2025-05-31,Open Colonial Clash,USA,VA,Williamsburg,38057
+19,0,USPA,2025-09-06,Tested VA State Championship,USA,VA,Williamsburg,38058
+0,1,USPA,2025-09-06,Open VA State Championship,USA,VA,Williamsburg,38058
+0,10,USPA,2026-06-27,Open Raising Havoc at MaXfit,USA,VA,Williamsburg,38059
+25,0,USPA,2026-06-27,Tested Raising Havoc at MaXfit,USA,VA,Williamsburg,38059
+8,0,USPA,2026-08-22,Tested Meet at the Bar,USA,VT,Middlebury,38063
+0,1,USPA,2026-08-22,Open Meet at the Bar,USA,VT,Middlebury,38063
+19,0,USPA,2026-04-18,Tested Iron Mudder,USA,VT,Morrisville,38069
+0,2,USPA,2026-04-18,Open Iron Mudder,USA,VT,Morrisville,38069
+0,7,USPA,2025-07-19,Open Powermania,USA,WA,Auburn,38081
+22,0,USPA,2025-07-19,Tested Powermania,USA,WA,Auburn,38081
+0,11,USPA,2023-12-09,Sleighin Weights,USA,WA,Bremerton,38098
+35,0,USPA,2023-12-10,Drug Tested Sleighin Weights,USA,WA,Bremerton,38098
+0,3,USPA,2024-07-13,Powermania,USA,WA,Bremerton,38099
+36,0,USPA,2024-07-13,Tested Powermania,USA,WA,Bremerton,38099
+0,10,USPA,2024-12-07,Sleighin Weights,USA,WA,Bremerton,38100
+30,0,USPA,2024-12-07,Tested Sleighin Weights,USA,WA,Bremerton,38100
+24,0,USPA,2025-02-22,Tested Dungeon Fitness Winter Open,USA,WA,Bremerton,38101
+0,12,USPA,2025-02-22,Open Dungeon Fitness,USA,WA,Bremerton,38101
+42,0,USPA,2025-11-09,Tested Northwest Regionals,USA,WA,Bremerton,38102
+0,16,USPA,2025-11-09,Open Northwest Regionals,USA,WA,Bremerton,38102
+0,8,USPA,2025-12-13,Open Sleighin Weights 9,USA,WA,Bremerton,38103
+22,0,USPA,2025-12-13,Tested Sleighin Weights 9,USA,WA,Bremerton,38103
+0,8,USPA,2026-02-28,Open Washington State Open,USA,WA,Bremerton,38104
+16,0,USPA,2026-02-28,Tested Washington State Open,USA,WA,Bremerton,38104
+0,40,USPA,2017-08-19,Washington State Summer Strength Wars,USA,WA,Kennewick,38118
+30,0,USPA,2017-08-20,Drug Tested Washington State Open,USA,WA,Kennewick,38118
+23,0,USPA,2025-02-08,Tested Rumble on the Rubicon II,USA,WA,Kennewick,38125
+0,15,USPA,2025-02-08,Rumble on the Rubicon,USA,WA,Kennewick,38125
+0,8,USPA,2025-10-18,Open Rage on Rubicon,USA,WA,Kennewick,38126
+16,0,USPA,2025-10-18,Tested Rage on Rubicon,USA,WA,Kennewick,38126
+25,0,USPA,2026-06-20,Tested Rumble on the Rubicon,USA,WA,Kennewick,38127
+0,19,USPA,2026-06-20,Open Rumble on the Rubicon,USA,WA,Kennewick,38127
+27,0,USPA,2024-05-18,Tested Kabuki Summer Kickoff,USA,WA,Kirkland,38146
+49,0,USPA,2024-05-18,Tested Emerald City Classic,USA,WA,Kirkland,38146
+0,22,USPA,2024-05-19,Washington State Championships,USA,WA,Kirkland,38146
+0,9,USPA,2024-11-17,DOP Strength Throwdown,USA,WA,Kirkland,38148
+25,0,USPA,2024-11-17,Tested DOP Strength Throwdown,USA,WA,Kirkland,38148
+0,13,USPA,2025-03-08,Washington State Championships,USA,WA,Kirkland,38149
+40,0,USPA,2025-03-08,Tested Washington State Championships,USA,WA,Kirkland,38149
+0,6,USPA,2025-09-20,Open PNW Fall Classic VIII,USA,WA,Kirkland,38150
+22,0,USPA,2025-09-20,Tested PNW Fall Classic VIII,USA,WA,Kirkland,38150
+0,4,USPA,2026-03-28,Open Northwest Power Cup,USA,WA,Kirkland,38151
+34,0,USPA,2026-03-28,Tested Northwest Power Cup,USA,WA,Kirkland,38151
+18,0,USPA,2026-06-27,Tested DOP Strength Throwdown,USA,WA,Kirkland,38152
+0,8,USPA,2026-06-27,Open DOP Strength Throwdown,USA,WA,Kirkland,38152
+0,7,USPA,2021-05-08,PAC Cartel Kilos,USA,WA,Richland,38168
+11,0,USPA,2021-05-09,Drug Tested PAC Cartel Kilos,USA,WA,Richland,38168
+10,0,USPA,2022-08-13,Drug Tested Power Palooza,USA,WA,Richland,38169
+0,7,USPA,2022-08-14,Power Palooza,USA,WA,Richland,38169
+0,2,USPA,2026-03-07,Open Pre-Spring Fling,USA,WA,Spokane Valley,38171
+9,0,USPA,2026-03-07,Tested Pre-Spring Fling,USA,WA,Spokane Valley,38171
+0,11,USPA,2025-05-03,Cinco de Mayo Rumble,USA,WA,Vancouver,38189
+42,0,USPA,2025-05-03,Tested Cinco de Mayo Rumble,USA,WA,Vancouver,38189
+19,0,USPA,2025-10-18,Tested Pumpkin Power Classic,USA,WA,Vancouver,38190
+0,10,USPA,2025-10-18,Open Pumpkin Power Classic,USA,WA,Vancouver,38190
+0,7,USPA,2026-03-28,Open Strength in Bloom,USA,WA,Vancouver,38191
+33,0,USPA,2026-03-28,Tested Strength in Bloom,USA,WA,Vancouver,38191
+15,0,USPA,2026-07-18,Tested Iron Solstice,USA,WA,Vancouver,38192
+0,4,USPA,2026-07-18,Open Iron Solstice,USA,WA,Vancouver,38192
+0,9,USPA,2026-06-13,Open The Grind Battle,USA,WI,Coleman,38195
+9,0,USPA,2026-06-13,Tested The Grind Battle,USA,WI,Coleman,38195
+0,41,USPA,2022-05-14,Badger Brawl by Iron Rebel,USA,WI,Madison,38196
+42,0,USPA,2022-05-15,Drug Tested Capps Texas Powerbar Classic,USA,WI,Madison,38196
+0,12,USPA,2022-09-24,Badger Cup by Texas Power Bars,USA,WI,Madison,38197
+33,0,USPA,2022-09-25,Drug Tested Iron Rebel Rampage,USA,WI,Madison,38197
+0,4,USPA,2026-02-07,Open Swoleman Classic V,USA,WI,Reedsburg,38217
+16,0,USPA,2026-02-07,Tested Swoleman Classic V,USA,WI,Reedsburg,38217
+0,23,USPA,2025-10-25,Open Midwest Regionals,USA,WI,Wisconsin Dells,38223
+59,0,USPA,2025-10-25,Tested Midwest Regionals,USA,WI,Wisconsin Dells,38223
+0,23,USPA,2016-12-03,Holiday Havoc Powerlifting,USA,WV,Fairmont,38236
+25,0,USPA,2016-12-04,Drug Tested Holiday Havoc Powerlifting,USA,WV,Fairmont,38236
+23,0,USPA,2020-12-12,Drug Tested West Virginia State Championship,USA,WV,Morgantown,38255
+0,1,USPA,2020-12-13,West Virginia State Championship,USA,WV,Morgantown,38255
+21,0,USPA,2025-08-16,Tested Weirton Warfare,USA,WV,Weirton,38262
+0,8,USPA,2025-08-16,Open Weirton Warfare,USA,WV,Weirton,38262
+0,25,USPA,2021-04-17,Wyoming State Championship,USA,WY,Laramie,38278
+42,0,USPA,2021-04-18,Drug Tested Wyoming State Championship,USA,WY,Laramie,38278
+29,0,USPA,2021-10-02,Drug Tested Cowboy Open,USA,WY,Laramie,38279
+0,26,USPA,2021-10-03,Cowboy Open,USA,WY,Laramie,38279
+37,0,USPA,2022-06-11,Drug Tested Wyoming State Championships,USA,WY,Laramie,38280
+0,19,USPA,2022-06-12,Wyoming State Championships,USA,WY,Laramie,38280
+17,0,USPA,2023-06-10,Drug Tested Wyoming State Championship,USA,WY,Laramie,38281
+0,5,USPA,2023-06-11,Wyoming State Championship,USA,WY,Laramie,38281
+45,0,USPA,2024-04-27,Tested Wyoming State Championship,USA,WY,Laramie,38282
+0,12,USPA,2024-04-27,Wyoming State Championship,USA,WY,Laramie,38282
+0,7,USPA,2025-09-27,Open Cowboy Open II,USA,WY,Laramie,38283
+38,0,USPA,2025-09-27,Tested Cowboy Open II,USA,WY,Laramie,38283
+54,0,USPA,2025-05-03,Tested Wyoming State Championships,USA,WY,Sheridan,38291
+0,14,USPA,2025-05-03,Open Wyoming State Championships,USA,WY,Sheridan,38291
+7,3,WPC-RUS,2017-05-20,Far Eastern Federal District Cup,Russia,KHA,Khabarovsk,41692
+0,0,WPC-RUS,2017-05-20,Khabarovsk Open Cup,Russia,KHA,Khabarovsk,41692
+135,32,WPC-RUS,2015-02-20,Megapolis Tournament,Russia,MOW,Moscow,41751
+0,30,WPC-RUS,2015-02-21,Good Gym Cup,Russia,MOW,Moscow,41751
+29,15,WPC-RUS,2014-03-22,Russian Open Cup,Russia,VLG,Vologda,41942
+71,16,WPC-RUS,2014-03-22,Siberian Bear Tournament,Russia,VLG,Vologda,41942
+0,17,WPCCP,2025-04-25,High School Nationals,Canada,ON,Kitchener,42081
+18,3,WPCCP,2025-04-26,Raw & Classic Raw Nationals - Kitchener,Canada,ON,Kitchener,42081
+0,69,WPC,2021-11-15,World Championships,Portugal,,Trofa,42140
+21,0,WPC,2021-11-15,Amateur World Cup,Portugal,,Trofa,42140
+0,15,WPC,2016-08-10,World Champions Cup,Russia,KRS,Kursk,42175
+67,0,WPC,2016-08-10,Amateur World Championships,Russia,KRS,Kursk,42175
+16,3,WPF-RUS,2020-09-19,PROMotion,Russia,MOW,Moscow,42353
+0,19,WPF-RUS,2020-09-20,PROMotion,Russia,MOW,Moscow,42353
+1,3,WPO,2026-10-17,World Cup,USA,PA,York,42412
+0,0,WPO,2026-10-18,Pro,USA,PA,York,42412
+0,7,WRPF-CAN,2025-03-08,No Rest for the Wicked,Canada,AB,Edmonton,42642
+14,0,WRPF-CAN,2025-03-08,Drug Tested No Rest for the Wicked,Canada,AB,Edmonton,42642
+22,0,WRPF-CAN,2025-05-03,Drug Tested Pirates of the Platform,Canada,AB,Lethbridge,42644
+0,19,WRPF-CAN,2025-05-03,Pirates of the Platform,Canada,AB,Lethbridge,42644
+22,0,WRPF-CAN,2023-07-22,Drug Tested Nationals,Canada,AB,Nanton,42645
+10,3,WRPF-CAN,2023-07-23,Nationals,Canada,AB,Nanton,42645
+0,12,WRPF-CAN,2023-10-07,Van Isle,Canada,BC,Duncan,42646
+36,0,WRPF-CAN,2023-10-07,Drug Tested Van Isle,Canada,BC,Duncan,42646
+0,10,WRPF-CAN,2023-06-17,Metal Mayhem,Canada,BC,Surrey,42649
+35,0,WRPF-CAN,2023-06-17,Drug Tested Metal Mayhem,Canada,BC,Surrey,42649
+17,0,WRPF-CAN,2023-04-15,Drug Tested Steele Town Showdown,Canada,MB,Selkirk,42652
+0,6,WRPF-CAN,2023-04-15,Steele Town Showdown,Canada,MB,Selkirk,42652
+0,4,WRPF-CAN,2025-04-25,Raw Power Beast of the East,Canada,NS,Halifax,42657
+9,0,WRPF-CAN,2025-04-25,Drug Tested Raw Power Beast of the East,Canada,NS,Halifax,42657
+0,6,WRPF-CAN,2023-05-27,Apex Opentational,Canada,ON,Burlington,42660
+19,0,WRPF-CAN,2023-05-27,Drug Tested Apex Opentational,Canada,ON,Burlington,42660
+137,0,WRPF-CAN,2024-10-05,Drug Tested Fall Fury 2,Canada,ON,Burlington,42664
+0,31,WRPF-CAN,2024-10-05,Fall Fury 2,Canada,ON,Burlington,42664
+80,0,WRPF-CAN,2025-11-08,Drug Tested Nationals,Canada,ON,Burlington,42665
+0,19,WRPF-CAN,2025-11-08,Nationals,Canada,ON,Burlington,42665
+0,12,WRPF-CAN,2023-03-25,Royal City Rumble,Canada,ON,Guelph,42671
+39,0,WRPF-CAN,2023-03-25,Drug Tested Royal City Rumble,Canada,ON,Guelph,42671
+0,21,WRPF-CAN,2023-09-16,Fall Fury,Canada,ON,Guelph,42672
+66,0,WRPF-CAN,2023-09-16,Drug Tested Fall Fury,Canada,ON,Guelph,42672
+36,4,WRPF-CAN,2025-04-26,Royal City Rumble Women's Day,Canada,ON,Guelph,42673
+37,6,WRPF-CAN,2025-04-27,Royal City Rumble Men's Day,Canada,ON,Guelph,42673
+0,22,WRPF-CAN,2023-11-04,Battle for Cash 2,Canada,ON,Toronto,42683
+12,0,WRPF-CAN,2023-11-04,Drug Tested Battle for Cash 2,Canada,ON,Toronto,42683
+0,5,WRPF-CAN,2023-10-28,Adrenaline,Canada,SK,Regina,42699
+8,0,WRPF-CAN,2023-10-28,Drug Tested Adrenaline,Canada,SK,Regina,42699
+0,9,WRPF-CAN,2025-10-18,Adrenaline Powerlifting Open III,Canada,SK,Regina,42701
+14,0,WRPF-CAN,2025-10-18,Drug Tested Adrenaline Powerlifting Open III,Canada,SK,Regina,42701
+14,0,WRPF-CAN,2025-05-03,Drug Tested Gamma Iron Warfare 2,Canada,,Quebec,42704
+0,5,WRPF-CAN,2025-05-03,Gamma Iron Warfare 2,Canada,,Quebec,42704
+0,12,WRPF-CAN,2024-04-27,Gamma Iron Warfare,Canada,,Quebec City,42705
+11,0,WRPF-CAN,2024-04-27,Drug Tested Gamma Iron Warfare,Canada,,Quebec City,42705
+18,6,WRPF-UK,2024-12-07,Showdown,England,,Nottingham,42841
+2,2,WRPF-UK,2024-12-08,Pro Showdown,England,,Nottingham,42841
+7,1,WRPF-UK,2026-09-20,ZeroW Kilo Classic,UK,,Cardiff,42856
+0,10,WRPF-UK,2026-09-20,ZeroW Kilo Classic Novice League,UK,,Cardiff,42856
+0,38,WRPF-UK,2025-11-01,Nottingham Novice League VI,UK,,Nottingham,42868
+28,22,WRPF-UK,2025-11-02,Pro Showdown II,UK,,Nottingham,42868
+0,42,WRPF-UK,2026-10-31,Nottingham Novice League IX,UK,,Nottingham,42873
+6,2,WRPF-UK,2026-11-01,Pro III,UK,,Nottingham,42873
+0,9,WRPF,2022-06-04,Akson Full Power II,Russia,MOW,Moscow,42984
+12,3,WRPF,2022-06-04,Moscow Region Championships,Russia,MOW,Moscow,42984
+61,0,WRPF,2024-01-13,Drug Tested Southwest Regional Championships,USA,AZ,Mesa,43164
+0,36,WRPF,2024-01-14,Southwest Regional Championship,USA,AZ,Mesa,43164
+57,0,WRPF,2023-04-15,Drug Tested Southwest Showdown,USA,AZ,Phoenix,43165
+0,6,WRPF,2023-04-15,Southwest Showdown Untested,USA,AZ,Phoenix,43165
+13,0,WRPF,2023-04-15,Drug Tested War of the Valley,USA,CA,Bakersfield,43170
+0,8,WRPF,2023-04-15,War of the Valley,USA,CA,Bakersfield,43170
+0,5,WRPF,2023-08-27,Naspower Irenic Victory Powerlifting Championship,USA,CA,Bakersfield,43171
+14,0,WRPF,2023-08-27,Drug Tested Naspower Irenic Victory Powerlifting Championship,USA,CA,Bakersfield,43171
+0,2,WRPF,2024-03-30,Hi TS March Madness,USA,CA,Bakersfield,43173
+14,0,WRPF,2024-03-30,Drug Tested Hi TS March Madness,USA,CA,Bakersfield,43173
+34,0,WRPF,2023-11-04,Drug Tested SBSC Boo Bash 3,USA,CA,Harbor City,43181
+0,23,WRPF,2023-11-05,SBSC Boo Bash 3,USA,CA,Harbor City,43181
+47,0,WRPF,2024-04-20,SBSC Drug Tested Bummy's Beat Down,USA,CA,Harbor City,43182
+0,45,WRPF,2024-04-21,SBSC Non-Tested Bummy's Beat Down,USA,CA,Harbor City,43182
+40,0,WRPF,2024-03-24,Tested Coachella Strength Classic 3,USA,CA,Indio,43184
+0,4,WRPF,2024-03-24,Coachella Strength Classic 3,USA,CA,Indio,43184
+42,0,WRPF,2024-02-24,Drug Tested The Battle for Los Angeles,USA,CA,Los Angeles,43188
+0,25,WRPF,2024-02-25,The Battle for Los Angeles,USA,CA,Los Angeles,43188
+21,0,WRPF,2024-06-29,Drug Tested Epic Barbell Summer Smash II,USA,CA,Orland,43198
+0,5,WRPF,2024-06-29,Epic Barbell Summer Smash II,USA,CA,Orland,43198
+10,0,WRPF,2023-12-03,Drug Tested Quadzgiving II,USA,CA,San Diego,43231
+0,10,WRPF,2023-12-03,Quadzgiving II,USA,CA,San Diego,43231
+8,0,WRPF,2024-10-05,Drug Tested STS Liftober Fest,USA,CA,San Diego,43233
+0,5,WRPF,2024-10-05,STS Liftober Fest,USA,CA,San Diego,43233
+0,4,WRPF,2024-05-11,Masacre del Dia de las Madres,USA,CA,Vista,43238
+34,0,WRPF,2024-05-11,Drug Tested Masacre del Dia de las Madres,USA,CA,Vista,43238
+37,0,WRPF,2024-08-24,Tested The Heavy Breathing Standard III,USA,CA,Vista,43239
+0,24,WRPF,2024-08-25,The Heavy Breathing Standard III,USA,CA,Vista,43239
+0,8,WRPF,2023-12-02,Holiday Bash,USA,IA,Des Moines,43268
+40,0,WRPF,2023-12-02,Drug Tested Holiday Bash,USA,IA,Des Moines,43268
+23,0,WRPF,2024-10-05,Drug Tested Cursed Clash,USA,ID,Garden City,43272
+0,6,WRPF,2024-10-05,Cursed Clash,USA,ID,Garden City,43272
+31,0,WRPF,2023-06-24,Drug Tested Southern Illinois Strongest,USA,IL,Anna,43273
+0,17,WRPF,2023-06-24,Southern Illinois Strongest,USA,IL,Anna,43273
+17,0,WRPF,2023-11-05,Drug Tested Battle 618,USA,IL,Anna,43274
+0,10,WRPF,2023-11-05,Battle 618,USA,IL,Anna,43274
+0,17,WRPF,2023-08-20,Suburban Takeover,USA,IL,Aurora,43275
+27,0,WRPF,2023-08-20,Drug Tested Suburban Takeover,USA,IL,Aurora,43275
+56,0,WRPF,2023-03-18,Drug Tested Surges Iron Rebellion II,USA,IL,Carol Stream,43277
+0,20,WRPF,2023-03-18,Surges Iron Rebellion II,USA,IL,Carol Stream,43277
+57,0,WRPF,2023-05-13,Drug Tested Lt Surge's Power Battle III,USA,IL,Carol Stream,43278
+0,44,WRPF,2023-05-13,Lt Surge's Power Battle III,USA,IL,Carol Stream,43278
+50,0,WRPF,2023-12-09,Drug Tested Rhinos Revenge,USA,IL,Carol Stream,43279
+0,40,WRPF,2023-12-10,Rhinos Revenge,USA,IL,Carol Stream,43279
+40,0,WRPF,2024-03-23,Drug Tested Surges Iron Rebellion III,USA,IL,Carol Stream,43281
+0,15,WRPF,2024-03-24,Surges Iron Rebellion III,USA,IL,Carol Stream,43281
+42,0,WRPF,2024-05-25,Tested Lt. Surge's Power Battle IV,USA,IL,Carol Stream,43282
+0,14,WRPF,2024-05-25,Lt. Surge's Power Battle IV,USA,IL,Carol Stream,43282
+15,0,WRPF,2023-07-22,Drug Tested Rockwell Barbell's Midwest Challenge,USA,IL,Chicago,43285
+0,2,WRPF,2023-07-22,Rockwell Barbell's Midwest Challenge,USA,IL,Chicago,43285
+0,5,WRPF,2024-02-24,Rockwell Barbell's Winter War,USA,IL,Chicago,43286
+15,0,WRPF,2024-02-24,Drug Tested Rockwell Barbell's Winter War,USA,IL,Chicago,43286
+0,12,WRPF,2024-07-27,Rockwell Barbell Midwest Challenge,USA,IL,Chicago,43288
+24,0,WRPF,2024-07-27,Tested Rockwell Barbell Midwest Challenge,USA,IL,Chicago,43288
+37,0,WRPF,2023-11-12,Drug Tested 949 Throwdown,USA,IL,Lebanon,43290
+0,9,WRPF,2023-11-12,949 Throwdown,USA,IL,Lebanon,43290
+28,0,WRPF,2024-07-21,Drug Tested Brickyard Brawl,USA,IN,Indianapolis,43297
+0,24,WRPF,2024-07-21,Brickyard Brawl,USA,IN,Indianapolis,43297
+0,18,WRPF,2023-06-24,Summer Pro 2,USA,IN,South Bend,43301
+10,0,WRPF,2023-06-24,Drug Tested Summer Pro II,USA,IN,South Bend,43301
+57,0,WRPF,2023-12-09,Drug Tested East Race Muscle Open,USA,IN,South Bend,43302
+0,39,WRPF,2023-12-10,East Race Muscle Open,USA,IN,South Bend,43302
+0,15,WRPF,2023-12-09,Only The Strong,USA,KS,Overland Park,43306
+22,0,WRPF,2023-12-09,Drug Tested Only The Strong,USA,KS,Overland Park,43306
+34,0,WRPF,2023-04-22,Drug Tested American Muscle 5,USA,MI,Rochester,43326
+0,19,WRPF,2023-04-22,American Muscle 5,USA,MI,Rochester,43326
+0,3,WRPF,2023-08-19,Motor City Madness,USA,MI,Rochester,43327
+44,0,WRPF,2023-08-19,Drug Tested Motor City Madness,USA,MI,Rochester,43327
+0,13,WRPF,2023-06-11,Midwest Masters Championships,USA,MO,Brentwood,43329
+7,0,WRPF,2023-06-11,Drug Tested Midwest Junior Championships,USA,MO,Brentwood,43329
+51,0,WRPF,2024-08-25,Drug Tested Squat 2 Depth Summer Showdown,USA,MO,Cottleville,43333
+0,4,WRPF,2024-08-25,Squat 2 Depth Summer Showdown,USA,MO,Cottleville,43333
+23,0,WRPF,2024-04-28,Drug Tested Queen of the Arch,USA,MO,St. Peters,43343
+0,2,WRPF,2024-04-28,Queen of the Arch,USA,MO,St. Peters,43343
+29,0,WRPF,2024-08-17,Drug Tested Resurgence Supercharged Summer Bash,USA,NJ,Cranford,43345
+0,4,WRPF,2024-08-17,Resurgence Supercharged Summer Bash,USA,NJ,Cranford,43345
+0,15,WRPF,2024-02-17,Northeast Regional Championships,USA,NJ,Fort Lee,43347
+56,0,WRPF,2024-02-17,Drug Tested Northeast Regional Championships,USA,NJ,Fort Lee,43347
+28,0,WRPF,2023-10-14,Drug Tested Adelante Super States,USA,NJ,Kenilworth,43350
+0,9,WRPF,2023-10-14,Adelante Super States,USA,NJ,Kenilworth,43350
+0,5,WRPF,2024-04-13,New Jersey War Games,USA,NJ,Kenilworth,43351
+39,0,WRPF,2024-04-13,Drug Tested New Jersey War Games,USA,NJ,Kenilworth,43351
+33,0,WRPF,2023-03-25,Drug Tested Femme Fatale III,USA,NJ,Whippany,43353
+0,8,WRPF,2023-03-26,Femme Fatale III,USA,NJ,Whippany,43353
+39,0,WRPF,2022-04-30,Drug Tested FQ Classic 2,USA,NV,Las Vegas,43361
+0,37,WRPF,2022-05-01,FQ Classic 2,USA,NV,Las Vegas,43361
+0,21,WRPF,2022-10-21,Open Nationals,USA,NV,Las Vegas,43363
+0,14,WRPF,2022-10-22,Prime Nationals,USA,NV,Las Vegas,43363
+17,0,WRPF,2022-10-22,Drug Tested Prime Nationals,USA,NV,Las Vegas,43363
+54,0,WRPF,2023-05-06,Drug Tested FQ Classic 3,USA,NV,Las Vegas,43365
+0,53,WRPF,2023-05-07,FQ Classic 3,USA,NV,Las Vegas,43365
+45,0,WRPF,2024-05-04,Drug Tested FQ Classic 4,USA,NV,Las Vegas,43368
+0,60,WRPF,2024-05-05,Untested FQ Classic 4,USA,NV,Las Vegas,43368
+0,11,WRPF,2024-02-11,Iron Throwdown 3,USA,OR,Portland,43385
+85,0,WRPF,2024-02-11,Drug Tested Iron Throwdown 3,USA,OR,Portland,43385
+0,19,WRPF,2024-07-21,Northwest Regional Championships,USA,OR,Portland,43387
+89,0,WRPF,2024-07-21,Drug Tested Northwest Regional Championships,USA,OR,Portland,43387
+23,4,WRPF,2024-06-01,Drug Tested Ambition Gym Local Legends,USA,PA,Wilkes Barre,43394
+0,9,WRPF,2024-06-01,Ambition Gym Local Legends,USA,PA,Wilkes Barre,43394
+0,7,WRPF,2024-04-20,Goddesses of Steel,USA,SC,Greer,43396
+28,0,WRPF,2024-04-20,Drug Tested Goddesses of Steel,USA,SC,Greer,43396
+41,0,WRPF,2023-12-02,Drug Tested Built Strong Powerlifting Championships,USA,SC,Mauldin,43397
+0,16,WRPF,2023-12-02,Built Strong Powerlifting Championships,USA,SC,Mauldin,43397
+0,10,WRPF,2024-01-27,South Carolina State Championships,USA,SC,North Charleston,43398
+27,0,WRPF,2024-01-27,Drug Tested South Carolina State Championships,USA,SC,North Charleston,43398
+28,0,WRPF,2023-11-19,Drug Tested Chattown Showdown,USA,TN,East Ridge,43403
+0,25,WRPF,2023-11-19,Chattown Throwdown,USA,TN,East Ridge,43403
+17,0,WRPF,2024-03-02,Drug Tested River City Showdown,USA,TN,East Ridge,43404
+0,4,WRPF,2024-03-02,River City Showdown,USA,TN,East Ridge,43404
+0,5,WRPF,2024-03-16,Model City Showdown II,USA,TN,Kingsport,43406
+11,0,WRPF,2024-03-16,Drug Tested Model City Showdown II,USA,TN,Kingsport,43406
+17,0,WRPF,2024-06-09,Drug Tested Sunsphere City Showdown III,USA,TN,Knoxville,43408
+0,3,WRPF,2024-06-09,Sunsphere City Showdown III,USA,TN,Knoxville,43408
+0,12,WRPF,2024-06-22,Big Tex Classic,USA,TX,Austin,43417
+23,0,WRPF,2024-06-22,Drug Tested Big Tex Classic,USA,TX,Austin,43417
+0,12,WRPF,2023-12-09,Primal Open,USA,TX,San Antonio,43423
+20,0,WRPF,2023-12-09,Drug Tested Primal Open,USA,TX,San Antonio,43423
+29,0,WRPF,2024-03-30,Drug Tested Southern Regional Championships,USA,TX,San Antonio,43424
+0,36,WRPF,2024-03-30,Southern Regional Championships,USA,TX,San Antonio,43424
+32,0,WRPF,2024-06-08,Tested Mountain Regionals,USA,UT,Draper,43426
+0,18,WRPF,2024-06-08,Mountain Regionals,USA,UT,Draper,43426
+0,6,WRPF,2023-10-14,Monster Mash II,USA,UT,Logan,43427
+25,0,WRPF,2023-10-14,Drug Tested Monster Mash II,USA,UT,Logan,43427
+0,16,WRPF,2024-02-24,Battle of the Heart,USA,UT,Orem,43432
+26,0,WRPF,2024-02-24,Drug Tested Battle of the Heart,USA,UT,Orem,43432
+61,0,WRPF,2023-10-27,Drug Tested The American Pro 2,USA,VA,Manassas,43434
+0,49,WRPF,2023-10-28,The American Pro 2,USA,VA,Manassas,43434
+0,35,WRPF,2023-12-02,Freaks Come Out at Night 2,USA,VA,Winchester,43439
+18,0,WRPF,2023-12-02,Drug Tested Freaks Come Out at Night 2,USA,VA,Winchester,43439
+25,0,WRPF,2024-05-25,Tested May-Ham in the PNW,USA,WA,Bellingham,43441
+0,23,WRPF,2024-05-25,May-Ham in the PNW,USA,WA,Bellingham,43441
+0,0,XPC,2012-03-03,Pro Powerlifting,USA,OH,Columbus,43606
+5,1,XPC,2012-03-04,International Open,USA,OH,Columbus,43606

@@ -1,0 +1,11 @@
+item,value
+meets_sample,8443
+lifter_meets_sample,100084
+meets_usa,6488
+lifter_meets_usa,80673
+meets_usa_with_state,6434
+meets_usa_geocoded,5750
+lifter_meets_usa_geocoded,73770
+meets_usa_geocoded_contiguous,5699
+first_untested_usa,2985
+first_untested_usa_with_state,2969

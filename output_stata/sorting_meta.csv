@@ -1,0 +1,13 @@
+item,value
+comparison_pairs,17874
+gap_coef_kg_per_year,5.457289253988968
+switchers_with_g,3536
+switchers_observed_p1,2088
+mean_g,3.836492079793015
+sd_g,38.66750006490756
+median_g,-.303023782468788
+return_rate,.6091954022988506
+trim_lo,-90.37316243972821
+trim_hi,134.4056099262505
+share_won_top_quintile,.6690647482014388
+share_won_rest,.6894075403949731

@@ -1,48 +1,87 @@
-# Sorting and persistence under voluntary regulation
+# Maximal Strength and Selection under Voluntary Drug Testing: Evidence from Powerlifting
 
 Christian García-Witulski · Pontificia Universidad Católica Argentina
 
-[Main analysis](persistence/code) · [Additional analyses](code) · [Data](data/source) · [Table 1](persistence/paper/tables/t1_ladder.tex)
+Replication files for the article. [Stata analysis](stata) · [R analysis](code) · [Figures](R) · [Archived estimates](output_stata) · [Data](data/source)
 
-## Main analysis
+## Contents
+
+| Folder | What it holds |
+| --- | --- |
+| [`stata/`](stata) | Main analysis in Stata: data construction, static specifications, event studies, robustness, sanctioned lifters, opening attempts, events with both regimes and destinations after the switch. |
+| [`code/`](code), `run.R` | R analysis of the choices after the first untested meet: components of the gain with the bootstrap by lifter, sequence tests, the dynamic logit model, its simulations and spells. |
+| [`R/`](R) | Figures drawn from the archived estimates. |
+| [`output_stata/`](output_stata), [`output/`](output) | Archived estimates of the Stata and R steps, one CSV file per analysis. |
+| [`data/source/`](data/source) | Parquet files built from the OpenPowerlifting release, read by the R steps. |
+| [`persistence/`](persistence) | A related analysis of regime choice that the article does not report. |
+
+## Stata analysis
+
+The analysis runs in Stata 15 or later. Save the [OpenPowerlifting release of 28 November 2026](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) as `data/raw/openpowerlifting-latest.zip`, set the working directory to the repository folder and run
+
+```stata
+do stata/00_setup.do
+do stata/00_master.do
+```
+
+`00_setup.do` installs the user-written packages (`ftools`, `reghdfe`, `did_multiplegt_dyn`, `eventstudyinteract`, `avar`, `estout`, `gtools` and `honestdid`). `00_master.do` runs every step in order. Each step writes its log to `logs_stata/` and its estimates to `output_stata/`, and `16_tables.do` writes the tables from those files to `paper/tables/`. To run one step, define the global `ROOT` as the repository folder and run `do stata/run_step.do 04_ladder`.
+
+## R analysis
 
 Install the packages in R (tested with R 4.6.1).
 
 ```r
-install.packages(c("data.table", "fixest", "DBI", "duckdb"))
+install.packages(c("data.table", "fixest", "DBI", "duckdb", "Matrix", "MASS", "dplyr", "readr", "lmtest", "sandwich", "ggplot2", "patchwork"))
 ```
 
-From the repository root, run
-
-```sh
-Rscript run.R main
-```
-
-This builds the panel, estimates the models and checks the results against [38 reference files](persistence/output). The estimates go to `work/results/`, Table 1 to `work/persistence/tables/t1_ladder.tex` and the comparison to `work/audit.csv`. To repeat the comparison, run `Rscript run.R check`.
-
-## Additional analyses and figures
-
-Install these extra packages in R.
-
-```r
-install.packages(c("Matrix", "MASS", "dplyr", "readr", "lmtest", "sandwich", "ggplot2", "patchwork"))
-```
-
-Run both commands in order from the repository root.
+From the repository folder, run
 
 ```sh
 Rscript run.R all
-Rscript run.R figures
 ```
 
-The full run includes the main analysis, simulations, performance models, predictions, event studies and 999 bootstrap samples. Allow several gigabytes of disk space. Figures go to `work/persistence/figures/` and `work/figures/`.
+This builds the panel from the Parquet files, estimates the models and compares the results with the [archived estimates](output). The run includes simulations, 999 bootstrap samples and the related analysis in `persistence/`, so allow several gigabytes of disk space. The estimates go to `work/results/` and the comparison to `work/audit.csv` and `work/audit_stage1.csv`. Bootstrap samples and fitted prediction trees can differ from the archived results, and the [comparison script](code/07_compare.R) specifies the tolerances. The [event study code](code/did) includes the source and adaptations of DIDmultiplegtDYN 2.2.0.
 
-Bootstrap samples and fitted prediction trees can differ from the [archived results](output). See `work/audit_stage1.csv` for differences. The [comparison script](code/07_compare.R) specifies the tolerances. The [event study code](code/did) includes the source and adaptations of DIDmultiplegtDYN 2.2.0.
+## Figures
+
+The figures need the packages `ggplot2`, `dplyr`, `readr`, `tidyr`, `patchwork`, `scales`, `ragg` and `viridisLite`, and the map also needs `sf` and `rnaturalearth`. From the repository folder, run
+
+```sh
+Rscript R/figures.R
+Rscript R/fig_map.R
+PLD_ROOT=. PIC_ROOT=. Rscript R/figures_v3.R
+```
+
+`figures.R` and `fig_map.R` read `output_stata/` and write to `output_stata/figures/`. `figures_v3.R` reads `output/` and writes to `output_stata/figures_v3/`. The map reads `2023_Gaz_place_national.zip` and `cb_2024_us_state_500k.zip`, both from the U.S. Census Bureau, in `data/raw/geo/`.
+
+## Tables and figures of the article
+
+| Article | Code |
+| --- | --- |
+| Table 1 | `stata/08_descriptives.do` |
+| Table 2 and Appendix Table C.5 | `stata/04_ladder.do`, `stata/05_robustness.do` |
+| Table 4, Figure 3 and Appendix Table C.1 | `stata/06_event_study.do`, `stata/06b_sun_abraham.do` |
+| Tables 5 and 6 and Appendix Tables C.16 to C.18 | `stata/19b_events.do`, `stata/19d_reconcile.do`, `stata/19e_checks.do` |
+| Tables 7 and 8, Figures 6 and 7 and Appendix Tables C.30 to C.36 | `code/` in R, `R/figures_v3.R` |
+| Figure 1 | `stata/17_figdata.do` |
+| Figure 4, Appendix Tables C.2, C.6, C.13 and C.15 and Appendix Figures C.1 and C.3 | `stata/07_extensions.do` |
+| Figure 5 and Appendix Table C.27 | `stata/19c_destinations.do` |
+| Appendix Tables A.1 to A.3 and Appendix Figure A.1 | `stata/02_switchers.do` |
+| Appendix Figure A.2 | `stata/18_mapdata.do`, `R/fig_map.R` |
+| Appendix Tables C.3 and C.9 | `stata/19a_eligibility.do`, `stata/19f_main_followup.do` |
+| Appendix Table C.10 | `stata/15_referee.do` |
+| Appendix Tables C.11 and C.12 and Appendix Figure C.2 | `stata/09_es_robustness.do`, `stata/10_honestdid.do`, `stata/10b_sign_check.do` |
+| Appendix Table C.14 | `stata/14_magnitude.do` |
+| Appendix Table C.23 and Appendix Figure C.4 | `stata/12_attempts.do` |
+| Appendix Tables C.25 and C.26 and Appendix Figure C.5 | `stata/11_sanctioned.do` |
+| Appendix Tables C.28 and C.29 | `stata/13_sorting.do` |
+
+The R code for Table 3, Figure 2 and Appendix Tables C.4, C.7, C.8, C.19 to C.22 and C.24 is being added to this repository, together with the reference shares that panel b of Figure 7 marks.
 
 ## Data
 
-The [OpenPowerlifting release of 28 November 2026](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) supplies the Raw competition records from January 2010 through 22 November 2026. The three Parquet files cover lifter histories, individual entries and meets. Anonymous identifiers link lifters across meets.
+The [OpenPowerlifting release of 28 November 2026](https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html) supplies the Raw competition records from January 2010 through 22 November 2026. The Stata steps read the release itself. The three Parquet files in `data/source/` cover lifter histories, individual entries and meets, and anonymous identifiers link lifters across meets.
 
 Testing status refers to the division entered. It cannot establish whether an individual was tested or used a prohibited substance.
 
-Keep `work/` private because it contains individual records. Set `PIC_WORK` to change its location.
+Keep `work/`, `data/derived/` and `logs_stata/` private because they contain individual records. Set `PIC_WORK` to change the location of `work/`.
