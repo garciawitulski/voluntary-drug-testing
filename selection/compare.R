@@ -9,7 +9,11 @@ keys <- list(
   who_opts_out_sample = "step", who_opts_out_shares = c("window", "group_type", "group"),
   who_opts_out_ladder = c("window", "column", "outcome", "term"),
   who_opts_out_adjusted = c("window", "column", "outcome", "group_type", "group"),
-  who_opts_out_checks = c("check", "group"), dd_entries = "item"
+  who_opts_out_checks = c("check", "group"), dd_entries = "item",
+  replication_contrast = c("panel", "outcome", "col"), replication_event_study = c("analysis", "block"),
+  sens_exclusion = c("analysis", "variant", "block"), sens_counts = "item", sens_rps = c("variant", "analysis", "block"),
+  sens_strict_events = c("analysis", "variant", "block"), sens_balance = "variable", sens_overlap = "group",
+  sens_support = c("analysis", "block", "stratum"), sens_pooled_fd = "col", sens_openers = "horizon"
 )
 report <- rbindlist(lapply(names(keys), function(f) {
   if (!file.exists(file.path(new, paste0(f, ".csv")))) return(data.table(file = f, rows = NA_integer_, unmatched = NA_integer_, largest_relative_difference = NA_real_))

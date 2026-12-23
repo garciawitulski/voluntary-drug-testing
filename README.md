@@ -2,7 +2,7 @@
 
 Christian García-Witulski · Pontificia Universidad Católica Argentina
 
-Replication files for the article. [Stata analysis](stata) · [R analysis](code) · [Lifters who start under testing](selection) · [Figures](R) · [Archived estimates](output_stata) · [Data](data/source)
+Replication files for the article. [Stata analysis](stata) · [R analysis](code) · [Lifters who start under testing and sensitivity analyses](selection) · [Figures](R) · [Archived estimates](output_stata) · [Data](data/source)
 
 ## Contents
 
@@ -10,7 +10,7 @@ Replication files for the article. [Stata analysis](stata) · [R analysis](code)
 | --- | --- |
 | [`stata/`](stata) | Main analysis in Stata: data construction, static specifications, event studies, robustness, sanctioned lifters, opening attempts, events with both regimes and destinations after the switch. |
 | [`code/`](code), `run.R` | R analysis of the choices after the first untested meet: components of the gain with the bootstrap by lifter, sequence tests, the dynamic logit model, its simulations and spells. |
-| [`selection/`](selection) | R steps that read the release: who opts out among lifters who start under testing and the entries disqualified for doping, with their archived estimates in `selection/output/`. |
+| [`selection/`](selection) | R steps that read the release: who opts out among lifters who start under testing, the entries disqualified for doping and the sensitivity analyses of the event studies, with their archived estimates in `selection/output/`. |
 | [`R/`](R) | Figures drawn from the archived estimates. |
 | [`output_stata/`](output_stata), [`output/`](output) | Archived estimates of the Stata and R steps, one CSV file per analysis. |
 | [`data/source/`](data/source) | Parquet files built from the OpenPowerlifting release, read by the R steps. |
@@ -55,6 +55,18 @@ Rscript selection/compare.R
 
 The steps need the package `data.table`. Each one reads the release, checks that it reproduces the counts of `output_stata/build_counts.csv` and writes its estimates to `selection/work/`. `01_who_opts_out.R` also checks the counts of the Raw panel in `output_stata/panel_counts.csv`. `compare.R` reports the largest difference from the archived estimates in `selection/output/`.
 
+## Sensitivity analyses
+
+With the release in the same place, run from the repository folder
+
+```sh
+Rscript selection/03_replicate.R
+Rscript selection/04_sensitivity.R
+Rscript selection/compare.R
+```
+
+`03_replicate.R` estimates in R the main event study, the event study by type of switch event and the within-event contrast, and writes each estimate next to the Stata value. `04_sensitivity.R` estimates the main results without the federations that can assign the regime by status, with a stricter definition of events with both regimes and among comparable switchers, and the share of the rise that the openers reflect. Its four parts can be run one at a time, for example `Rscript selection/04_sensitivity.R a`. The steps need the packages `data.table`, `fixest`, `dplyr`, `MASS`, `lmtest` and `sandwich`, and they use the [event study code](code/did) of the R analysis. Each event study needs about 6 GB of memory, and the two steps take about two hours on two cores. The point estimates of the event studies equal the Stata estimates, and their standard errors differ from the Stata ones by up to 5.2%. The static comparison of part a is the specification of Table 2, column 4, on the same 940,516 lifter-meets.
+
 ## Figures
 
 The figures need the packages `ggplot2`, `dplyr`, `readr`, `tidyr`, `patchwork`, `scales`, `ragg` and `viridisLite`, and the map also needs `sf` and `rnaturalearth`. From the repository folder, run
@@ -85,14 +97,16 @@ Rscript R/fig_starters.R
 | Entries disqualified for doping in Appendix A.7 | `selection/02_dd_entries.R` |
 | Appendix Figure A.2 | `stata/18_mapdata.do`, `R/fig_map.R` |
 | Appendix Tables C.3 and C.9 | `stata/19a_eligibility.do`, `stata/19f_main_followup.do` |
+| Appendix Table C.4 | `selection/04_sensitivity.R`, part a |
 | Appendix Table C.10 | `stata/15_referee.do` |
 | Appendix Tables C.11 and C.12 and Appendix Figure C.2 | `stata/09_es_robustness.do`, `stata/10_honestdid.do`, `stata/10b_sign_check.do` |
 | Appendix Table C.14 | `stata/14_magnitude.do` |
+| Appendix Tables C.19 to C.21 | `selection/04_sensitivity.R`, part c, with rows from parts a and b in Table C.21 |
+| Appendix Table C.22 | `selection/04_sensitivity.R`, part b |
 | Appendix Table C.23 and Appendix Figure C.4 | `stata/12_attempts.do` |
+| Appendix Table C.24 | `selection/04_sensitivity.R`, part d |
 | Appendix Tables C.25 and C.26 and Appendix Figure C.5 | `stata/11_sanctioned.do` |
 | Appendix Tables C.28 and C.29 | `stata/13_sorting.do` |
-
-The R code for Appendix Tables C.4, C.19 to C.22 and C.24 is being added to this repository.
 
 ## Data
 
