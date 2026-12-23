@@ -22,17 +22,23 @@ p2a <- ggplot(hz, aes(x, pct_cambia, colour = regimen, linetype = aft, group = g
   lab(5.45, 66, "untested", crim, h = 1) + lab(5.45, 62, "tested", navy, h = 1) + lab(5.45, 57.5, "solid: after a switch", ink, h = 1) + lab(5.45, 53.5, "dashed: since first meet", ink, h = 1) +
   scale_x_continuous(breaks = 1:5, labels = c("1", "2", "3", "4", "5+")) + scale_y_continuous(limits = c(0, 68), breaks = seq(0, 60, 20), expand = c(0, 0)) +
   labs(x = "Meets in the current regime", y = "Next meet in the other regime (%)", title = "Switching and tenure", tag = "a") + th
-c4 <- rd("seq_tests.csv") %>% filter(prueba == "cuatro competencias", !is.na(pct)) %>% mutate(grp = ifelse(grepl("empieza sin", historia), "untested,\nthen tested", "tested, then\nuntested"), sc = ifelse(ambito == "misma federacion", "same federation", "any federation"))
-c4$sc <- factor(c4$sc, levels = c("same federation", "any federation"))
-p2b <- ggplot(c4, aes(grp, pct, colour = sc, shape = sc)) + geom_hline(yintercept = 50, linewidth = 0.3, linetype = "22", colour = grey) +
-  geom_pointrange(aes(ymin = pct - 1.96 * ee, ymax = pct + 1.96 * ee), position = position_dodge(width = 0.45), size = 0.3, linewidth = 0.4, fatten = 2.2) +
-  scale_colour_manual(values = c("same federation" = ink, "any federation" = grey)) + scale_shape_manual(values = c("same federation" = 16, "any federation" = 1)) +
-  lab(2.45, 47.4, "no dependence", grey, h = 1) + lab(0.55, 88.6, "filled: same federation", ink) + lab(0.55, 85, "open: any federation", grey) +
-  scale_y_continuous(limits = c(40, 91), breaks = seq(40, 80, 10), expand = c(0, 0)) + labs(x = "First and fourth meets", y = "Sequences in the persistent order (%)", title = "Pull of the last regime", tag = "b") + th
+# Panel b marks, for each type of sequence, the share expected without dependence on the last regime given the common drift
+# of the four-meet test: logistic(drift) for sequences that begin tested and logistic(-drift) for those that begin untested.
+c4 <- rd("seq_tests.csv") %>% filter(prueba == "cuatro competencias")
+drift <- c4 %>% filter(grepl("^deriva", historia)) %>% select(ambito, drift = log_odds)
+c4 <- c4 %>% filter(!is.na(pct)) %>% left_join(drift, by = "ambito") %>%
+  mutate(first_untested = grepl("^empieza sin", historia), same = ambito == "misma federacion", x = ifelse(first_untested, 2, 1) + ifelse(same, -0.11, 0.11),
+         expected = 100 / (1 + exp(ifelse(first_untested, 1, -1) * drift)), sc = ifelse(same, "same federation", "any federation"))
+p2b <- ggplot(c4, aes(x, pct, colour = sc, fill = sc)) + geom_segment(aes(x = x - 0.085, xend = x + 0.085, y = expected, yend = expected), colour = grey, linewidth = 0.42) +
+  geom_linerange(aes(ymin = pct - 1.96 * ee, ymax = pct + 1.96 * ee), linewidth = 0.24) + geom_point(shape = 21, size = 1.45, stroke = 0.35) +
+  scale_colour_manual(values = c("same federation" = ink, "any federation" = grey)) + scale_fill_manual(values = c("same federation" = ink, "any federation" = "white")) +
+  lab(0.55, 88.6, "filled: same federation", ink) + lab(0.55, 85, "open: any federation", grey) + lab(2.42, 35, "grey bars: expected\nwithout dependence", grey, h = 1) +
+  scale_x_continuous(limits = c(0.5, 2.5), breaks = 1:2, labels = c("tested, then\nuntested", "untested,\nthen tested"), expand = c(0, 0)) +
+  scale_y_continuous(limits = c(30, 91), breaks = seq(30, 80, 10), expand = c(0, 0)) + labs(x = "First and fourth meets", y = "Sequences in the persistent order (%)", title = "Pull of the last regime", tag = "b") + th
 sm <- rd("sim_scenarios.csv")[c(1, 2, 5, 6), ] %>% mutate(l = c("Fitted model", "No dependence on\nthe last regime", "Half the differences\nbetween lifters", "No differences\nbetween lifters"))
 sm$l <- factor(sm$l, levels = rev(sm$l))
 p2c <- ggplot(sm, aes(pct_mismo_regimen_siempre, l)) + geom_col(fill = teal, width = 0.6) + geom_text(aes(label = sprintf("%.1f", pct_mismo_regimen_siempre)), hjust = -0.2, size = 6.5 / .pt, colour = ink) +
-  scale_x_continuous(limits = c(0, 53), breaks = seq(0, 40, 10), expand = c(0, 0)) + labs(x = "Never switch in eight meets (%)", y = NULL, title = "Simulated persistence", tag = "c") + th
+  scale_x_continuous(limits = c(0, 53), breaks = seq(0, 40, 10), expand = c(0, 0)) + labs(x = "Never switch in\neight meets (%)", y = NULL, title = "Simulated persistence", tag = "c") + th
 f2 <- (p2a | p2b | p2c) + plot_layout(widths = c(1.25, 1.05, 1)) & theme(plot.margin = margin(8, 12, 4, 6))
 sv(f2, "fig6_persistence", 5.9, 2.7)
 

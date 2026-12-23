@@ -14,3 +14,5 @@ logs_stata/
 output_stata/_*.dta
 output_stata/figures/
 output_stata/figures_v3/
+selection/work/
+selection/figures/
